@@ -1,0 +1,51 @@
+name: Scheduled sports data pipeline
+
+# Runs the collection/reconciliation pipeline around typical Bundesliga
+# match windows (times in UTC; adjust for your timezone/league) and on
+# demand. A reconciliation mismatch fails the job (non-zero exit) and
+# uploads reconciliation_alert.json with the outputs, so a bad feed is
+# visible immediately instead of silently corrupting downstream reports.
+# Optional: set the SPORTS_DATA_ALERT_WEBHOOK_URL repository secret to
+# also POST the alert JSON to your own webhook. No secret is stored here.
+
+on:
+  workflow_dispatch:
+    inputs:
+      league:
+        description: OpenLigaDB league shortcut
+        default: bl1
+      season:
+        description: Season start year
+        default: "2025"
+  schedule:
+    # Fri evening, Sat afternoon/evening, Sun afternoon (UTC)
+    - cron: "35 19 * * 5"
+    - cron: "35 14,17 * * 6"
+    - cron: "35 14,16 * * 0"
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run pipeline (live matchday cache settings)
+        env:
+          SPORTS_DATA_ALERT_WEBHOOK_URL: ${{ secrets.SPORTS_DATA_ALERT_WEBHOOK_URL }}
+        run: >-
+          PYTHONPATH=src python -m sports_data.cli
+          --league "${{ inputs.league || 'bl1' }}"
+          --season "${{ inputs.season || '2025' }}"
+          --matchday
+      - name: Upload outputs and any reconciliation alert
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sports-data-outputs
+          path: |
+            outputs/
+            figures/

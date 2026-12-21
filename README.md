@@ -154,7 +154,8 @@ goals, so it is not used for player analysis here.
 
 ### Scheduled / live mode and mismatch alerts
 
-`.github/workflows/scheduled-pipeline.yml` runs the pipeline on a cron
+The ready-to-enable workflow in `docs/scheduled-pipeline.yml.example`
+(copy it to `.github/workflows/scheduled-pipeline.yml` to activate) runs the pipeline on a cron
 schedule around typical Bundesliga match windows (Friday evening,
 Saturday and Sunday afternoons, UTC) and on manual dispatch, using
 `--matchday` so the cache TTL drops from one hour to two minutes. If the
