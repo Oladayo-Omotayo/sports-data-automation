@@ -1,0 +1,19 @@
+position,team_id,team,played,won,drawn,lost,goals_for,goals_against,goal_diff,points
+1,40,FC Bayern München,34,28,5,1,122,36,86,89
+2,7,Borussia Dortmund,34,22,7,5,70,34,36,73
+3,1635,RB Leipzig,34,20,5,9,66,47,19,65
+4,16,VfB Stuttgart,34,18,8,8,71,49,22,62
+5,175,TSG Hoffenheim,34,18,7,9,65,52,13,61
+6,6,Bayer 04 Leverkusen,34,17,8,9,68,47,21,59
+7,112,SC Freiburg,34,13,8,13,51,57,-6,47
+8,91,Eintracht Frankfurt,34,11,11,12,61,65,-4,44
+9,95,FC Augsburg,34,12,7,15,45,61,-16,43
+10,81,1. FSV Mainz 05,34,10,10,14,44,53,-9,40
+11,80,1. FC Union Berlin,34,10,9,15,44,58,-14,39
+12,87,Borussia Mönchengladbach,34,9,11,14,42,53,-11,38
+13,100,Hamburger SV,34,9,11,14,40,54,-14,38
+14,65,1. FC Köln,34,7,11,16,49,63,-14,32
+15,134,SV Werder Bremen,34,8,8,18,37,60,-23,32
+16,131,VfL Wolfsburg,34,7,8,19,45,69,-24,29
+17,199,1. FC Heidenheim 1846,34,6,8,20,41,72,-31,26
+18,98,FC St. Pauli,34,6,8,20,29,60,-31,26
