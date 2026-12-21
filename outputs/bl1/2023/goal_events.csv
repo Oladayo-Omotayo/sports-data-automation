@@ -1,0 +1,970 @@
+match_id,matchday,minute,scorer_id,scorer,scoring_team_id,scoring_team,is_penalty,is_own_goal,is_overtime
+66630,1,4.0,18433,L. Sane,40.0,FC Bayern München,False,False,False
+66630,1,74.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66630,1,90.0,18433,L. Sane,40.0,FC Bayern München,False,False,False
+66630,1,94.0,19490,M. Tel,40.0,FC Bayern München,False,False,True
+66633,1,24.0,19129,J. Frimpong,6.0,Bayer 04 Leverkusen,False,False,False
+66633,1,35.0,19623,J. Tah,6.0,Bayer 04 Leverkusen,False,False,False
+66633,1,39.0,18419,D. Olmo,1635.0,RB Leipzig,False,False,False
+66633,1,64.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,False,False,False
+66633,1,71.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66635,1,6.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66635,1,27.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66636,1,39.0,20223,Attila Szalai,112.0,SC Freiburg,False,True,False
+66636,1,48.0,16923,R. Sallai,112.0,SC Freiburg,False,False,True
+66636,1,50.0,17377,O. Kabak,175.0,TSG Hoffenheim,False,False,False
+66637,1,13.0,19286,K. Itakura,87.0,Borussia Mönchengladbach,False,False,False
+66637,1,27.0,20148,T. Cvancara,87.0,Borussia Mönchengladbach,False,False,False
+66637,1,29.0,18554,E. Rexhbiecaj,95.0,FC Augsburg,False,False,False
+66637,1,37.0,20038,N. Ngoumou,87.0,Borussia Mönchengladbach,False,False,False
+66637,1,41.0,15175,"Bauer, Maximilian",95.0,FC Augsburg,False,False,False
+66637,1,52.0,14997,S. Michel,95.0,FC Augsburg,True,False,True
+66637,1,76.0,18654,R. Vargas,95.0,FC Augsburg,False,False,False
+66637,1,97.0,20148,T. Cvancara,87.0,Borussia Mönchengladbach,True,False,True
+66638,1,14.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66638,1,38.0,16319,Zagadou,16.0,VfB Stuttgart,False,False,False
+66638,1,60.0,17850,Silas Wamangituka,16.0,VfB Stuttgart,False,False,False
+66638,1,67.0,17850,Silas Wamangituka,16.0,VfB Stuttgart,False,False,False
+66638,1,77.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66631,1,88.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66632,1,1.0,18441,K. Behrens,80.0,1. FC Union Berlin,False,False,False
+66632,1,9.0,18441,K. Behrens,80.0,1. FC Union Berlin,False,False,False
+66632,1,64.0,19551,A. Caci,81.0,1. FSV Mainz 05,False,False,False
+66632,1,70.0,18441,K. Behrens,80.0,1. FC Union Berlin,False,False,False
+66632,1,96.0,18389,M. Pantovic,80.0,1. FC Union Berlin,False,False,True
+66634,1,40.0,19488,R. Kolo Muani,91.0,Eintracht Frankfurt,False,False,False
+66640,2,35.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66640,2,52.0,20252,B. Henrichs,1635.0,RB Leipzig,False,False,False
+66640,2,63.0,18419,D. Olmo,1635.0,RB Leipzig,False,False,False
+66640,2,66.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66640,2,74.0,20060,K. Kampl,1635.0,RB Leipzig,False,False,False
+66640,2,76.0,20256,X. Simons,1635.0,RB Leipzig,False,False,False
+66641,2,96.0,18660,M. Philipp,112.0,SC Freiburg,False,False,True
+66644,2,55.0,15274,L. Waldschmidt,65.0,1. FC Köln,False,False,False
+66644,2,62.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66644,2,72.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66645,2,13.0,18602,K. Stöger,129.0,VfL Bochum,False,False,False
+66645,2,56.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66646,2,26.0,18280,J. Beste,199.0,1. FC Heidenheim 1846,False,False,False
+66646,2,58.0,18446,M. Pieringer,199.0,1. FC Heidenheim 1846,False,False,False
+66646,2,77.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66646,2,81.0,19546,P. Kaderabek,175.0,TSG Hoffenheim,False,False,False
+66646,2,88.0,18327,A. Kramaric,175.0,TSG Hoffenheim,True,False,False
+66647,2,4.0,18845,R. Gosens,80.0,1. FC Union Berlin,False,False,False
+66647,2,24.0,18534,M. Mehlem,118.0,SV Darmstadt 98,False,False,False
+66647,2,34.0,18845,R. Gosens,80.0,1. FC Union Berlin,False,False,False
+66647,2,39.0,18441,K. Behrens,80.0,1. FC Union Berlin,False,False,False
+66647,2,65.0,19609,D. Doekhi,80.0,1. FC Union Berlin,False,False,False
+66643,2,19.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66643,2,45.0,19623,J. Tah,6.0,Bayer 04 Leverkusen,False,False,True
+66643,2,53.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66642,2,25.0,18465,J.-S. Lee,81.0,1. FSV Mainz 05,False,False,False
+66642,2,91.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,False,False,True
+66639,2,32.0,18548,F. Uduokhai,40.0,FC Bayern München,False,True,False
+66639,2,40.0,18898,H. Kane,40.0,FC Bayern München,True,False,False
+66639,2,69.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66639,2,86.0,19761,D. Beljo,95.0,FC Augsburg,False,False,False
+66648,3,7.0,18492,J. Brandt,7.0,Borussia Dortmund,False,False,False
+66648,3,15.0,18556,E. Can,7.0,Borussia Dortmund,True,False,False
+66648,3,61.0,20199,E. Dinkci,199.0,1. FC Heidenheim 1846,False,False,False
+66648,3,82.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,True,False,False
+66650,3,21.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66650,3,25.0,19453,O. Vilhelmsson,118.0,SV Darmstadt 98,False,False,False
+66650,3,49.0,19318,E. Palacios,6.0,Bayer 04 Leverkusen,False,False,False
+66650,3,61.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66650,3,67.0,18716,J. Hofmann,6.0,Bayer 04 Leverkusen,False,False,False
+66650,3,83.0,19427,A. Hlozek,6.0,Bayer 04 Leverkusen,False,False,False
+66653,3,36.0,19240,T. Tomas,131.0,VfL Wolfsburg,False,False,False
+66653,3,47.0,11002,Brooks,175.0,TSG Hoffenheim,False,False,True
+66653,3,60.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66653,3,74.0,18366,R. Skov,175.0,TSG Hoffenheim,False,False,False
+66654,3,3.0,18422,M. Ducksch,134.0,SV Werder Bremen,True,False,False
+66654,3,53.0,19775,J. Stage,134.0,SV Werder Bremen,False,False,False
+66654,3,82.0,2125,Bittencourt,134.0,SV Werder Bremen,False,False,False
+66654,3,83.0,19557,Justin Njinmah,134.0,SV Werder Bremen,False,False,False
+66655,3,35.0,19761,D. Beljo,95.0,FC Augsburg,False,False,False
+66655,3,48.0,19226,T. Asano,129.0,VfL Bochum,False,False,True
+66655,3,62.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66655,3,64.0,19226,T. Asano,129.0,VfL Bochum,False,False,False
+66656,3,8.0,18304,C. Führich,16.0,VfB Stuttgart,False,False,False
+66656,3,17.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66656,3,19.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66656,3,,18304,C. Führich,16.0,VfB Stuttgart,False,False,False
+66656,3,75.0,20034,E. Millot,16.0,VfB Stuttgart,False,False,False
+66652,3,30.0,19286,K. Itakura,87.0,Borussia Mönchengladbach,False,False,False
+66652,3,58.0,17087,Leroy Sané,40.0,FC Bayern München,False,False,False
+66652,3,87.0,19490,M. Tel,40.0,FC Bayern München,False,False,False
+66651,3,43.0,18731,F. Kainz,65.0,1. FC Köln,True,False,False
+66651,3,87.0,20287,N. Nkounkou,91.0,Eintracht Frankfurt,False,False,False
+66649,3,51.0,20256,X. Simons,1635.0,RB Leipzig,False,False,False
+66649,3,85.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66649,3,87.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66657,4,7.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66657,4,24.0,19527,A. Grimaldo,6.0,Bayer 04 Leverkusen,False,False,False
+66657,4,86.0,6631,Goretzka,40.0,FC Bayern München,False,False,False
+66657,4,94.0,19318,E. Palacios,6.0,Bayer 04 Leverkusen,True,False,False
+66658,4,7.0,20256,X. Simons,1635.0,RB Leipzig,False,False,False
+66658,4,12.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66658,4,27.0,18358,D. Raum,1635.0,RB Leipzig,False,False,False
+66659,4,11.0,18353,M. Hummels,7.0,Borussia Dortmund,False,False,False
+66659,4,48.0,14393,L. Höler,112.0,SC Freiburg,False,False,True
+66659,4,52.0,3497,Höfler,112.0,SC Freiburg,False,False,True
+66659,4,60.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66659,4,88.0,18353,M. Hummels,7.0,Borussia Dortmund,False,False,False
+66659,4,92.0,18703,M. Reus,7.0,Borussia Dortmund,False,False,True
+66660,4,12.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66660,4,28.0,18659,C. Trimmel,80.0,1. FC Union Berlin,False,False,False
+66660,4,31.0,18864,J. Maehle,131.0,VfL Wolfsburg,False,False,False
+66661,4,56.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66661,4,70.0,18519,L. Barreiro,81.0,1. FSV Mainz 05,False,False,False
+66661,4,85.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66661,4,97.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,True
+66662,4,1.0,18327,A. Kramaric,175.0,TSG Hoffenheim,False,False,False
+66662,4,28.0,16206,Florian Grillitsch,175.0,TSG Hoffenheim,False,False,False
+66662,4,52.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66662,4,61.0,18521,D. Selke,65.0,1. FC Köln,False,False,False
+66663,4,57.0,19598,D. Ebimbe,91.0,Eintracht Frankfurt,False,False,False
+66663,4,74.0,18602,K. Stöger,129.0,VfL Bochum,True,False,False
+66664,4,5.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,True,False,False
+66664,4,44.0,20199,E. Dinkci,199.0,1. FC Heidenheim 1846,False,False,False
+66664,4,49.0,18422,M. Ducksch,134.0,SV Werder Bremen,False,False,False
+66664,4,64.0,19055,M. Weiser,134.0,SV Werder Bremen,False,False,False
+66664,4,68.0,20199,E. Dinkci,199.0,1. FC Heidenheim 1846,False,False,False
+66664,4,76.0,18280,J. Beste,199.0,1. FC Heidenheim 1846,False,False,False
+66665,4,8.0,18534,M. Mehlem,118.0,SV Darmstadt 98,False,False,False
+66665,4,10.0,20345,M. Maglica,118.0,SV Darmstadt 98,False,False,False
+66665,4,33.0,18299,T. Skarke,118.0,SV Darmstadt 98,False,False,False
+66665,4,56.0,19473,J. Siebatcheu,87.0,Borussia Mönchengladbach,False,False,False
+66665,4,73.0,18655,F. Neuhaus,87.0,Borussia Mönchengladbach,False,False,False
+66665,4,77.0,20148,T. Cvancara,87.0,Borussia Mönchengladbach,False,False,False
+66674,5,17.0,16319,Zagadou,118.0,SV Darmstadt 98,False,True,False
+66674,5,22.0,20034,E. Millot,16.0,VfB Stuttgart,False,False,False
+66674,5,32.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66674,5,93.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,True
+66666,5,4.0,657,Choupo-Moting,40.0,FC Bayern München,False,False,False
+66666,5,13.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66666,5,29.0,19480,M. de Ligt,40.0,FC Bayern München,False,False,False
+66666,5,38.0,18433,L. Sane,40.0,FC Bayern München,False,False,False
+66666,5,54.0,18898,H. Kane,40.0,FC Bayern München,True,False,False
+66666,5,81.0,19490,M. Tel,40.0,FC Bayern München,False,False,False
+66666,5,88.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66667,5,68.0,18703,M. Reus,7.0,Borussia Dortmund,False,False,False
+66668,5,22.0,18327,A. Kramaric,175.0,TSG Hoffenheim,True,False,False
+66668,5,38.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66671,5,75.0,14551,T. Werner,1635.0,RB Leipzig,False,False,False
+66673,5,6.0,19846,L. Ajorque,81.0,1. FSV Mainz 05,False,False,False
+66673,5,15.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66673,5,45.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66672,5,31.0,18521,D. Selke,65.0,1. FC Köln,False,False,False
+66672,5,38.0,19151,R. Borre,134.0,SV Werder Bremen,False,False,False
+66672,5,67.0,19557,Justin Njinmah,134.0,SV Werder Bremen,False,False,False
+66669,5,9.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66669,5,58.0,20199,E. Dinkci,199.0,1. FC Heidenheim 1846,False,False,False
+66669,5,63.0,18716,J. Hofmann,6.0,Bayer 04 Leverkusen,False,False,False
+66669,5,74.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,True,False,False
+66669,5,82.0,19155,A. Adli,6.0,Bayer 04 Leverkusen,False,False,False
+66680,6,18.0,18661,N. Füllkrug,7.0,Borussia Dortmund,False,False,False
+66680,6,25.0,18327,A. Kramaric,175.0,TSG Hoffenheim,True,False,False
+66680,6,48.0,18703,M. Reus,7.0,Borussia Dortmund,False,False,True
+66680,6,95.0,19136,J. Ryerson,7.0,Borussia Dortmund,False,False,True
+66677,6,31.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66677,6,84.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66678,6,18.0,20555,S. van den Berg,6.0,Bayer 04 Leverkusen,False,True,False
+66678,6,59.0,19527,A. Grimaldo,6.0,Bayer 04 Leverkusen,False,False,False
+66678,6,65.0,18716,J. Hofmann,6.0,Bayer 04 Leverkusen,False,False,False
+66679,6,68.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66679,6,88.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66681,6,27.0,18655,F. Neuhaus,87.0,Borussia Mönchengladbach,False,False,False
+66681,6,36.0,18574,A. Plea,87.0,Borussia Mönchengladbach,False,False,False
+66681,6,48.0,18574,A. Plea,87.0,Borussia Mönchengladbach,False,False,False
+66681,6,68.0,18406,A. Losilla,129.0,VfL Bochum,False,False,False
+66682,6,59.0,18280,J. Beste,199.0,1. FC Heidenheim 1846,False,False,False
+66675,6,20.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66675,6,26.0,20559,C. Lukeba,1635.0,RB Leipzig,False,False,False
+66675,6,57.0,18898,H. Kane,40.0,FC Bayern München,True,False,False
+66675,6,70.0,18433,L. Sane,40.0,FC Bayern München,False,False,False
+66683,6,5.0,19297,M. Bader,118.0,SV Darmstadt 98,False,False,False
+66683,6,25.0,18299,T. Skarke,118.0,SV Darmstadt 98,False,False,False
+66683,6,50.0,18534,M. Mehlem,118.0,SV Darmstadt 98,False,False,False
+66683,6,62.0,18279,T. Kempe,118.0,SV Darmstadt 98,True,False,False
+66683,6,70.0,20577,O. Deman,134.0,SV Werder Bremen,False,False,False
+66683,6,79.0,19184,M. Veljkovic,134.0,SV Werder Bremen,False,False,False
+66676,6,5.0,18337,V. Grifo,112.0,SC Freiburg,True,False,False
+66676,6,56.0,18680,P. Lienhart,112.0,SC Freiburg,False,False,False
+66689,7,22.0,18655,F. Neuhaus,87.0,Borussia Mönchengladbach,False,False,False
+66689,7,24.0,20646,B. Gruda,81.0,1. FSV Mainz 05,False,False,False
+66689,7,75.0,16207,Aymen Barkok,81.0,1. FSV Mainz 05,False,False,False
+66689,7,88.0,19101,J. Scally,87.0,Borussia Mönchengladbach,False,False,False
+66685,7,7.0,18661,N. Füllkrug,7.0,Borussia Dortmund,False,False,False
+66685,7,9.0,18845,R. Gosens,80.0,1. FC Union Berlin,False,False,False
+66685,7,31.0,18913,L. Bonucci,80.0,1. FC Union Berlin,True,False,False
+66685,7,49.0,18640,N. Schlotterbeck,7.0,Borussia Dortmund,False,False,False
+66685,7,54.0,18492,J. Brandt,7.0,Borussia Dortmund,False,False,False
+66685,7,71.0,19136,J. Ryerson,7.0,Borussia Dortmund,False,False,False
+66691,7,52.0,18299,T. Skarke,118.0,SV Darmstadt 98,False,False,False
+66691,7,70.0,18279,T. Kempe,118.0,SV Darmstadt 98,True,False,False
+66691,7,86.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66692,7,34.0,18377,Y. Gerhardt,131.0,VfL Wolfsburg,False,False,False
+66692,7,67.0,19545,S. Guirassy,16.0,VfB Stuttgart,True,False,False
+66692,7,78.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66692,7,82.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66690,7,8.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66690,7,17.0,19183,R. Schmid,134.0,SV Werder Bremen,False,False,False
+66690,7,29.0,18355,G. Prömel,175.0,TSG Hoffenheim,False,False,False
+66690,7,91.0,19775,J. Stage,134.0,SV Werder Bremen,False,False,False
+66690,7,92.0,18968,M. Bülter,175.0,TSG Hoffenheim,False,False,False
+66687,7,22.0,18716,J. Hofmann,6.0,Bayer 04 Leverkusen,False,False,False
+66687,7,32.0,19129,J. Frimpong,6.0,Bayer 04 Leverkusen,False,False,False
+66687,7,67.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66684,7,12.0,18581,K. Coman,40.0,FC Bayern München,False,False,False
+66684,7,25.0,18433,L. Sane,40.0,FC Bayern München,False,False,False
+66684,7,85.0,18581,K. Coman,40.0,FC Bayern München,False,False,False
+66688,7,39.0,6467,Larsson,91.0,Eintracht Frankfurt,False,False,False
+66688,7,72.0,18704,A. Knauff,91.0,Eintracht Frankfurt,False,False,False
+66693,8,67.0,18492,J. Brandt,7.0,Borussia Dortmund,False,False,False
+66694,8,16.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66694,8,81.0,19466,S. Katompa Mvumpa,16.0,VfB Stuttgart,False,False,False
+66694,8,88.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66695,8,15.0,17375,Paciencia,129.0,VfL Bochum,False,False,False
+66695,8,26.0,18500,R. Doan,112.0,SC Freiburg,False,False,False
+66695,8,47.0,18337,V. Grifo,112.0,SC Freiburg,True,False,True
+66696,8,13.0,19129,J. Frimpong,6.0,Bayer 04 Leverkusen,False,False,False
+66696,8,41.0,18637,M. Lacroix,131.0,VfL Wolfsburg,False,False,False
+66696,8,62.0,19527,A. Grimaldo,6.0,Bayer 04 Leverkusen,False,False,False
+66699,8,3.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66699,8,11.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,False,False,False
+66699,8,23.0,18704,A. Knauff,91.0,Eintracht Frankfurt,False,False,False
+66699,8,48.0,18634,E. Skhiri,91.0,Eintracht Frankfurt,False,False,True
+66701,8,1.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66701,8,24.0,18498,E. Forsberg,1635.0,RB Leipzig,False,False,False
+66701,8,32.0,18279,T. Kempe,118.0,SV Darmstadt 98,True,False,False
+66701,8,76.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66697,8,11.0,15424,Coman,40.0,FC Bayern München,False,False,False
+66697,8,16.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66697,8,43.0,19551,A. Caci,81.0,1. FSV Mainz 05,False,False,False
+66697,8,59.0,18648,L. Goretzka,40.0,FC Bayern München,False,False,False
+66698,8,9.0,18731,F. Kainz,65.0,1. FC Köln,True,False,False
+66698,8,63.0,14744,Elvedi,87.0,Borussia Mönchengladbach,False,False,False
+66698,8,77.0,18731,F. Kainz,65.0,1. FC Köln,True,False,False
+66698,8,90.0,15274,L. Waldschmidt,65.0,1. FC Köln,False,False,False
+66700,8,17.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,False,False,False
+66700,8,18.0,18280,J. Beste,199.0,1. FC Heidenheim 1846,False,False,False
+66700,8,29.0,18976,P. Tietz,95.0,FC Augsburg,False,False,False
+66700,8,41.0,16419,Pedersen,95.0,FC Augsburg,False,False,False
+66700,8,42.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66700,8,64.0,16197,Uduokhai,95.0,FC Augsburg,False,False,False
+66700,8,87.0,18554,E. Rexhbiecaj,95.0,FC Augsburg,True,False,False
+66708,9,21.0,18602,K. Stöger,129.0,VfL Bochum,True,False,False
+66708,9,59.0,18499,K. Schlotterbeck,81.0,1. FSV Mainz 05,False,True,False
+66708,9,82.0,18499,K. Schlotterbeck,129.0,VfL Bochum,False,False,False
+66708,9,96.0,19113,T. Krauß,81.0,1. FSV Mainz 05,False,False,True
+66702,9,51.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66702,9,56.0,18433,L. Sane,40.0,FC Bayern München,False,False,False
+66702,9,60.0,18700,J. Musiala,40.0,FC Bayern München,False,False,False
+66702,9,64.0,18433,L. Sane,40.0,FC Bayern München,False,False,False
+66702,9,69.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66702,9,72.0,514,T. Müller,40.0,FC Bayern München,False,False,False
+66702,9,76.0,18700,J. Musiala,40.0,FC Bayern München,False,False,False
+66702,9,88.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66706,9,4.0,18574,A. Plea,87.0,Borussia Mönchengladbach,False,False,False
+66706,9,38.0,20199,E. Dinkci,199.0,1. FC Heidenheim 1846,False,False,False
+66706,9,52.0,18574,A. Plea,87.0,Borussia Mönchengladbach,False,False,False
+66707,9,38.0,9415,Knoche,134.0,SV Werder Bremen,False,True,False
+66707,9,75.0,18981,M. Duksch,134.0,SV Werder Bremen,False,False,False
+66709,9,17.0,18976,P. Tietz,95.0,FC Augsburg,False,False,False
+66709,9,35.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66709,9,45.0,19739,L. Majer,131.0,VfL Wolfsburg,True,False,False
+66709,9,79.0,18785,S. Bornauw,95.0,FC Augsburg,False,True,False
+66709,9,82.0,14436,Engels,95.0,FC Augsburg,False,False,False
+66710,9,5.0,18355,G. Prömel,175.0,TSG Hoffenheim,False,False,False
+66710,9,21.0,18379,W. Weghorst,175.0,TSG Hoffenheim,True,False,False
+66710,9,61.0,18304,C. Führich,16.0,VfB Stuttgart,False,False,False
+66710,9,66.0,18366,R. Skov,175.0,TSG Hoffenheim,False,False,False
+66710,9,74.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66703,9,15.0,14551,T. Werner,1635.0,RB Leipzig,True,False,False
+66703,9,40.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66703,9,43.0,18358,D. Raum,1635.0,RB Leipzig,False,False,False
+66703,9,45.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66703,9,88.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66703,9,92.0,18529,C. Baumgartner,1635.0,RB Leipzig,False,False,False
+66705,9,8.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,True,False,False
+66705,9,24.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,False,False,False
+66705,9,45.0,18567,M. Sabitzer,7.0,Borussia Dortmund,False,False,True
+66705,9,55.0,18592,Y. Moukoko,7.0,Borussia Dortmund,False,False,False
+66705,9,68.0,20775,F. Chaibi,91.0,Eintracht Frankfurt,False,False,False
+66705,9,82.0,18492,J. Brandt,7.0,Borussia Dortmund,False,False,False
+66704,9,36.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,False,False,False
+66704,9,61.0,20776,N. Atubolu,6.0,Bayer 04 Leverkusen,False,True,False
+66704,9,70.0,18340,M. Gulde,112.0,SC Freiburg,False,False,False
+66719,10,25.0,19226,T. Asano,129.0,VfL Bochum,False,False,False
+66719,10,43.0,18443,F. Nürnberger,118.0,SV Darmstadt 98,False,False,False
+66719,10,54.0,19226,T. Asano,129.0,VfL Bochum,False,False,False
+66712,10,3.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,False,False,False
+66712,10,14.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,False,False,False
+66712,10,82.0,20804,N. Ferri,91.0,Eintracht Frankfurt,False,False,False
+66713,10,7.0,14393,L. Höler,112.0,SC Freiburg,False,False,False
+66713,10,25.0,19473,J. Siebatcheu,87.0,Borussia Mönchengladbach,False,False,False
+66713,10,29.0,18574,A. Plea,87.0,Borussia Mönchengladbach,False,False,False
+66713,10,39.0,16276,Julian Weigl,87.0,Borussia Mönchengladbach,True,False,False
+66713,10,70.0,20805,V. Weißhaupt,112.0,SC Freiburg,False,False,False
+66713,10,90.0,18337,V. Grifo,112.0,SC Freiburg,False,False,True
+66715,10,76.0,17731,Jae-Sung Lee,81.0,1. FSV Mainz 05,False,False,False
+66715,10,80.0,18519,L. Barreiro,81.0,1. FSV Mainz 05,False,False,False
+66716,10,16.0,19086,L. Maina,65.0,1. FC Köln,False,False,False
+66716,10,25.0,18976,P. Tietz,95.0,FC Augsburg,False,False,False
+66717,10,9.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,False,False,False
+66717,10,45.0,19527,A. Grimaldo,6.0,Bayer 04 Leverkusen,False,False,True
+66717,10,56.0,18645,A. Stach,175.0,TSG Hoffenheim,False,False,False
+66717,10,58.0,18379,W. Weghorst,175.0,TSG Hoffenheim,False,False,False
+66717,10,70.0,19527,A. Grimaldo,6.0,Bayer 04 Leverkusen,False,False,False
+66711,10,4.0,19198,D. Upamecano,40.0,FC Bayern München,False,False,False
+66711,10,9.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66711,10,72.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66711,10,93.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66714,10,7.0,18422,M. Ducksch,134.0,SV Werder Bremen,False,False,False
+66714,10,37.0,20782,V. Cerny,131.0,VfL Wolfsburg,False,False,False
+66714,10,59.0,19764,K. Paredes,131.0,VfL Wolfsburg,False,False,False
+66714,10,65.0,19151,R. Borre,134.0,SV Werder Bremen,False,False,False
+66718,10,70.0,19780,J. Schöppner,199.0,1. FC Heidenheim 1846,False,False,False
+66718,10,90.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,False,False,False
+66723,11,16.0,20148,T. Cvancara,87.0,Borussia Mönchengladbach,False,False,False
+66723,11,42.0,20828,R. Reitz,87.0,Borussia Mönchengladbach,False,False,False
+66723,11,64.0,20147,F. Honorat,87.0,Borussia Mönchengladbach,False,False,False
+66723,11,71.0,18574,A. Plea,87.0,Borussia Mönchengladbach,False,False,False
+66720,11,14.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66720,11,44.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66720,11,69.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,False,False,False
+66720,11,71.0,18280,J. Beste,199.0,1. FC Heidenheim 1846,False,False,False
+66720,11,72.0,18618,R. Guerreiro,40.0,FC Bayern München,False,False,False
+66720,11,85.0,657,Choupo-Moting,40.0,FC Bayern München,False,False,False
+66726,11,53.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66727,11,36.0,18661,N. Füllkrug,7.0,Borussia Dortmund,False,False,False
+66727,11,42.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66727,11,83.0,19545,S. Guirassy,16.0,VfB Stuttgart,True,False,False
+66725,11,25.0,19319,L. Daschner,129.0,VfL Bochum,False,False,False
+66725,11,54.0,18521,D. Selke,65.0,1. FC Köln,False,False,False
+66722,11,23.0,19527,A. Grimaldo,6.0,Bayer 04 Leverkusen,False,False,False
+66722,11,57.0,20867,O. Kossounou,6.0,Bayer 04 Leverkusen,False,False,False
+66722,11,73.0,19623,J. Tah,6.0,Bayer 04 Leverkusen,False,False,False
+66722,11,83.0,20868,N. Tella,6.0,Bayer 04 Leverkusen,False,False,False
+66724,11,45.0,18422,M. Ducksch,134.0,SV Werder Bremen,True,False,True
+66724,11,50.0,19151,R. Borre,134.0,SV Werder Bremen,False,False,False
+66724,11,65.0,18634,E. Skhiri,91.0,Eintracht Frankfurt,False,False,False
+66724,11,75.0,19592,H. Smolcic,91.0,Eintracht Frankfurt,False,False,False
+66721,11,6.0,20256,X. Simons,1635.0,RB Leipzig,False,False,False
+66721,11,45.0,19090,M. Röhl,112.0,SC Freiburg,False,False,True
+66721,11,78.0,20224,L. Openda,1635.0,RB Leipzig,True,False,False
+66721,11,80.0,18529,C. Baumgartner,1635.0,RB Leipzig,False,False,False
+66734,12,19.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66729,12,13.0,20828,R. Reitz,87.0,Borussia Mönchengladbach,False,False,False
+66729,12,28.0,19130,K. Kone,87.0,Borussia Mönchengladbach,False,False,False
+66729,12,30.0,18567,M. Sabitzer,7.0,Borussia Dortmund,False,False,False
+66729,12,33.0,18661,N. Füllkrug,7.0,Borussia Dortmund,False,False,False
+66729,12,45.0,19460,J. Bynoe-Gittens,7.0,Borussia Dortmund,False,False,False
+66729,12,90.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,True
+66730,12,39.0,18339,E. Demirovic,95.0,FC Augsburg,True,False,False
+66730,12,88.0,16260,Kevin Volland,80.0,1. FC Union Berlin,False,False,False
+66731,12,18.0,18604,M. Honsak,118.0,SV Darmstadt 98,False,False,False
+66731,12,35.0,14393,L. Höler,112.0,SC Freiburg,False,False,False
+66733,12,9.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66733,12,52.0,14513,"Poulsen, Yussuf",1635.0,RB Leipzig,False,False,False
+66733,12,67.0,20891,Rogerio,131.0,VfL Wolfsburg,False,False,False
+66736,12,8.0,20577,O. Deman,6.0,Bayer 04 Leverkusen,False,True,False
+66736,12,43.0,19129,J. Frimpong,6.0,Bayer 04 Leverkusen,False,False,False
+66736,12,76.0,19527,A. Grimaldo,6.0,Bayer 04 Leverkusen,False,False,False
+66732,12,1.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66732,12,26.0,16929,W. Anton,91.0,Eintracht Frankfurt,False,True,False
+66732,12,45.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,True
+66735,12,39.0,16304,M. Ritter,81.0,1. FSV Mainz 05,False,False,False
+66735,12,48.0,18366,R. Skov,175.0,TSG Hoffenheim,False,False,False
+66746,13,60.0,18521,D. Selke,65.0,1. FC Köln,False,False,False
+66739,13,29.0,20224,L. Openda,1635.0,RB Leipzig,True,False,False
+66739,13,44.0,14513,"Poulsen, Yussuf",1635.0,RB Leipzig,False,False,False
+66739,13,45.0,18576,B. Gimber,199.0,1. FC Heidenheim 1846,False,False,True
+66742,13,58.0,18574,A. Plea,87.0,Borussia Mönchengladbach,True,False,False
+66742,13,61.0,18379,W. Weghorst,175.0,TSG Hoffenheim,False,False,False
+66742,13,80.0,20038,N. Ngoumou,87.0,Borussia Mönchengladbach,False,False,False
+66743,13,19.0,20907,P. Osterhage,129.0,VfL Bochum,False,False,False
+66743,13,39.0,20908,Bernardo,129.0,VfL Bochum,False,False,False
+66743,13,45.0,19593,M. Svanberg,131.0,VfL Wolfsburg,False,False,True
+66743,13,87.0,18308,C. Antwi-Adjej,129.0,VfL Bochum,False,False,False
+66745,13,17.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66745,13,75.0,19545,S. Guirassy,16.0,VfB Stuttgart,True,False,False
+66741,13,69.0,13007,Gregoritsch,112.0,SC Freiburg,False,False,False
+66740,13,5.0,19136,J. Ryerson,7.0,Borussia Dortmund,False,False,False
+66740,13,79.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66744,13,35.0,19463,F. Jensen,95.0,FC Augsburg,False,False,False
+66744,13,58.0,17881,Iago,95.0,FC Augsburg,False,False,False
+66744,13,78.0,20911,F. Dahmen,91.0,Eintracht Frankfurt,False,True,False
+66752,14,32.0,19504,E. Masovic,175.0,TSG Hoffenheim,False,True,False
+66752,14,43.0,18327,A. Kramaric,175.0,TSG Hoffenheim,False,False,False
+66752,14,76.0,18416,I. Bebou,175.0,TSG Hoffenheim,False,False,False
+66752,14,90.0,17375,Paciencia,129.0,VfL Bochum,False,False,False
+66748,14,22.0,16260,Kevin Volland,80.0,1. FC Union Berlin,True,False,False
+66748,14,50.0,18271,Hollerbach,80.0,1. FC Union Berlin,False,False,False
+66748,14,75.0,19195,M. Kaufmann,80.0,1. FC Union Berlin,False,False,False
+66748,14,77.0,18574,A. Plea,87.0,Borussia Mönchengladbach,False,False,False
+66749,14,12.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,False,False,False
+66749,14,31.0,19598,D. Ebimbe,91.0,Eintracht Frankfurt,False,False,False
+66749,14,36.0,6467,Larsson,91.0,Eintracht Frankfurt,False,False,False
+66749,14,44.0,15977,J. Kimmich,40.0,FC Bayern München,False,False,False
+66749,14,50.0,19598,D. Ebimbe,91.0,Eintracht Frankfurt,False,False,False
+66749,14,60.0,18704,A. Knauff,91.0,Eintracht Frankfurt,False,False,False
+66750,14,74.0,18815,M. Gregoritsch,112.0,SC Freiburg,False,False,False
+66753,14,39.0,19288,N. Stark,134.0,SV Werder Bremen,False,False,False
+66753,14,68.0,18422,M. Ducksch,134.0,SV Werder Bremen,False,False,False
+66755,14,42.0,19780,J. Schöppner,199.0,1. FC Heidenheim 1846,False,False,False
+66755,14,52.0,18299,T. Skarke,118.0,SV Darmstadt 98,False,False,False
+66755,14,60.0,7100,Maloney,118.0,SV Darmstadt 98,False,True,False
+66755,14,69.0,18405,P. Mainka,199.0,1. FC Heidenheim 1846,False,False,False
+66755,14,71.0,18405,P. Mainka,199.0,1. FC Heidenheim 1846,False,False,False
+66747,14,32.0,18717,R. Bensebaini,1635.0,RB Leipzig,False,True,False
+66747,14,45.0,11852,N. Süle,7.0,Borussia Dortmund,False,False,True
+66747,14,54.0,18529,C. Baumgartner,1635.0,RB Leipzig,False,False,False
+66747,14,91.0,14513,"Poulsen, Yussuf",1635.0,RB Leipzig,False,False,True
+66747,14,93.0,18661,N. Füllkrug,7.0,Borussia Dortmund,False,False,True
+66754,14,40.0,18304,C. Führich,16.0,VfB Stuttgart,False,False,False
+66754,14,47.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,False,False,False
+66761,15,7.0,19151,R. Borre,134.0,SV Werder Bremen,False,False,False
+66761,15,45.0,20828,R. Reitz,87.0,Borussia Mönchengladbach,False,False,False
+66761,15,49.0,20828,R. Reitz,87.0,Borussia Mönchengladbach,False,False,False
+66761,15,76.0,18422,M. Ducksch,134.0,SV Werder Bremen,False,False,False
+66760,15,12.0,18446,M. Pieringer,199.0,1. FC Heidenheim 1846,False,False,False
+66762,15,50.0,19226,T. Asano,129.0,VfL Bochum,False,False,True
+66762,15,54.0,17375,Paciencia,129.0,VfL Bochum,False,False,False
+66762,15,78.0,18602,K. Stöger,129.0,VfL Bochum,True,False,False
+66763,15,23.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66763,15,35.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66764,15,63.0,19739,L. Majer,131.0,VfL Wolfsburg,False,False,False
+66757,15,34.0,18751,L. Klostermann,1635.0,RB Leipzig,False,False,False
+66757,15,42.0,17377,O. Kabak,175.0,TSG Hoffenheim,False,False,False
+66757,15,71.0,18498,E. Forsberg,1635.0,RB Leipzig,False,False,False
+66757,15,74.0,20514,M. Simakan,1635.0,RB Leipzig,False,False,False
+66758,15,72.0,18815,M. Gregoritsch,112.0,SC Freiburg,False,False,False
+66758,15,95.0,16923,R. Sallai,112.0,SC Freiburg,False,False,True
+66759,15,14.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66759,15,52.0,19129,J. Frimpong,6.0,Bayer 04 Leverkusen,False,False,False
+66759,15,57.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,False,False,False
+66756,15,2.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66756,15,55.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66756,15,63.0,20947,Kim Min-Jae,40.0,FC Bayern München,False,False,False
+66772,16,46.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66772,16,75.0,19557,Justin Njinmah,134.0,SV Werder Bremen,False,False,False
+66765,16,29.0,14483,"Brandt, Julian",7.0,Borussia Dortmund,False,False,False
+66765,16,43.0,15630,van den Bergh,81.0,1. FSV Mainz 05,False,False,False
+66771,16,14.0,18327,A. Kramaric,175.0,TSG Hoffenheim,True,False,False
+66771,16,23.0,18971,L. Pfeiffer,118.0,SV Darmstadt 98,False,False,False
+66771,16,28.0,18416,I. Bebou,175.0,TSG Hoffenheim,False,False,False
+66771,16,57.0,18299,T. Skarke,118.0,SV Darmstadt 98,False,False,False
+66771,16,67.0,18416,I. Bebou,175.0,TSG Hoffenheim,False,False,False
+66771,16,86.0,18299,T. Skarke,118.0,SV Darmstadt 98,False,False,False
+66766,16,55.0,18271,Hollerbach,80.0,1. FC Union Berlin,False,False,False
+66766,16,78.0,20836,D. Fofana,80.0,1. FC Union Berlin,False,False,False
+66768,16,30.0,18331,P. Schick,6.0,Bayer 04 Leverkusen,False,False,False
+66768,16,32.0,18331,P. Schick,6.0,Bayer 04 Leverkusen,False,False,False
+66768,16,45.0,18331,P. Schick,6.0,Bayer 04 Leverkusen,False,False,False
+66768,16,69.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66769,16,27.0,19145,Max Wöber,87.0,Borussia Mönchengladbach,False,False,False
+66769,16,93.0,19756,A. Buta,91.0,Eintracht Frankfurt,False,False,True
+66769,16,97.0,16389,"Koch, Robin",91.0,Eintracht Frankfurt,False,False,True
+66770,16,33.0,20094,Jamal Musiala,40.0,FC Bayern München,False,False,False
+66770,16,43.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66770,16,45.0,18591,M. Arnold,131.0,VfL Wolfsburg,False,False,False
+66773,16,18.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66773,16,45.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66773,16,69.0,18304,C. Führich,16.0,VfB Stuttgart,False,False,False
+66774,16,7.0,14393,L. Höler,112.0,SC Freiburg,False,False,False
+66774,16,52.0,20199,E. Dinkci,199.0,1. FC Heidenheim 1846,False,False,False
+66774,16,64.0,14393,L. Höler,112.0,SC Freiburg,True,False,False
+66774,16,84.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,False,False,False
+66774,16,92.0,3879,M. Ginter,199.0,1. FC Heidenheim 1846,False,True,True
+66775,17,18.0,18700,J. Musiala,40.0,FC Bayern München,False,False,False
+66775,17,70.0,18700,J. Musiala,40.0,FC Bayern München,False,False,False
+66775,17,91.0,18898,H. Kane,40.0,FC Bayern München,False,False,True
+66776,17,7.0,18704,A. Knauff,91.0,Eintracht Frankfurt,False,False,False
+66778,17,12.0,20782,V. Cerny,131.0,VfL Wolfsburg,False,False,False
+66778,17,61.0,19302,S. Widmer,81.0,1. FSV Mainz 05,False,False,False
+66780,17,29.0,16084,Davie Selke,65.0,1. FC Köln,False,False,False
+66780,17,55.0,19429,A. Beck,199.0,1. FC Heidenheim 1846,False,False,False
+66782,17,90.0,19318,E. Palacios,6.0,Bayer 04 Leverkusen,False,False,True
+66783,17,24.0,14483,"Brandt, Julian",7.0,Borussia Dortmund,False,False,False
+66783,17,47.0,3426,Marco Reus,7.0,Borussia Dortmund,False,False,False
+66783,17,90.0,18592,Y. Moukoko,7.0,Borussia Dortmund,False,False,True
+66781,17,64.0,20907,P. Osterhage,129.0,VfL Bochum,False,False,False
+66781,17,93.0,19288,N. Stark,134.0,SV Werder Bremen,False,False,True
+66779,17,1.0,18333,R. Hack,87.0,Borussia Mönchengladbach,False,False,False
+66779,17,19.0,18333,R. Hack,87.0,Borussia Mönchengladbach,False,False,False
+66779,17,55.0,17810,Josha Vagnoman,16.0,VfB Stuttgart,False,False,False
+66786,18,37.0,14393,L. Höler,112.0,SC Freiburg,False,False,False
+66786,18,55.0,18337,V. Grifo,112.0,SC Freiburg,False,False,False
+66786,18,57.0,18379,W. Weghorst,175.0,TSG Hoffenheim,False,False,False
+66786,18,77.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66786,18,85.0,16923,R. Sallai,112.0,SC Freiburg,False,False,False
+66789,18,12.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66789,18,58.0,18661,N. Füllkrug,7.0,Borussia Dortmund,True,False,False
+66789,18,61.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66789,18,90.0,18592,Y. Moukoko,7.0,Borussia Dortmund,False,False,True
+66790,18,50.0,20969,M. Bero,129.0,VfL Bochum,False,False,False
+66791,18,7.0,20782,V. Cerny,131.0,VfL Wolfsburg,False,False,False
+66791,18,45.0,20970,M. Jenz,199.0,1. FC Heidenheim 1846,False,False,True
+66792,18,35.0,20287,N. Nkounkou,91.0,Eintracht Frankfurt,False,False,False
+66792,18,51.0,18704,A. Knauff,91.0,Eintracht Frankfurt,False,False,False
+66792,18,62.0,18451,J. Justvan,118.0,SV Darmstadt 98,False,False,False
+66792,18,90.0,19118,C. Klarer,118.0,SV Darmstadt 98,False,False,True
+66785,18,7.0,2090,Kyah Simon,1635.0,RB Leipzig,False,False,False
+66785,18,47.0,17390,Alex Telles,6.0,Bayer 04 Leverkusen,False,False,False
+66785,18,56.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66785,18,63.0,19623,J. Tah,6.0,Bayer 04 Leverkusen,False,False,False
+66785,18,91.0,19186,P. Hincapie,6.0,Bayer 04 Leverkusen,False,False,True
+66784,18,59.0,19055,M. Weiser,134.0,SV Werder Bremen,False,False,False
+66788,18,26.0,19473,J. Siebatcheu,87.0,Borussia Mönchengladbach,False,False,False
+66788,18,47.0,18976,P. Tietz,95.0,FC Augsburg,False,False,False
+66788,18,51.0,20971,A. Engels,95.0,FC Augsburg,False,False,False
+66738,13,46.0,18618,R. Guerreiro,40.0,FC Bayern München,False,False,False
+66796,19,73.0,19578,M. Götze,91.0,Eintracht Frankfurt,False,False,False
+66797,19,37.0,19153,F. Alidou,65.0,1. FC Köln,False,False,False
+66797,19,40.0,19764,K. Paredes,131.0,VfL Wolfsburg,False,False,False
+66798,19,29.0,20199,E. Dinkci,199.0,1. FC Heidenheim 1846,False,False,False
+66798,19,45.0,18327,A. Kramaric,175.0,TSG Hoffenheim,True,False,True
+66799,19,9.0,18422,M. Ducksch,134.0,SV Werder Bremen,True,False,False
+66799,19,28.0,18337,V. Grifo,112.0,SC Freiburg,True,False,False
+66799,19,53.0,19557,Justin Njinmah,134.0,SV Werder Bremen,False,False,False
+66800,19,23.0,19688,Pavlovic,40.0,FC Bayern München,False,False,False
+66800,19,45.0,17769,Alphonso Davies,40.0,FC Bayern München,False,False,True
+66800,19,52.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66800,19,58.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66800,19,,18339,E. Demirovic,95.0,FC Augsburg,True,False,False
+66801,19,25.0,20034,E. Millot,16.0,VfB Stuttgart,True,False,False
+66801,19,30.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66801,19,32.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66801,19,48.0,17909,J. Leweling,16.0,VfB Stuttgart,False,False,False
+66801,19,55.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66801,19,56.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66801,19,75.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66794,19,62.0,19536,Benedict Hollerbach,80.0,1. FC Union Berlin,False,False,False
+66793,19,6.0,18661,N. Füllkrug,7.0,Borussia Dortmund,True,False,False
+66793,19,45.0,18640,N. Schlotterbeck,129.0,VfL Bochum,False,True,False
+66793,19,72.0,18661,N. Füllkrug,7.0,Borussia Dortmund,False,False,False
+66793,19,91.0,18661,N. Füllkrug,7.0,Borussia Dortmund,True,False,True
+66802,20,35.0,18490,N. Elvedi,87.0,Borussia Mönchengladbach,False,False,False
+66802,20,45.0,19688,Pavlovic,40.0,FC Bayern München,False,False,False
+66802,20,70.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66802,20,86.0,19480,M. de Ligt,40.0,FC Bayern München,False,False,False
+66804,20,3.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66804,20,7.0,18304,C. Führich,16.0,VfB Stuttgart,False,False,False
+66804,20,45.0,19309,L. Kübler,112.0,SC Freiburg,False,False,True
+66804,20,74.0,17005,"Mittelstädt, Maximilian",16.0,VfB Stuttgart,False,False,False
+66806,20,2.0,18422,M. Ducksch,134.0,SV Werder Bremen,False,False,False
+66808,20,33.0,19772,M. Broschinski,129.0,VfL Bochum,False,False,False
+66808,20,91.0,18339,E. Demirovic,95.0,FC Augsburg,True,False,True
+66810,20,33.0,20868,N. Tella,6.0,Bayer 04 Leverkusen,False,False,False
+66810,20,52.0,20868,N. Tella,6.0,Bayer 04 Leverkusen,False,False,False
+66807,20,68.0,19153,F. Alidou,65.0,1. FC Köln,False,False,False
+66807,20,80.0,18496,J. Thielmann,65.0,1. FC Köln,False,False,False
+66805,20,6.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66805,20,58.0,19739,L. Majer,131.0,VfL Wolfsburg,False,False,False
+66805,20,66.0,18355,G. Prömel,175.0,TSG Hoffenheim,False,False,False
+66805,20,70.0,19739,L. Majer,131.0,VfL Wolfsburg,True,False,False
+66803,20,11.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66803,20,48.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66787,18,53.0,19126,J. Burkardt,81.0,1. FSV Mainz 05,False,False,True
+66787,18,58.0,18845,R. Gosens,80.0,1. FC Union Berlin,False,False,True
+66811,21,16.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66811,21,52.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,True
+66811,21,87.0,18661,N. Füllkrug,7.0,Borussia Dortmund,False,False,False
+66812,21,66.0,19609,D. Doekhi,80.0,1. FC Union Berlin,False,False,True
+66814,21,14.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,False,False,False
+66814,21,17.0,19772,M. Broschinski,129.0,VfL Bochum,False,False,False
+66817,21,12.0,7100,Maloney,199.0,1. FC Heidenheim 1846,False,False,False
+66817,21,18.0,18280,J. Beste,199.0,1. FC Heidenheim 1846,False,False,False
+66817,21,19.0,19183,R. Schmid,134.0,SV Werder Bremen,False,False,False
+66818,21,35.0,18976,P. Tietz,95.0,FC Augsburg,False,False,False
+66818,21,39.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66818,21,52.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66818,21,60.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66813,21,18.0,19335,"Stanisic, J.",6.0,Bayer 04 Leverkusen,False,False,False
+66813,21,50.0,19527,A. Grimaldo,6.0,Bayer 04 Leverkusen,False,False,False
+66813,21,95.0,19129,J. Frimpong,6.0,Bayer 04 Leverkusen,False,False,True
+66819,21,47.0,17005,"Mittelstädt, Maximilian",16.0,VfB Stuttgart,False,False,True
+66819,21,49.0,17909,J. Leweling,16.0,VfB Stuttgart,False,False,True
+66819,21,73.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66819,21,76.0,19846,L. Ajorque,81.0,1. FSV Mainz 05,False,False,False
+66816,21,79.0,21134,M. Finkgräfe,65.0,1. FC Köln,False,False,False
+66816,21,94.0,18327,A. Kramaric,175.0,TSG Hoffenheim,False,False,True
+66824,22,70.0,19557,Justin Njinmah,134.0,SV Werder Bremen,False,False,False
+66822,22,64.0,18377,Y. Gerhardt,,,False,False,False
+66823,22,43.0,20555,S. van den Berg,81.0,1. FSV Mainz 05,False,False,False
+66825,22,84.0,21249,B. Aaronson,80.0,1. FC Union Berlin,False,False,False
+66827,22,45.0,19129,J. Frimpong,6.0,Bayer 04 Leverkusen,False,False,True
+66827,22,81.0,19155,A. Adli,6.0,Bayer 04 Leverkusen,False,False,False
+66827,22,87.0,18446,M. Pieringer,199.0,1. FC Heidenheim 1846,False,False,False
+66828,22,14.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66828,22,92.0,15441,Dahoud,16.0,VfB Stuttgart,False,False,True
+66828,22,95.0,18452,A. Seydel,118.0,SV Darmstadt 98,False,False,True
+66820,22,14.0,1575,Simons,1635.0,RB Leipzig,False,False,False
+66820,22,57.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66821,22,27.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,False,False,False
+66821,22,30.0,18500,R. Doan,112.0,SC Freiburg,False,False,False
+66821,22,36.0,18704,A. Knauff,91.0,Eintracht Frankfurt,False,False,False
+66821,22,45.0,18337,V. Grifo,112.0,SC Freiburg,True,False,True
+66821,22,72.0,18704,A. Knauff,91.0,Eintracht Frankfurt,False,False,False
+66821,22,90.0,18815,M. Gregoritsch,112.0,SC Freiburg,False,False,False
+66826,22,14.0,18700,J. Musiala,40.0,FC Bayern München,False,False,False
+66826,22,38.0,19226,T. Asano,129.0,VfL Bochum,False,False,False
+66826,22,78.0,14221,Stöger,,,True,False,False
+66826,22,87.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66832,23,3.0,14289,Granit Xhaka,6.0,Bayer 04 Leverkusen,False,False,False
+66832,23,8.0,18674,D. Kohr,81.0,1. FSV Mainz 05,False,False,False
+66832,23,68.0,15679,Andrich,6.0,Bayer 04 Leverkusen,False,False,False
+66831,23,4.0,19080,N. Dovedan,199.0,1. FC Heidenheim 1846,False,False,False
+66831,23,44.0,18845,R. Gosens,80.0,1. FC Union Berlin,False,False,False
+66831,23,45.0,18876,A. Schäfer,80.0,1. FC Union Berlin,False,False,True
+66831,23,71.0,18280,J. Beste,199.0,1. FC Heidenheim 1846,False,False,False
+66834,23,28.0,18222,Gamboa,87.0,Borussia Mönchengladbach,False,True,False
+66834,23,35.0,16276,Julian Weigl,87.0,Borussia Mönchengladbach,True,False,False
+66834,23,72.0,20828,R. Reitz,87.0,Borussia Mönchengladbach,False,False,False
+66834,23,75.0,11550,"Hofmann, Philipp",129.0,VfL Bochum,False,False,False
+66834,23,78.0,19473,J. Siebatcheu,87.0,Borussia Mönchengladbach,False,False,False
+66834,23,87.0,18499,K. Schlotterbeck,129.0,VfL Bochum,False,False,False
+66834,23,96.0,20147,F. Honorat,87.0,Borussia Mönchengladbach,False,False,True
+66835,23,9.0,21257,C. Zimmermann,134.0,SV Werder Bremen,False,True,False
+66835,23,33.0,18451,J. Justvan,118.0,SV Darmstadt 98,False,False,False
+66837,23,53.0,20034,E. Millot,16.0,VfB Stuttgart,False,False,False
+66837,23,62.0,20035,E. Martel,65.0,1. FC Köln,False,False,False
+66829,23,56.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66829,23,70.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66829,23,90.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66833,23,2.0,18637,M. Lacroix,131.0,VfL Wolfsburg,False,False,False
+66833,23,14.0,16926,P.Max,91.0,Eintracht Frankfurt,False,False,False
+66833,23,36.0,18441,K. Behrens,131.0,VfL Wolfsburg,False,False,False
+66833,23,92.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,False,False,True
+66830,23,2.0,18416,I. Bebou,175.0,TSG Hoffenheim,False,False,False
+66830,23,21.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66830,23,25.0,18640,N. Schlotterbeck,7.0,Borussia Dortmund,False,False,False
+66830,23,61.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66830,23,64.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66836,23,19.0,18337,V. Grifo,112.0,SC Freiburg,True,False,False
+66836,23,72.0,18548,F. Uduokhai,95.0,FC Augsburg,False,False,False
+66836,23,80.0,20971,A. Engels,95.0,FC Augsburg,False,False,False
+66839,24,12.0,18715,C. Günter,112.0,SC Freiburg,False,False,False
+66839,24,35.0,19490,M. Tel,40.0,FC Bayern München,False,False,False
+66839,24,75.0,18700,J. Musiala,40.0,FC Bayern München,False,False,False
+66839,24,87.0,14393,L. Höler,112.0,SC Freiburg,False,False,False
+66838,24,41.0,19423,K. Adeyemi,7.0,Borussia Dortmund,False,False,False
+66838,24,90.0,21261,I. Maatsen,7.0,Borussia Dortmund,False,False,False
+66841,24,12.0,19126,J. Burkardt,81.0,1. FSV Mainz 05,False,False,False
+66841,24,55.0,20038,N. Ngoumou,87.0,Borussia Mönchengladbach,False,False,False
+66844,24,7.0,21262,M. Wittek,129.0,VfL Bochum,False,False,False
+66844,24,30.0,18419,D. Olmo,1635.0,RB Leipzig,False,False,False
+66844,24,68.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66844,24,71.0,21263,I. Ordets,1635.0,RB Leipzig,False,True,False
+66844,24,72.0,14513,"Poulsen, Yussuf",1635.0,RB Leipzig,False,False,False
+66845,24,38.0,18576,B. Gimber,91.0,Eintracht Frankfurt,False,True,False
+66845,24,55.0,20287,N. Nkounkou,91.0,Eintracht Frankfurt,False,False,False
+66845,24,59.0,18446,M. Pieringer,199.0,1. FC Heidenheim 1846,False,False,False
+66846,24,2.0,18976,P. Tietz,95.0,FC Augsburg,False,False,False
+66846,24,12.0,19463,F. Jensen,95.0,FC Augsburg,False,False,False
+66846,24,20.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66846,24,25.0,18654,R. Vargas,95.0,FC Augsburg,False,False,False
+66846,24,29.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66846,24,86.0,18976,P. Tietz,95.0,FC Augsburg,False,False,False
+66840,24,14.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66840,24,50.0,18864,J. Maehle,131.0,VfL Wolfsburg,False,False,False
+66840,24,54.0,19545,S. Guirassy,16.0,VfB Stuttgart,True,False,False
+66840,24,77.0,18488,J. Vagnoman,16.0,VfB Stuttgart,False,False,False
+66840,24,83.0,19021,L. Nmecha,131.0,VfL Wolfsburg,False,False,False
+66842,24,37.0,19129,J. Frimpong,6.0,Bayer 04 Leverkusen,False,False,False
+66842,24,73.0,19527,A. Grimaldo,6.0,Bayer 04 Leverkusen,False,False,False
+66843,24,8.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66843,24,44.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66843,24,92.0,21264,S. Alvero,134.0,SV Werder Bremen,False,False,True
+66855,25,19.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66855,25,65.0,18304,C. Führich,16.0,VfB Stuttgart,False,False,False
+66847,25,13.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66847,25,19.0,18648,L. Goretzka,40.0,FC Bayern München,False,False,False
+66847,25,31.0,18410,N. Amiri,81.0,1. FSV Mainz 05,False,False,False
+66847,25,45.0,18898,H. Kane,40.0,FC Bayern München,False,False,True
+66847,25,47.0,15523,T. Müller,40.0,FC Bayern München,False,False,False
+66847,25,61.0,18700,J. Musiala,40.0,FC Bayern München,False,False,False
+66847,25,66.0,16086,S. Gnabry,40.0,FC Bayern München,False,False,False
+66847,25,70.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66847,25,92.0,18648,L. Goretzka,40.0,FC Bayern München,False,False,True
+66848,25,3.0,21287,T. Isherwood,1635.0,RB Leipzig,False,True,False
+66848,25,50.0,18529,C. Baumgartner,1635.0,RB Leipzig,False,False,False
+66851,25,7.0,19153,F. Alidou,65.0,1. FC Köln,False,False,False
+66851,25,32.0,20147,F. Honorat,87.0,Borussia Mönchengladbach,False,False,False
+66851,25,64.0,19153,F. Alidou,65.0,1. FC Köln,False,False,False
+66851,25,71.0,15437,Hack,87.0,Borussia Mönchengladbach,False,False,False
+66851,25,73.0,15437,Hack,87.0,Borussia Mönchengladbach,False,False,False
+66851,25,79.0,21288,Downs,65.0,1. FC Köln,False,False,False
+66854,25,22.0,18780,J. Gouweleeuw,95.0,FC Augsburg,False,False,False
+66852,25,21.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66852,25,38.0,18360,J. Sancho,7.0,Borussia Dortmund,False,False,False
+66852,25,70.0,19557,Justin Njinmah,134.0,SV Werder Bremen,False,False,False
+66853,25,36.0,18251,M. Eggestein,112.0,SC Freiburg,False,False,False
+66853,25,53.0,13007,Gregoritsch,112.0,SC Freiburg,False,False,False
+66853,25,62.0,21263,I. Ordets,129.0,VfL Bochum,False,False,False
+66850,25,6.0,11002,Brooks,175.0,TSG Hoffenheim,False,False,False
+66850,25,32.0,16389,"Koch, Robin",91.0,Eintracht Frankfurt,False,False,False
+66850,25,51.0,19598,D. Ebimbe,91.0,Eintracht Frankfurt,False,False,False
+66850,25,64.0,14306,Mario Götze,91.0,Eintracht Frankfurt,False,False,False
+66849,25,37.0,20868,N. Tella,6.0,Bayer 04 Leverkusen,False,False,False
+66849,25,86.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,False,False,False
+66861,26,15.0,20760,X. Simons,1635.0,RB Leipzig,False,False,False
+66861,26,18.0,18368,S. Adamyan,65.0,1. FC Köln,False,False,False
+66861,26,63.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66861,26,67.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66861,26,70.0,18566,A. Haidara,1635.0,RB Leipzig,False,False,False
+66861,26,82.0,14513,"Poulsen, Yussuf",1635.0,RB Leipzig,False,False,False
+66857,26,50.0,21330,Y. Vertessen,80.0,1. FC Union Berlin,False,False,False
+66857,26,52.0,21249,B. Aaronson,80.0,1. FC Union Berlin,False,False,False
+66857,26,63.0,19055,M. Weiser,134.0,SV Werder Bremen,False,False,False
+66859,26,9.0,19035,P. Wimmer,131.0,VfL Wolfsburg,False,False,False
+66859,26,45.0,19223,A. Maier,95.0,FC Augsburg,False,False,True
+66859,26,61.0,19196,K. Jakic,95.0,FC Augsburg,False,False,False
+66859,26,79.0,19196,K. Jakic,95.0,FC Augsburg,False,False,False
+66860,26,45.0,19126,J. Burkardt,81.0,1. FSV Mainz 05,True,False,True
+66860,26,71.0,19126,J. Burkardt,81.0,1. FSV Mainz 05,False,False,False
+66863,26,9.0,18333,R. Hack,87.0,Borussia Mönchengladbach,False,False,False
+66863,26,66.0,20199,E. Dinkci,199.0,1. FC Heidenheim 1846,False,False,False
+66864,26,28.0,18299,T. Skarke,118.0,SV Darmstadt 98,False,False,False
+66864,26,36.0,18700,J. Musiala,40.0,FC Bayern München,False,False,False
+66864,26,45.0,18898,H. Kane,40.0,FC Bayern München,False,False,True
+66864,26,64.0,18700,J. Musiala,40.0,FC Bayern München,False,False,False
+66864,26,74.0,16086,S. Gnabry,40.0,FC Bayern München,False,False,False
+66864,26,90.0,19490,M. Tel,40.0,FC Bayern München,False,False,True
+66864,26,90.0,19453,O. Vilhelmsson,118.0,SV Darmstadt 98,False,False,True
+66862,26,16.0,20034,E. Millot,16.0,VfB Stuttgart,False,False,False
+66862,26,46.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,True
+66862,26,68.0,17909,J. Leweling,16.0,VfB Stuttgart,False,False,False
+66858,26,2.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,False,False,False
+66858,26,10.0,18500,R. Doan,112.0,SC Freiburg,False,False,False
+66858,26,40.0,19427,A. Hlozek,6.0,Bayer 04 Leverkusen,False,False,False
+66858,26,53.0,18331,P. Schick,6.0,Bayer 04 Leverkusen,False,False,False
+66858,26,79.0,19020,Y. Keitel,112.0,SC Freiburg,False,False,False
+66856,26,13.0,14306,Mario Götze,91.0,Eintracht Frankfurt,False,False,False
+66856,26,33.0,19423,K. Adeyemi,7.0,Borussia Dortmund,False,False,False
+66856,26,81.0,18353,M. Hummels,7.0,Borussia Dortmund,False,False,False
+66856,26,93.0,18556,E. Can,7.0,Borussia Dortmund,True,False,True
+66867,27,33.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66867,27,88.0,18670,R. Andrich,6.0,Bayer 04 Leverkusen,False,False,False
+66867,27,90.0,18331,P. Schick,6.0,Bayer 04 Leverkusen,False,False,True
+66869,27,7.0,18815,M. Gregoritsch,112.0,SC Freiburg,False,False,False
+66869,27,47.0,19090,M. Röhl,112.0,SC Freiburg,False,False,False
+66869,27,58.0,18500,R. Doan,112.0,SC Freiburg,False,False,False
+66870,27,45.0,18637,M. Lacroix,131.0,VfL Wolfsburg,False,False,True
+66870,27,84.0,19739,L. Majer,131.0,VfL Wolfsburg,False,False,False
+66865,27,10.0,19423,K. Adeyemi,7.0,Borussia Dortmund,False,False,False
+66865,27,83.0,19136,J. Ryerson,7.0,Borussia Dortmund,False,False,False
+66872,27,18.0,19223,A. Maier,95.0,FC Augsburg,False,False,False
+66872,27,33.0,18521,D. Selke,65.0,1. FC Köln,False,False,False
+66873,27,41.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66873,27,53.0,20022,A. Stiller,16.0,VfB Stuttgart,False,False,False
+66873,27,62.0,21353,A. Nübel,199.0,1. FC Heidenheim 1846,False,True,False
+66873,27,84.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,False,False,False
+66873,27,85.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,False,False,False
+66873,27,98.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,True
+66871,27,30.0,17664,P. Hofmann,129.0,VfL Bochum,False,False,False
+66871,27,48.0,17664,P. Hofmann,129.0,VfL Bochum,False,False,False
+66871,27,62.0,18299,T. Skarke,118.0,SV Darmstadt 98,False,False,False
+66871,27,76.0,19453,O. Vilhelmsson,118.0,SV Darmstadt 98,False,False,False
+66877,28,62.0,21357,M. Veljkovic,134.0,SV Werder Bremen,False,False,False
+66877,28,77.0,18701,Tuta,91.0,Eintracht Frankfurt,False,False,False
+66875,28,45.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,True,False,True
+66876,28,2.0,18566,A. Haidara,1635.0,RB Leipzig,False,False,False
+66876,28,18.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66876,28,44.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66876,28,54.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66876,28,59.0,18337,V. Grifo,112.0,SC Freiburg,False,False,False
+66879,28,33.0,20086,A. Hanche-Olsen,81.0,1. FSV Mainz 05,False,False,False
+66879,28,61.0,20646,B. Gruda,81.0,1. FSV Mainz 05,False,False,False
+66879,28,80.0,17731,Jae-Sung Lee,81.0,1. FSV Mainz 05,False,False,False
+66879,28,84.0,17731,Jae-Sung Lee,81.0,1. FSV Mainz 05,False,False,False
+66880,28,54.0,18099,Passlack,129.0,VfL Bochum,False,False,False
+66880,28,90.0,19135,S. Tigges,65.0,1. FC Köln,False,False,True
+66880,28,90.0,15274,L. Waldschmidt,65.0,1. FC Köln,False,False,True
+66882,28,38.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66882,28,45.0,16086,S. Gnabry,40.0,FC Bayern München,False,False,False
+66882,28,50.0,18639,K. Sessa,199.0,1. FC Heidenheim 1846,False,False,False
+66882,28,52.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,False,False,False
+66882,28,79.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,False,False,False
+66874,28,64.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66881,28,17.0,16906,Weghorst,175.0,TSG Hoffenheim,False,False,False
+66881,28,20.0,18327,A. Kramaric,175.0,TSG Hoffenheim,False,False,False
+66881,28,61.0,18339,E. Demirovic,95.0,FC Augsburg,False,False,False
+66881,28,90.0,18416,I. Bebou,175.0,TSG Hoffenheim,False,False,False
+66878,28,7.0,18516,R. Baku,131.0,VfL Wolfsburg,False,False,False
+66878,28,52.0,19286,K. Itakura,87.0,Borussia Mönchengladbach,False,False,False
+66878,28,58.0,20038,N. Ngoumou,87.0,Borussia Mönchengladbach,False,False,False
+66878,28,88.0,20828,R. Reitz,87.0,Borussia Mönchengladbach,False,False,False
+66889,29,47.0,18976,P. Tietz,,,False,False,False
+66889,29,47.0,20075,Phillip Tietz,80.0,1. FC Union Berlin,False,False,False
+66889,29,81.0,7357,Michel,,,False,False,False
+66883,29,65.0,18618,R. Guerreiro,40.0,FC Bayern München,False,False,False
+66883,29,90.0,11384,"Müller, Thomas",40.0,FC Bayern München,False,False,True
+66884,29,13.0,19759,Dani Olmo,1635.0,RB Leipzig,False,False,False
+66884,29,68.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66884,29,82.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66886,29,19.0,16429,Kaderabek,175.0,TSG Hoffenheim,False,False,False
+66886,29,47.0,19126,J. Burkardt,81.0,1. FSV Mainz 05,False,False,False
+66886,29,51.0,18742,P. Mwene,81.0,1. FSV Mainz 05,False,False,False
+66886,29,63.0,20646,B. Gruda,81.0,1. FSV Mainz 05,False,False,False
+66886,29,88.0,18615,K. Onisiwo,81.0,1. FSV Mainz 05,False,False,False
+66887,29,22.0,16044,Marcel Sabitzer,7.0,Borussia Dortmund,False,False,False
+66887,29,28.0,16044,Marcel Sabitzer,7.0,Borussia Dortmund,True,False,False
+66887,29,36.0,19145,Max Wöber,87.0,Borussia Mönchengladbach,False,False,False
+66888,29,81.0,18499,K. Schlotterbeck,199.0,1. FC Heidenheim 1846,False,True,False
+66888,29,90.0,18499,K. Schlotterbeck,129.0,VfL Bochum,False,False,False
+66890,29,11.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66890,29,17.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66890,29,37.0,17909,J. Leweling,16.0,VfB Stuttgart,False,False,False
+66891,29,36.0,18500,R. Doan,112.0,SC Freiburg,False,False,False
+66885,29,25.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,True,False,False
+66885,29,59.0,14289,Granit Xhaka,6.0,Bayer 04 Leverkusen,False,False,False
+66885,29,67.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,False,False,False
+66885,29,82.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,False,False,False
+66885,29,88.0,18494,F. Wirtz,6.0,Bayer 04 Leverkusen,False,False,False
+66895,30,13.0,18654,R. Vargas,95.0,FC Augsburg,False,False,False
+66895,30,55.0,20775,F. Chaibi,91.0,Eintracht Frankfurt,False,False,False
+66895,30,61.0,21390,Hugo Ekitike,91.0,Eintracht Frankfurt,False,False,False
+66895,30,90.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,False,False,True
+66896,30,43.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66897,30,57.0,19118,C. Klarer,118.0,SV Darmstadt 98,False,False,False
+66897,30,90.0,19453,O. Vilhelmsson,118.0,SV Darmstadt 98,False,False,False
+66898,30,36.0,18379,W. Weghorst,175.0,TSG Hoffenheim,False,False,False
+66898,30,39.0,18333,R. Hack,87.0,Borussia Mönchengladbach,False,False,False
+66898,30,58.0,18355,G. Prömel,175.0,TSG Hoffenheim,False,False,False
+66898,30,66.0,17377,O. Kabak,175.0,TSG Hoffenheim,False,False,False
+66898,30,78.0,18333,R. Hack,87.0,Borussia Mönchengladbach,False,False,False
+66898,30,89.0,18333,R. Hack,87.0,Borussia Mönchengladbach,False,False,False
+66898,30,91.0,18645,A. Stach,175.0,TSG Hoffenheim,False,False,True
+66900,30,42.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66900,30,69.0,19080,N. Dovedan,199.0,1. FC Heidenheim 1846,False,False,False
+66900,30,85.0,20224,L. Openda,1635.0,RB Leipzig,False,False,False
+66893,30,29.0,6631,Goretzka,40.0,FC Bayern München,False,False,False
+66893,30,,514,T. Müller,,,False,False,False
+66893,30,62.0,19490,M. Tel,40.0,FC Bayern München,False,False,False
+66893,30,66.0,514,T. Müller,40.0,FC Bayern München,False,False,False
+66893,30,91.0,21330,Y. Vertessen,80.0,1. FC Union Berlin,False,False,True
+66899,30,28.0,18422,M. Ducksch,134.0,SV Werder Bremen,True,False,False
+66899,30,50.0,18422,M. Ducksch,134.0,SV Werder Bremen,False,False,False
+66899,30,71.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66892,30,81.0,18661,N. Füllkrug,7.0,Borussia Dortmund,False,False,False
+66892,30,97.0,19335,"Stanisic, J.",6.0,Bayer 04 Leverkusen,False,False,True
+66894,30,6.0,13007,Gregoritsch,112.0,SC Freiburg,False,False,False
+66894,30,40.0,19126,J. Burkardt,81.0,1. FSV Mainz 05,False,False,False
+66907,31,34.0,18602,K. Stöger,129.0,VfL Bochum,False,False,False
+66907,31,47.0,18099,Passlack,129.0,VfL Bochum,False,False,True
+66907,31,64.0,18602,K. Stöger,129.0,VfL Bochum,False,False,False
+66907,31,73.0,18327,A. Kramaric,175.0,TSG Hoffenheim,False,False,False
+66907,31,84.0,18327,A. Kramaric,175.0,TSG Hoffenheim,False,False,False
+66901,31,9.0,18898,H. Kane,40.0,FC Bayern München,False,False,False
+66901,31,23.0,21390,Hugo Ekitike,91.0,Eintracht Frankfurt,False,False,False
+66902,31,23.0,20224,L. Openda,7.0,Borussia Dortmund,False,False,False
+66902,31,45.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66903,31,42.0,17841,"Bornauw, S.",112.0,SC Freiburg,False,False,False
+66904,31,47.0,18304,C. Führich,16.0,VfB Stuttgart,False,False,False
+66904,31,60.0,16686,D. Undav,16.0,VfB Stuttgart,False,False,False
+66904,31,63.0,19155,A. Adli,6.0,Bayer 04 Leverkusen,False,False,False
+66904,31,96.0,15679,Andrich,6.0,Bayer 04 Leverkusen,False,False,False
+66905,31,29.0,18519,L. Barreiro,81.0,1. FSV Mainz 05,False,False,False
+66905,31,95.0,18731,F. Kainz,65.0,1. FC Köln,True,False,True
+66909,31,91.0,19080,N. Dovedan,199.0,1. FC Heidenheim 1846,False,False,True
+66915,32,38.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66915,32,90.0,18327,A. Kramaric,175.0,TSG Hoffenheim,False,False,False
+66910,32,4.0,18592,Y. Moukoko,7.0,Borussia Dortmund,False,False,False
+66910,32,20.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66910,32,29.0,18592,Y. Moukoko,7.0,Borussia Dortmund,False,False,False
+66910,32,32.0,18654,R. Vargas,95.0,FC Augsburg,False,False,False
+66910,32,34.0,18703,M. Reus,7.0,Borussia Dortmund,False,False,False
+66910,32,64.0,19605,F. Nmecha,7.0,Borussia Dortmund,False,False,False
+66913,32,8.0,19035,P. Wimmer,131.0,VfL Wolfsburg,False,False,False
+66913,32,10.0,19257,J. Wind,131.0,VfL Wolfsburg,False,False,False
+66913,32,90.0,20782,V. Cerny,131.0,VfL Wolfsburg,False,False,True
+66916,32,8.0,18333,R. Hack,87.0,Borussia Mönchengladbach,False,False,False
+66916,32,45.0,22473,N. Woltemade,134.0,SV Werder Bremen,False,False,False
+66916,32,65.0,22473,N. Woltemade,134.0,SV Werder Bremen,False,False,False
+66916,32,90.0,18655,F. Neuhaus,87.0,Borussia Mönchengladbach,True,False,True
+66917,32,29.0,22472,L.Stergiou,16.0,VfB Stuttgart,False,False,False
+66917,32,37.0,18898,H. Kane,40.0,FC Bayern München,True,False,False
+66917,32,83.0,18590,W. Jeong,16.0,VfB Stuttgart,False,False,False
+66917,32,90.0,22474,Silas,16.0,VfB Stuttgart,False,False,True
+66911,32,16.0,21262,M. Wittek,129.0,VfL Bochum,False,False,False
+66911,32,31.0,21262,M. Wittek,129.0,VfL Bochum,False,False,False
+66911,32,37.0,18499,K. Schlotterbeck,129.0,VfL Bochum,False,False,False
+66911,32,59.0,21330,Y. Vertessen,80.0,1. FC Union Berlin,False,False,False
+66911,32,62.0,22478,C. Bedia,80.0,1. FC Union Berlin,False,False,False
+66911,32,70.0,17664,P. Hofmann,129.0,VfL Bochum,False,False,False
+66911,32,74.0,19536,Benedict Hollerbach,80.0,1. FC Union Berlin,False,False,False
+66912,32,12.0,7275,Xhaka,6.0,Bayer 04 Leverkusen,False,False,False
+66912,32,32.0,21390,Hugo Ekitike,91.0,Eintracht Frankfurt,False,False,False
+66912,32,44.0,18331,P. Schick,6.0,Bayer 04 Leverkusen,False,False,False
+66912,32,58.0,19318,E. Palacios,6.0,Bayer 04 Leverkusen,False,False,False
+66912,32,77.0,19129,J. Frimpong,6.0,Bayer 04 Leverkusen,False,False,False
+66912,32,89.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,True,False,False
+66918,32,36.0,19126,J. Burkardt,81.0,1. FSV Mainz 05,False,False,False
+66918,32,65.0,18551,T. Kleindienst,199.0,1. FC Heidenheim 1846,False,False,False
+66926,33,48.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66920,33,35.0,22486,N. Seiwald,134.0,SV Werder Bremen,False,True,False
+66921,33,29.0,18500,R. Doan,112.0,SC Freiburg,False,False,False
+66921,33,38.0,18639,K. Sessa,199.0,1. FC Heidenheim 1846,False,False,False
+66923,33,9.0,18333,R. Hack,87.0,Borussia Mönchengladbach,False,False,False
+66923,33,35.0,19617,É. Dina Ebimbe,91.0,Eintracht Frankfurt,False,False,False
+66924,33,15.0,18545,R. Knoche,80.0,1. FC Union Berlin,False,False,False
+66924,33,19.0,16260,Kevin Volland,80.0,1. FC Union Berlin,True,False,False
+66924,33,45.0,18731,F. Kainz,65.0,1. FC Köln,True,False,False
+66924,33,90.0,21288,Downs,65.0,1. FC Köln,False,False,True
+66922,33,12.0,18519,L. Barreiro,81.0,1. FSV Mainz 05,False,False,False
+66922,33,19.0,16893,Lee Jae-sung,81.0,1. FSV Mainz 05,False,False,False
+66922,33,23.0,16893,Lee Jae-sung,81.0,1. FSV Mainz 05,False,False,False
+66927,33,2.0,18416,I. Bebou,175.0,TSG Hoffenheim,False,False,False
+66927,33,6.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66927,33,22.0,19546,P. Kaderabek,175.0,TSG Hoffenheim,False,False,False
+66927,33,26.0,17377,O. Kabak,175.0,TSG Hoffenheim,False,False,False
+66927,33,44.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66927,33,52.0,18416,I. Bebou,175.0,TSG Hoffenheim,False,False,False
+66919,33,4.0,22488,L. Zvonarek,40.0,FC Bayern München,False,False,False
+66919,33,13.0,6631,Goretzka,40.0,FC Bayern München,False,False,False
+66925,33,41.0,18331,P. Schick,6.0,Bayer 04 Leverkusen,False,False,False
+66925,33,47.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66925,33,76.0,19155,A. Adli,6.0,Bayer 04 Leverkusen,False,False,False
+66925,33,86.0,19335,"Stanisic, J.",6.0,Bayer 04 Leverkusen,False,False,False
+66925,33,90.0,19527,A. Grimaldo,6.0,Bayer 04 Leverkusen,False,False,True
+66928,34,30.0,21261,I. Maatsen,7.0,Borussia Dortmund,False,False,False
+66928,34,38.0,18703,M. Reus,7.0,Borussia Dortmund,False,False,False
+66928,34,72.0,14483,"Brandt, Julian",7.0,Borussia Dortmund,False,False,False
+66928,34,88.0,19156,D. Malen,7.0,Borussia Dortmund,False,False,False
+66929,34,68.0,18271,Hollerbach,80.0,1. FC Union Berlin,False,False,False
+66929,34,85.0,18500,R. Doan,112.0,SC Freiburg,False,False,False
+66929,34,90.0,19204,J. Haberer,80.0,1. FC Union Berlin,False,False,True
+66930,34,12.0,20197,V. Boniface,6.0,Bayer 04 Leverkusen,False,False,False
+66930,34,27.0,18670,R. Andrich,6.0,Bayer 04 Leverkusen,False,False,False
+66930,34,62.0,22598,M. Kümür,95.0,FC Augsburg,False,False,False
+66931,34,42.0,20256,X. Simons,1635.0,RB Leipzig,True,False,False
+66931,34,46.0,20288,B. Sesko,1635.0,RB Leipzig,False,False,False
+66931,34,60.0,21390,Hugo Ekitike,91.0,Eintracht Frankfurt,False,False,False
+66931,34,77.0,18444,O. Marmoush,91.0,Eintracht Frankfurt,True,False,False
+66932,34,18.0,19764,K. Paredes,131.0,VfL Wolfsburg,False,False,False
+66932,34,24.0,20646,B. Gruda,81.0,1. FSV Mainz 05,False,False,False
+66932,34,71.0,15630,van den Bergh,81.0,1. FSV Mainz 05,False,False,False
+66932,34,85.0,19126,J. Burkardt,81.0,1. FSV Mainz 05,False,False,False
+66933,34,4.0,19490,M. Tel,40.0,FC Bayern München,False,False,False
+66933,34,6.0,17769,Alphonso Davies,40.0,FC Bayern München,False,False,False
+66933,34,8.0,19132,M. Beier,175.0,TSG Hoffenheim,False,False,False
+66933,34,68.0,18327,A. Kramaric,175.0,TSG Hoffenheim,False,False,False
+66933,34,85.0,18327,A. Kramaric,175.0,TSG Hoffenheim,False,False,False
+66933,34,87.0,18327,A. Kramaric,175.0,TSG Hoffenheim,False,False,False
+66934,34,6.0,19203,M. Friedl,134.0,SV Werder Bremen,False,False,False
+66934,34,78.0,14172,A. Jung,134.0,SV Werder Bremen,False,False,False
+66934,34,80.0,19775,J. Stage,134.0,SV Werder Bremen,False,False,False
+66934,34,85.0,18308,C. Antwi-Adjej,129.0,VfL Bochum,False,False,False
+66934,34,87.0,19183,R. Schmid,134.0,SV Werder Bremen,False,False,False
+66935,34,23.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66935,34,31.0,19545,S. Guirassy,16.0,VfB Stuttgart,False,False,False
+66935,34,75.0,18590,W. Jeong,16.0,VfB Stuttgart,False,False,False
+66935,34,83.0,19466,S. Katompa Mvumpa,16.0,VfB Stuttgart,False,False,False
+66936,34,16.0,18330,A. Dinkci,199.0,1. FC Heidenheim 1846,False,False,False
+66936,34,22.0,18330,A. Dinkci,199.0,1. FC Heidenheim 1846,False,False,False
+66936,34,36.0,18639,K. Sessa,199.0,1. FC Heidenheim 1846,False,False,False
+66936,34,64.0,19135,S. Tigges,65.0,1. FC Köln,False,False,False
+66936,34,78.0,18280,J. Beste,199.0,1. FC Heidenheim 1846,False,False,False

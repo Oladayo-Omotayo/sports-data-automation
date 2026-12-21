@@ -1,0 +1,629 @@
+match_id,matchday,minute,scorer_id,scorer,scoring_team_id,scoring_team,is_penalty,is_own_goal,is_overtime
+77576,1,16.0,22880,Sylla,9,FC Schalke 04,False,False,False
+77576,1,23.0,23531,Nikola Katic,9,FC Schalke 04,False,False,False
+77576,1,89.0,23532,Sebastian Grönning,54,Hertha BSC,False,False,False
+77577,1,90.0,17792,Maximilian Rohr,198,SV 07 Elversberg,False,False,False
+77578,1,29.0,19001,M. Hoffmeier,31,SC Paderborn 07,False,False,False
+77578,1,84.0,23134,A. Gigovic,104,Holstein Kiel,False,False,False
+77578,1,99.0,18963,F. Bilbija,31,SC Paderborn 07,False,False,True
+77580,1,7.0,23533,Louey Ben Farhat,105,Karlsruher SC,False,False,False
+77580,1,21.0,18401,M. Wanitzek,105,Karlsruher SC,False,False,False
+77580,1,32.0,17359,Amenyido,188,Preußen Münster,False,False,False
+77580,1,80.0,20698,L. Lokotsch,188,Preußen Münster,False,False,False
+77580,1,88.0,23534,Lilian Egloff,105,Karlsruher SC,False,False,False
+77582,1,5.0,22966,Isaac Lidberg,118,SV Darmstadt 98,False,False,False
+77582,1,33.0,19772,M. Broschinski,129,VfL Bochum,False,False,False
+77582,1,46.0,22966,Isaac Lidberg,118,SV Darmstadt 98,False,False,True
+77582,1,47.0,22966,Isaac Lidberg,118,SV Darmstadt 98,False,False,False
+77582,1,56.0,20651,A. Vukotic,118,SV Darmstadt 98,False,False,False
+77584,1,35.0,16850,Cedric Itten,185,Fortuna Düsseldorf,False,False,False
+77584,1,45.0,17969,Sarenren-Bazee,83,DSC Arminia Bielefeld,False,False,False
+77584,1,54.0,23162,J. Kania,83,DSC Arminia Bielefeld,False,False,False
+77584,1,75.0,19657,J.Felix,83,DSC Arminia Bielefeld,False,False,False
+77584,1,78.0,17808,Grodowski,83,DSC Arminia Bielefeld,False,False,False
+77584,1,97.0,19500,Sam Schreck,83,DSC Arminia Bielefeld,False,False,True
+77579,1,82.0,23536,Mehmet Can Aydin,74,Eintracht Braunschweig,False,False,False
+77581,1,74.0,23535,Noel Aseko Nkili,55,Hannover 96,False,False,False
+77583,1,1.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+77583,1,9.0,16095,Felix Klaus,115,SpVgg Greuther Fürth,False,False,False
+77583,1,11.0,17729,Christoph Daferner,177,Dynamo Dresden,False,False,False
+77583,1,51.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+77583,1,74.0,19519,Claudio Kammerknecht,177,Dynamo Dresden,False,False,False
+77589,2,94.0,23539,Killian Corredor,118,SV Darmstadt 98,False,False,True
+77591,2,23.0,23537,Luis Engelns,31,SC Paderborn 07,False,False,False
+77591,2,61.0,23538,Jano ter Horst,188,Preußen Münster,False,False,False
+77587,2,65.0,23548,Boris Tomiak,55,Hannover 96,False,False,False
+77587,2,87.0,23549,Benjamin Källman,55,Hannover 96,False,False,False
+77592,2,18.0,16095,Felix Klaus,115,SpVgg Greuther Fürth,False,False,False
+77592,2,32.0,23545,Lukas Frenkert,74,Eintracht Braunschweig,False,False,False
+77592,2,35.0,23546,Erencan Yardimci,74,Eintracht Braunschweig,False,False,False
+77592,2,88.0,19571,Felix Higl,115,SpVgg Greuther Fürth,False,False,False
+77592,2,96.0,3186,Sebastian Polter,74,Eintracht Braunschweig,True,False,True
+77593,2,28.0,23544,Jean Hugonet,78,1. FC Magdeburg,False,False,False
+77593,2,44.0,17729,Christoph Daferner,177,Dynamo Dresden,False,False,False
+77593,2,46.0,22915,M. Kaars,78,1. FC Magdeburg,False,False,True
+77588,2,55.0,16304,M. Ritter,76,1. FC Kaiserslautern,True,False,False
+77585,2,22.0,23551,Noah Sarenren Bazee,83,DSC Arminia Bielefeld,False,False,False
+77585,2,45.0,17675,Tim Handwerker,83,DSC Arminia Bielefeld,False,False,False
+77586,2,66.0,23557,Ibrahima Sissoko,129,VfL Bochum,False,False,False
+77586,2,91.0,18387,G. Holtmann,129,VfL Bochum,False,False,True
+77594,3,43.0,19542,Luca Schnellbacher,198,SV 07 Elversberg,False,False,False
+77594,3,79.0,23642,Richmond Tachie,76,1. FC Kaiserslautern,True,False,False
+77594,3,92.0,23643,Frederik Schmahl,198,SV 07 Elversberg,False,False,True
+77601,3,32.0,20247,Oliver Batista Meier,188,Preußen Münster,False,False,False
+77601,3,43.0,16970,Marvin Schulz,188,Preußen Münster,False,False,False
+77601,3,,22912,R. Lubach,79,1. FC Nürnberg,False,False,False
+77595,3,35.0,16850,Cedric Itten,185,Fortuna Düsseldorf,False,False,False
+77595,3,42.0,16877,Florent Muslija,185,Fortuna Düsseldorf,False,False,False
+77595,3,84.0,20994,Bätzner,31,SC Paderborn 07,False,False,False
+77596,3,16.0,20692,Roko Šimic,105,Karlsruher SC,False,False,False
+77596,3,57.0,18585,F. Schleusener,105,Karlsruher SC,False,False,False
+77597,3,17.0,23646,Hayate Matsuda,55,Hannover 96,False,False,False
+77597,3,43.0,23647,Ime Okon,55,Hannover 96,False,False,False
+77597,3,63.0,22915,M. Kaars,78,1. FC Magdeburg,False,False,False
+77597,3,93.0,23549,Benjamin Källman,55,Hannover 96,False,False,True
+77600,3,65.0,18387,G. Holtmann,129,VfL Bochum,False,False,False
+77600,3,76.0,21351,H. Kuruçay,9,FC Schalke 04,False,False,False
+77600,3,79.0,18983,B. Lasme,9,FC Schalke 04,False,False,False
+77599,3,31.0,23655,J. Therkelsen,104,Holstein Kiel,False,False,False
+77599,3,95.0,23630,J. Tolkin,104,Holstein Kiel,False,False,True
+77602,3,21.0,20140,Niklas Hauptmann,177,Dynamo Dresden,False,False,False
+77602,3,57.0,23660,Joel Grodowski,83,DSC Arminia Bielefeld,False,False,False
+77602,3,100.0,23669,Luca Herrmann,177,Dynamo Dresden,False,False,True
+77609,4,5.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,False,False,False
+77609,4,59.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,False,False,False
+77603,4,21.0,19870,Phil Harres,104,Holstein Kiel,False,False,False
+77603,4,62.0,23689,Virgil Ghita,55,Hannover 96,False,False,False
+77603,4,69.0,23549,Benjamin Källman,55,Hannover 96,False,False,False
+77604,4,27.0,23233,Joshua Mees,188,Preußen Münster,False,False,False
+77604,4,46.0,23538,Jano ter Horst,129,VfL Bochum,False,False,True
+77604,4,49.0,23233,Joshua Mees,188,Preußen Münster,False,False,False
+77610,4,65.0,17753,Christian Conteh,74,Eintracht Braunschweig,False,False,False
+77610,4,89.0,20135,Isaiah Young,83,DSC Arminia Bielefeld,False,False,False
+77605,4,24.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+77605,4,28.0,23708,Alexander Ahl-Holmström,78,1. FC Magdeburg,False,False,False
+77605,4,63.0,16095,Felix Klaus,115,SpVgg Greuther Fürth,False,False,False
+77605,4,64.0,23708,Alexander Ahl-Holmström,78,1. FC Magdeburg,False,False,False
+77605,4,69.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+77605,4,77.0,16095,Felix Klaus,115,SpVgg Greuther Fürth,False,False,False
+77605,4,84.0,23573,R. Ghrieb,78,1. FC Magdeburg,False,False,False
+77605,4,93.0,23713,Noah Pesch,78,1. FC Magdeburg,False,False,True
+77605,4,98.0,23714,M. John,115,SpVgg Greuther Fürth,False,False,True
+77607,4,62.0,23412,Isac Lidberg,118,SV Darmstadt 98,False,False,False
+77607,4,84.0,23712,Naatan Skyttä,76,1. FC Kaiserslautern,False,False,False
+77607,4,91.0,19153,F. Alidou,76,1. FC Kaiserslautern,False,False,True
+77607,4,97.0,19477,T. Raschl,76,1. FC Kaiserslautern,False,False,True
+77611,4,84.0,18435,K. Karaman,9,FC Schalke 04,True,False,False
+77615,5,51.0,20279,M. Winkler,54,Hertha BSC,False,False,False
+77615,5,68.0,18467,D. Kownacki,54,Hertha BSC,False,False,False
+77615,5,90.0,19581,L. Schuler,54,Hertha BSC,False,False,True
+77612,5,3.0,18937,C. Daferner,177,Dynamo Dresden,False,False,False
+77612,5,9.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,False,False,False
+77612,5,39.0,19434,J. Lemmer,177,Dynamo Dresden,False,False,False
+77612,5,90.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,False,False,True
+77617,5,33.0,23712,Naatan Skyttä,76,1. FC Kaiserslautern,False,False,False
+77617,5,58.0,20261,I. Prtajin,76,1. FC Kaiserslautern,False,False,False
+77617,5,64.0,20261,I. Prtajin,76,1. FC Kaiserslautern,False,False,False
+77619,5,19.0,23327,Simon Scherder,188,Preußen Münster,False,False,False
+77619,5,64.0,16850,Cedric Itten,185,Fortuna Düsseldorf,False,False,False
+77619,5,72.0,18527,F. Muslija,185,Fortuna Düsseldorf,False,False,False
+77624,6,7.0,20261,I. Prtajin,76,1. FC Kaiserslautern,False,False,False
+77624,6,17.0,23712,Naatan Skyttä,76,1. FC Kaiserslautern,False,False,False
+77624,6,24.0,20261,I. Prtajin,76,1. FC Kaiserslautern,False,False,False
+77624,6,50.0,23878,O. Vilhelmsson,188,Preußen Münster,False,False,False
+77624,6,64.0,20261,I. Prtajin,76,1. FC Kaiserslautern,False,False,False
+77628,6,25.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+77628,6,50.0,23139,M. Wörl,83,DSC Arminia Bielefeld,False,False,False
+77628,6,80.0,23714,M. John,115,SpVgg Greuther Fürth,False,False,False
+77628,6,90.0,18621,F. Klaus,115,SpVgg Greuther Fürth,False,False,True
+77622,6,10.0,18435,K. Karaman,9,FC Schalke 04,False,False,False
+77622,6,56.0,18435,K. Karaman,9,FC Schalke 04,True,False,False
+77626,6,38.0,18963,F. Bilbija,31,SC Paderborn 07,False,False,False
+77626,6,58.0,18963,F. Bilbija,31,SC Paderborn 07,True,False,False
+77627,6,12.0,23685,Younes Ebnoutalib,74,Eintracht Braunschweig,False,False,False
+77627,6,20.0,23546,Erencan Yardimci,198,SV 07 Elversberg,False,False,False
+77627,6,34.0,19220,J. Gyamerah,198,SV 07 Elversberg,False,False,False
+77627,6,79.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,False,False,False
+77627,6,86.0,23643,Frederik Schmahl,198,SV 07 Elversberg,False,False,False
+77625,6,68.0,18451,J. Justvan,79,1. FC Nürnberg,False,False,False
+77625,6,86.0,23213,I. Sissoko,129,VfL Bochum,True,False,False
+77625,6,92.0,19491,Adriano Grimaldi,79,1. FC Nürnberg,False,False,True
+77621,6,25.0,23879,Adrián Kaprálik,104,Holstein Kiel,False,False,False
+77621,6,36.0,23226,D. Zec,104,Holstein Kiel,False,False,False
+77621,6,71.0,19870,Phil Harres,104,Holstein Kiel,False,False,False
+77623,6,65.0,23886,Hiroki Akiyama,118,SV Darmstadt 98,False,False,False
+77623,6,67.0,18443,F. Nürnberger,118,SV Darmstadt 98,False,False,False
+77623,6,74.0,23412,Isac Lidberg,118,SV Darmstadt 98,False,False,False
+77629,6,11.0,23542,Benedikt Pichler,55,Hannover 96,True,False,False
+77629,6,35.0,23548,Boris Tomiak,177,Dynamo Dresden,False,False,False
+77629,6,42.0,19235,N. Fröling,177,Dynamo Dresden,False,False,False
+77629,6,44.0,23535,Noel Aseko Nkili,55,Hannover 96,False,False,False
+77636,7,37.0,23412,Isac Lidberg,118,SV Darmstadt 98,False,False,False
+77636,7,48.0,23616,F. Hornby,118,SV Darmstadt 98,False,False,False
+77637,7,77.0,17919,Finn Porath,9,FC Schalke 04,False,False,False
+77631,7,90.0,23298,O. Stange,198,SV 07 Elversberg,True,False,True
+77632,7,50.0,18963,F. Bilbija,31,SC Paderborn 07,False,False,False
+77632,7,53.0,23930,L. Curda,31,SC Paderborn 07,False,False,False
+77633,7,84.0,18404,C. Kobald,105,Karlsruher SC,False,False,False
+77630,7,4.0,19569,T. Oberdorf,185,Fortuna Düsseldorf,False,False,False
+77634,7,35.0,23688,Virgil Ghita,83,DSC Arminia Bielefeld,False,True,False
+77634,7,53.0,23939,Husseyn Chakroun,55,Hannover 96,False,False,False
+77634,7,55.0,23646,Hayate Matsuda,55,Hannover 96,False,False,False
+77634,7,90.0,23548,Boris Tomiak,55,Hannover 96,True,False,True
+77635,7,2.0,20279,M. Winkler,54,Hertha BSC,False,False,False
+77635,7,42.0,23638,M. Cuisance,54,Hertha BSC,False,False,False
+77635,7,85.0,18467,D. Kownacki,54,Hertha BSC,False,False,False
+77638,7,23.0,23878,O. Vilhelmsson,188,Preußen Münster,False,False,False
+77638,7,48.0,17359,Amenyido,188,Preußen Münster,False,False,False
+77638,7,59.0,23938,Oliver Batista Meier,188,Preußen Münster,False,False,False
+77638,7,69.0,23940,Erencan Yardimci,74,Eintracht Braunschweig,False,False,False
+77641,8,25.0,22912,R. Lubach,79,1. FC Nürnberg,False,False,False
+77641,8,67.0,23987,A. El Azzouzi,185,Fortuna Düsseldorf,False,False,False
+77641,8,80.0,18451,J. Justvan,79,1. FC Nürnberg,True,False,False
+77641,8,83.0,23988,C. Rasmussen,185,Fortuna Düsseldorf,False,False,False
+77641,8,85.0,18552,F. Becker,79,1. FC Nürnberg,False,False,False
+77645,8,1.0,18963,F. Bilbija,31,SC Paderborn 07,False,False,False
+77645,8,86.0,22920,L. Szabó,74,Eintracht Braunschweig,False,False,False
+77645,8,88.0,21360,S. Machino,31,SC Paderborn 07,False,False,False
+77639,8,54.0,23412,Isac Lidberg,118,SV Darmstadt 98,False,False,False
+77639,8,66.0,23226,D. Zec,104,Holstein Kiel,False,False,False
+77642,8,7.0,19522,Ivan Prtajin,76,1. FC Kaiserslautern,False,False,False
+77642,8,15.0,18387,G. Holtmann,129,VfL Bochum,False,False,False
+77642,8,79.0,19522,Ivan Prtajin,76,1. FC Kaiserslautern,False,False,False
+77642,8,86.0,23991,Paul Joly,76,1. FC Kaiserslautern,False,False,False
+77642,8,94.0,23992,Kjell Wätjen,129,VfL Bochum,False,False,True
+77643,8,34.0,23532,Sebastian Grönning,54,Hertha BSC,False,False,False
+77643,8,52.0,23532,Sebastian Grönning,54,Hertha BSC,False,False,False
+77643,8,84.0,19210,E. Amenyido,188,Preußen Münster,False,False,False
+77647,8,8.0,19235,N. Fröling,177,Dynamo Dresden,False,False,False
+77647,8,11.0,19104,M. Beifus,105,Karlsruher SC,False,False,False
+77647,8,37.0,23534,Lilian Egloff,105,Karlsruher SC,False,False,False
+77647,8,52.0,18937,C. Daferner,177,Dynamo Dresden,False,False,False
+77647,8,61.0,18585,F. Schleusener,105,Karlsruher SC,False,False,False
+77647,8,90.0,19434,J. Lemmer,177,Dynamo Dresden,False,False,True
+77640,8,23.0,22903,B. Conté,198,SV 07 Elversberg,False,False,False
+77640,8,45.0,19554,Tom Zimmerschied,198,SV 07 Elversberg,False,False,False
+77640,8,74.0,23298,O. Stange,198,SV 07 Elversberg,False,False,False
+77640,8,80.0,24008,J. Malanga,198,SV 07 Elversberg,False,False,False
+77644,8,6.0,23549,Benjamin Källman,55,Hannover 96,False,False,False
+77644,8,24.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+77644,8,61.0,23646,Hayate Matsuda,55,Hannover 96,False,False,False
+77644,8,82.0,24009,D. Abrangao,115,SpVgg Greuther Fürth,False,False,False
+77646,8,11.0,23325,Christopher Antwi-Adjei,9,FC Schalke 04,False,False,False
+77646,8,19.0,21351,H. Kuruçay,9,FC Schalke 04,False,False,False
+77646,8,49.0,20787,M. Großer,83,DSC Arminia Bielefeld,False,False,False
+77651,9,25.0,21352,C. Conteh,74,Eintracht Braunschweig,False,False,False
+77651,9,40.0,24077,Max Marie,74,Eintracht Braunschweig,False,False,False
+77651,9,65.0,24080,Kenneth Schmidt,185,Fortuna Düsseldorf,False,False,False
+77653,9,3.0,24076,M. Sylla,9,FC Schalke 04,False,False,False
+77653,9,14.0,24076,M. Sylla,9,FC Schalke 04,False,False,False
+77653,9,86.0,24082,C. Gomis,9,FC Schalke 04,False,False,False
+77650,9,16.0,23660,Joel Grodowski,83,DSC Arminia Bielefeld,True,False,False
+77650,9,26.0,24103,M. Baur,31,SC Paderborn 07,False,False,False
+77650,9,29.0,22939,Monju Momuluh,83,DSC Arminia Bielefeld,False,False,False
+77650,9,50.0,19135,S. Tigges,31,SC Paderborn 07,False,False,False
+77650,9,55.0,18963,F. Bilbija,31,SC Paderborn 07,True,False,False
+77650,9,62.0,19135,S. Tigges,31,SC Paderborn 07,False,False,False
+77650,9,73.0,17675,Tim Handwerker,83,DSC Arminia Bielefeld,True,False,False
+77652,9,11.0,20261,I. Prtajin,76,1. FC Kaiserslautern,False,False,False
+77652,9,54.0,23712,Naatan Skyttä,76,1. FC Kaiserslautern,False,False,False
+77652,9,58.0,18585,F. Schleusener,105,Karlsruher SC,False,False,False
+77652,9,83.0,23625,L. Egloff,105,Karlsruher SC,False,False,False
+77652,9,90.0,16304,M. Ritter,76,1. FC Kaiserslautern,False,False,True
+77656,9,23.0,18440,A. Rossipal,177,Dynamo Dresden,False,False,False
+77656,9,51.0,19776,J. Hendrix,188,Preußen Münster,False,False,False
+77656,9,70.0,24094,L. Bünning,177,Dynamo Dresden,False,False,False
+77656,9,,24095,L. Bünning,188,Preußen Münster,False,True,False
+77648,9,13.0,19619,M. Karbownik,129,VfL Bochum,False,True,False
+77648,9,32.0,24093,Francis Onyeka,129,VfL Bochum,False,False,False
+77648,9,60.0,24093,Francis Onyeka,129,VfL Bochum,False,False,False
+77648,9,72.0,19581,L. Schuler,54,Hertha BSC,False,False,False
+77648,9,80.0,17918,Fabian Reese,54,Hertha BSC,True,False,False
+77649,9,27.0,22903,B. Conté,198,SV 07 Elversberg,False,False,False
+77649,9,48.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,False,False,False
+77649,9,56.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,False,False,False
+77649,9,80.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,False,False,False
+77649,9,85.0,19451,J. Ceka,198,SV 07 Elversberg,False,False,False
+77649,9,90.0,24102,F. Le Joncour,198,SV 07 Elversberg,False,False,True
+77654,9,28.0,24097,Mohamed Alì Zoma,79,1. FC Nürnberg,False,False,False
+77654,9,86.0,24101,Carl Johansson,104,Holstein Kiel,False,False,False
+77661,10,3.0,18585,F. Schleusener,105,Karlsruher SC,False,False,False
+77661,10,34.0,23625,L. Egloff,105,Karlsruher SC,False,False,False
+77661,10,79.0,18401,M. Wanitzek,105,Karlsruher SC,False,False,False
+77661,10,90.0,18370,B. Hrgota,115,SpVgg Greuther Fürth,False,False,True
+77661,10,90.0,18401,M. Wanitzek,105,Karlsruher SC,False,False,True
+77662,10,9.0,24076,M. Sylla,9,FC Schalke 04,False,False,False
+77657,10,55.0,24093,Francis Onyeka,129,VfL Bochum,True,False,False
+77657,10,86.0,20131,Louis Köster,104,Holstein Kiel,False,False,False
+77664,10,17.0,23660,Joel Grodowski,83,DSC Arminia Bielefeld,False,False,False
+77664,10,28.0,24102,F. Le Joncour,83,DSC Arminia Bielefeld,False,True,False
+77665,10,26.0,18937,C. Daferner,177,Dynamo Dresden,True,False,False
+77665,10,45.0,18963,F. Bilbija,31,SC Paderborn 07,True,False,True
+77665,10,65.0,24103,M. Baur,31,SC Paderborn 07,False,False,False
+77660,10,90.0,22975,M. Krattenmacher,54,Hertha BSC,False,False,True
+77658,10,75.0,18066,M. Breunig,78,1. FC Magdeburg,False,False,False
+77658,10,92.0,18545,R. Knoche,78,1. FC Magdeburg,False,False,True
+77659,10,45.0,19409,D. Hanslik,76,1. FC Kaiserslautern,False,False,False
+77659,10,93.0,23258,Dion Knoche,79,1. FC Nürnberg,True,False,True
+77663,10,32.0,23549,Benjamin Källman,55,Hannover 96,False,False,False
+77663,10,36.0,23549,Benjamin Källman,55,Hannover 96,False,False,False
+77663,10,61.0,23223,Daisuke Yokota,55,Hannover 96,False,False,False
+77667,11,22.0,18969,L. Petkov,198,SV 07 Elversberg,False,False,False
+77667,11,43.0,24102,F. Le Joncour,55,Hannover 96,False,True,False
+77667,11,80.0,22903,B. Conté,198,SV 07 Elversberg,False,False,False
+77667,11,85.0,23689,Virgil Ghita,55,Hannover 96,False,False,False
+77674,11,18.0,23879,Adrián Kaprálik,104,Holstein Kiel,False,False,False
+77674,11,60.0,20247,Oliver Batista Meier,188,Preußen Münster,True,False,False
+77674,11,77.0,24189,Yassine Bouchama,188,Preußen Münster,False,False,False
+77670,11,90.0,18585,F. Schleusener,105,Karlsruher SC,False,False,True
+77670,11,76.0,19104,M. Beifus,105,Karlsruher SC,False,False,False
+77670,11,66.0,18435,K. Karaman,9,FC Schalke 04,True,False,False
+77671,11,19.0,24097,Mohamed Alì Zoma,79,1. FC Nürnberg,False,False,False
+77671,11,33.0,17824,Finn Becker,79,1. FC Nürnberg,False,False,False
+77671,11,40.0,19199,K. Ehlers,74,Eintracht Braunschweig,False,False,False
+77672,11,13.0,23638,M. Cuisance,54,Hertha BSC,False,False,False
+77672,11,45.0,18525,F. Reese,54,Hertha BSC,True,False,True
+77673,11,4.0,23616,F. Hornby,118,SV Darmstadt 98,False,False,False
+77673,11,28.0,23551,Noah Sarenren Bazee,83,DSC Arminia Bielefeld,False,False,False
+77673,11,33.0,23412,Isac Lidberg,118,SV Darmstadt 98,False,False,False
+77673,11,73.0,20787,M. Großer,83,DSC Arminia Bielefeld,False,False,False
+77666,11,41.0,23992,Kjell Wätjen,129,VfL Bochum,False,False,False
+77666,11,60.0,18387,G. Holtmann,129,VfL Bochum,False,False,False
+77668,11,37.0,23930,L. Curda,31,SC Paderborn 07,False,False,False
+77668,11,64.0,20074,Filip Bilbija,31,SC Paderborn 07,False,False,False
+77668,11,90.0,24205,Omar Sillah,115,SpVgg Greuther Fürth,False,False,False
+77669,11,55.0,19840,Luca Sirch,76,1. FC Kaiserslautern,False,False,False
+77669,11,84.0,20100,Suso,185,Fortuna Düsseldorf,False,False,False
+77679,12,90.0,18334,J. Dehm,115,SpVgg Greuther Fürth,False,False,True
+77683,12,1.0,23640,Rafael Lubach,79,1. FC Nürnberg,False,False,False
+77683,12,46.0,19558,Dominik Kother,177,Dynamo Dresden,False,False,True
+77683,12,51.0,24237,Tim Janisch,79,1. FC Nürnberg,False,False,False
+77678,12,5.0,23291,K. Corredor,118,SV Darmstadt 98,False,False,False
+77678,12,18.0,23647,Ime Okon,55,Hannover 96,False,False,False
+77678,12,33.0,19982,Kolja Oudenne,55,Hannover 96,False,False,False
+77678,12,50.0,23291,K. Corredor,118,SV Darmstadt 98,False,False,False
+77678,12,90.0,23886,Hiroki Akiyama,118,SV Darmstadt 98,False,False,True
+77680,12,4.0,21351,H. Kuruçay,9,FC Schalke 04,False,False,False
+77682,12,45.0,23660,Joel Grodowski,83,DSC Arminia Bielefeld,True,False,True
+77682,12,46.0,22939,Monju Momuluh,83,DSC Arminia Bielefeld,False,False,False
+77682,12,50.0,22939,Monju Momuluh,83,DSC Arminia Bielefeld,False,False,False
+77682,12,60.0,23551,Noah Sarenren Bazee,83,DSC Arminia Bielefeld,False,False,False
+77677,12,20.0,19581,L. Schuler,54,Hertha BSC,False,False,False
+77675,12,57.0,24244,Kasper Davidsen,104,Holstein Kiel,False,False,False
+77676,12,9.0,19128,S. Klaas,31,SC Paderborn 07,False,False,False
+77681,12,7.0,24243,C. Lenz,129,VfL Bochum,False,False,False
+77681,12,73.0,24093,Francis Onyeka,129,VfL Bochum,False,False,False
+78051,13,25.0,18440,A. Rossipal,177,Dynamo Dresden,False,False,False
+78051,13,46.0,17747,Vincent Vermeij,177,Dynamo Dresden,False,False,False
+78051,13,59.0,24243,C. Lenz,129,VfL Bochum,False,False,False
+78057,13,56.0,20279,M. Winkler,54,Hertha BSC,False,False,False
+78052,13,20.0,23549,Benjamin Källman,55,Hannover 96,False,False,False
+78052,13,36.0,23549,Benjamin Källman,55,Hannover 96,False,False,False
+78053,13,37.0,16850,Cedric Itten,185,Fortuna Düsseldorf,False,False,False
+78053,13,88.0,24243,C. Lenz,78,1. FC Magdeburg,False,False,False
+78053,13,95.0,16850,Cedric Itten,185,Fortuna Düsseldorf,False,False,True
+78058,13,11.0,22970,Fraser Hornby,118,SV Darmstadt 98,False,False,False
+78058,13,38.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+78058,13,52.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+78058,13,58.0,23412,Isac Lidberg,118,SV Darmstadt 98,False,False,False
+78058,13,63.0,22970,Fraser Hornby,118,SV Darmstadt 98,False,False,False
+78058,13,78.0,19596,M. Papela,118,SV Darmstadt 98,False,False,False
+78054,13,7.0,23712,Naatan Skyttä,76,1. FC Kaiserslautern,False,False,False
+78054,13,11.0,23712,Naatan Skyttä,76,1. FC Kaiserslautern,False,False,False
+78054,13,28.0,21361,A. Bernhardsson,104,Holstein Kiel,False,False,False
+78054,13,37.0,1380,M. Haas,76,1. FC Kaiserslautern,False,False,False
+78054,13,45.0,23712,Naatan Skyttä,76,1. FC Kaiserslautern,False,False,True
+78055,13,26.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,False,False,False
+78055,13,,20533,R. Simic,105,Karlsruher SC,False,False,False
+78055,13,66.0,18969,L. Petkov,198,SV 07 Elversberg,False,False,False
+78055,13,83.0,20533,R. Simic,105,Karlsruher SC,False,False,False
+78055,13,90.0,23632,F. Keidel,198,SV 07 Elversberg,False,False,True
+78056,13,49.0,23640,Rafael Lubach,79,1. FC Nürnberg,False,False,False
+78056,13,56.0,17824,Finn Becker,79,1. FC Nürnberg,False,False,False
+78063,14,67.0,23939,Husseyn Chakroun,55,Hannover 96,False,False,False
+78063,14,70.0,19110,B. Pichler,55,Hannover 96,False,False,False
+78063,14,77.0,24285,Mustapha Bundu,55,Hannover 96,False,False,False
+78065,14,38.0,23930,L. Curda,31,SC Paderborn 07,False,False,False
+78065,14,48.0,18435,K. Karaman,9,FC Schalke 04,False,False,True
+78065,14,86.0,18983,B. Lasme,9,FC Schalke 04,False,False,False
+78060,14,75.0,18467,D. Kownacki,54,Hertha BSC,False,False,False
+78064,14,9.0,23557,Ibrahima Sissoko,129,VfL Bochum,False,False,False
+78064,14,13.0,23557,Ibrahima Sissoko,129,VfL Bochum,False,False,False
+78064,14,17.0,16886,Philipp Hofmann,129,VfL Bochum,False,False,False
+78066,14,34.0,24077,Max Marie,74,Eintracht Braunschweig,False,False,False
+78066,14,49.0,23546,Erencan Yardimci,74,Eintracht Braunschweig,False,False,False
+78062,14,73.0,24297,M. Zukowski,78,1. FC Magdeburg,False,False,False
+78062,14,95.0,24297,M. Zukowski,78,1. FC Magdeburg,False,False,True
+78062,14,100.0,18066,M. Breunig,78,1. FC Magdeburg,False,False,True
+78067,14,8.0,23660,Joel Grodowski,83,DSC Arminia Bielefeld,True,False,False
+78067,14,32.0,20247,Oliver Batista Meier,188,Preußen Münster,False,False,False
+78067,14,89.0,21349,L. Schneider,188,Preußen Münster,False,True,False
+78068,14,45.0,18440,A. Rossipal,177,Dynamo Dresden,False,False,False
+78068,14,53.0,17747,Vincent Vermeij,177,Dynamo Dresden,False,False,False
+78068,14,84.0,23988,C. Rasmussen,185,Fortuna Düsseldorf,False,False,False
+78071,15,47.0,18435,K. Karaman,9,FC Schalke 04,True,False,True
+78071,15,81.0,24304,Vitalie Becker,9,FC Schalke 04,False,False,False
+78076,15,41.0,23549,Benjamin Källman,55,Hannover 96,False,False,False
+78076,15,73.0,23223,Daisuke Yokota,55,Hannover 96,False,False,False
+78076,15,91.0,20247,Oliver Batista Meier,188,Preußen Münster,True,False,True
+78076,15,96.0,24305,Zidan Sertdemir,188,Preußen Münster,False,False,True
+78069,15,70.0,16886,Philipp Hofmann,129,VfL Bochum,False,False,False
+78070,15,32.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,False,False,False
+78070,15,76.0,23643,Frederik Schmahl,198,SV 07 Elversberg,False,False,False
+78072,15,17.0,23712,Naatan Skyttä,76,1. FC Kaiserslautern,False,False,False
+78072,15,52.0,16304,M. Ritter,76,1. FC Kaiserslautern,False,False,False
+78072,15,70.0,1380,M. Haas,76,1. FC Kaiserslautern,False,False,False
+78072,15,76.0,19434,J. Lemmer,177,Dynamo Dresden,False,False,False
+78075,15,38.0,20345,M. Maglica,105,Karlsruher SC,False,True,False
+78075,15,45.0,16304,M. Ritter,118,SV Darmstadt 98,False,False,True
+78075,15,48.0,22966,Isaac Lidberg,118,SV Darmstadt 98,False,False,False
+78075,15,60.0,18585,F. Schleusener,105,Karlsruher SC,False,False,False
+78075,15,63.0,20345,M. Maglica,118,SV Darmstadt 98,False,False,False
+78073,15,48.0,24324,J. Lochoshvili,79,1. FC Nürnberg,False,False,False
+78073,15,53.0,18621,F. Klaus,115,SpVgg Greuther Fürth,False,False,False
+78073,15,57.0,24097,Mohamed Alì Zoma,79,1. FC Nürnberg,False,False,False
+78073,15,61.0,21371,A. Keller,115,SpVgg Greuther Fürth,False,False,False
+78074,15,74.0,19511,Alexander Nollenberger,78,1. FC Magdeburg,False,False,False
+78074,15,100.0,23573,R. Ghrieb,78,1. FC Magdeburg,False,False,True
+78077,15,25.0,23536,Mehmet Can Aydin,74,Eintracht Braunschweig,True,False,False
+78077,15,45.0,24323,N. Niehoff,104,Holstein Kiel,False,False,True
+78079,16,43.0,23226,D. Zec,104,Holstein Kiel,False,False,False
+78079,16,46.0,23713,Noah Pesch,78,1. FC Magdeburg,False,False,True
+78079,16,49.0,16984,Baris Atik,78,1. FC Magdeburg,False,False,True
+78079,16,68.0,23226,D. Zec,104,Holstein Kiel,True,False,False
+78079,16,84.0,24297,M. Zukowski,78,1. FC Magdeburg,False,False,False
+78079,16,92.0,8545,Steven Skrzybski,104,Holstein Kiel,False,False,True
+78080,16,65.0,23930,L. Curda,31,SC Paderborn 07,False,False,False
+78080,16,71.0,23930,L. Curda,31,SC Paderborn 07,False,False,False
+78080,16,78.0,19470,R. Obermair,31,SC Paderborn 07,False,False,False
+78080,16,87.0,24356,T. Scheller,31,SC Paderborn 07,False,False,False
+78078,16,79.0,23298,O. Stange,198,SV 07 Elversberg,False,False,False
+78082,16,56.0,23539,Killian Corredor,118,SV Darmstadt 98,False,False,False
+78084,16,52.0,24304,Vitalie Becker,9,FC Schalke 04,False,False,False
+78089,17,4.0,18296,Marco Richter,118,SV Darmstadt 98,False,False,False
+78089,17,37.0,23291,K. Corredor,118,SV Darmstadt 98,False,False,False
+78089,17,54.0,24103,M. Baur,31,SC Paderborn 07,False,False,False
+78089,17,85.0,16403,Klaas,31,SC Paderborn 07,True,False,False
+78093,17,67.0,18367,P. Seguin,54,Hertha BSC,False,False,False
+78093,17,95.0,14517,Russo,83,DSC Arminia Bielefeld,False,False,True
+78088,17,35.0,24093,Francis Onyeka,129,VfL Bochum,False,False,False
+78088,17,47.0,17849,Marvin Wanitzek,105,Karlsruher SC,False,False,False
+78088,17,69.0,24093,Francis Onyeka,129,VfL Bochum,False,False,False
+78088,17,86.0,24379,Shio Fukuda,105,Karlsruher SC,False,False,False
+78090,17,24.0,16850,Cedric Itten,185,Fortuna Düsseldorf,False,False,False
+78090,17,65.0,16877,Florent Muslija,185,Fortuna Düsseldorf,False,False,False
+78090,17,86.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+78091,17,22.0,16984,Baris Atik,78,1. FC Magdeburg,False,False,False
+78091,17,35.0,24297,M. Zukowski,78,1. FC Magdeburg,False,False,False
+78091,17,49.0,19511,Alexander Nollenberger,78,1. FC Magdeburg,False,False,False
+78091,17,53.0,19409,D. Hanslik,76,1. FC Kaiserslautern,False,False,False
+78091,17,56.0,16304,M. Ritter,76,1. FC Kaiserslautern,True,False,False
+78087,17,12.0,17747,Vincent Vermeij,177,Dynamo Dresden,False,False,False
+78087,17,29.0,19870,Phil Harres,104,Holstein Kiel,False,False,False
+78087,17,51.0,24303,I. Nekic,104,Holstein Kiel,False,False,False
+78092,17,19.0,23549,Benjamin Källman,55,Hannover 96,False,False,False
+78092,17,44.0,23640,Rafael Lubach,79,1. FC Nürnberg,False,False,False
+78092,17,49.0,24097,Mohamed Alì Zoma,79,1. FC Nürnberg,False,False,False
+78094,17,34.0,23685,Younes Ebnoutalib,198,SV 07 Elversberg,True,False,False
+78094,17,94.0,19210,E. Amenyido,188,Preußen Münster,False,False,True
+78095,17,60.0,23536,Mehmet Can Aydin,74,Eintracht Braunschweig,False,False,False
+78095,17,85.0,24386,Sidi Sané,74,Eintracht Braunschweig,False,False,False
+78095,17,88.0,24387,Soufiane El-Faouzi,9,FC Schalke 04,False,False,False
+78107,18,41.0,24297,M. Zukowski,78,1. FC Magdeburg,False,False,False
+78107,18,79.0,16984,Baris Atik,78,1. FC Magdeburg,False,False,False
+78117,19,33.0,20896,Leon Schneider,104,Holstein Kiel,False,True,False
+78112,19,7.0,18585,F. Schleusener,105,Karlsruher SC,False,False,False
+78112,19,20.0,18525,F. Reese,54,Hertha BSC,False,False,False
+78112,19,26.0,7961,S. Jung,105,Karlsruher SC,False,False,False
+78112,19,79.0,24535,Jeremy Dudziak,54,Hertha BSC,False,False,False
+78113,19,4.0,23223,Daisuke Yokota,55,Hannover 96,False,False,False
+78113,19,47.0,23549,Benjamin Källman,55,Hannover 96,False,False,False
+78113,19,49.0,24800,Elias Egouli,185,Fortuna Düsseldorf,False,False,False
+78111,19,29.0,24297,M. Zukowski,78,1. FC Magdeburg,False,False,False
+78111,19,34.0,24806,Kofi Amoako,177,Dynamo Dresden,False,False,False
+78111,19,48.0,24807,Thomas Keller,177,Dynamo Dresden,False,False,True
+78120,20,38.0,23223,Daisuke Yokota,55,Hannover 96,False,False,False
+78120,20,53.0,16984,Baris Atik,78,1. FC Magdeburg,False,False,False
+78120,20,56.0,23235,Enzo Leopold,55,Hannover 96,False,False,False
+78122,20,56.0,24833,Mohamed Alì Zoma,79,1. FC Nürnberg,False,False,False
+78122,20,63.0,19776,J. Hendrix,188,Preußen Münster,False,False,False
+78118,20,50.0,20138,Aaron Keller,115,SpVgg Greuther Fürth,False,False,False
+78118,20,61.0,19271,J. Meffert,104,Holstein Kiel,False,False,False
+78118,20,77.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+78119,20,1.0,17485,Koji Miyoshi,129,VfL Bochum,False,False,False
+78119,20,43.0,16886,Philipp Hofmann,129,VfL Bochum,False,False,False
+78124,20,19.0,19411,Kevin Ehlers,74,Eintracht Braunschweig,False,False,False
+78126,20,51.0,18969,L. Petkov,198,SV 07 Elversberg,True,False,True
+78126,20,54.0,17792,Maximilian Rohr,76,1. FC Kaiserslautern,False,False,True
+78126,20,55.0,24256,D. Mokwa,198,SV 07 Elversberg,False,False,False
+78126,20,86.0,19542,Luca Schnellbacher,198,SV 07 Elversberg,False,False,False
+78121,20,2.0,23677,K. Okpala,31,SC Paderborn 07,False,False,False
+78121,20,63.0,18303,S. Appelkamp,185,Fortuna Düsseldorf,False,False,False
+78121,20,83.0,16850,Cedric Itten,185,Fortuna Düsseldorf,False,False,False
+78123,20,3.0,18525,F. Reese,54,Hertha BSC,False,False,False
+78123,20,15.0,23005,J. Eitschberger,54,Hertha BSC,False,False,False
+78123,20,39.0,22970,Fraser Hornby,118,SV Darmstadt 98,True,False,False
+78123,20,62.0,22970,Fraser Hornby,118,SV Darmstadt 98,False,False,False
+78125,20,43.0,18937,C. Daferner,177,Dynamo Dresden,False,False,False
+78125,20,67.0,17675,Tim Handwerker,83,DSC Arminia Bielefeld,False,False,False
+78162,24,45.0,20892,V. Vermeij,177,Dynamo Dresden,False,False,False
+78162,24,45.0,20892,V. Vermeij,177,Dynamo Dresden,False,False,False
+78162,24,81.0,18937,C. Daferner,177,Dynamo Dresden,False,False,False
+78162,24,90.0,24908,Y. Furukawa,118,SV Darmstadt 98,False,False,False
+78154,24,61.0,24256,D. Mokwa,198,SV 07 Elversberg,False,False,False
+78154,24,63.0,23655,J. Therkelsen,104,Holstein Kiel,False,False,False
+78157,24,52.0,23408,Calvin Brackelmann,31,SC Paderborn 07,False,False,True
+78157,24,95.0,18963,F. Bilbija,31,SC Paderborn 07,True,False,True
+78157,24,98.0,24894,K. Prince Redondo,76,1. FC Kaiserslautern,False,False,True
+78161,24,63.0,20708,E. Leopold,55,Hannover 96,True,False,False
+78159,24,12.0,18302,D. Srbeny,115,SpVgg Greuther Fürth,False,False,False
+78159,24,75.0,20093,Dejan Ljubicic,9,FC Schalke 04,False,False,False
+78163,25,9.0,17664,P. Hofmann,129,VfL Bochum,False,False,False
+78163,25,30.0,24915,Norman Bassett,76,1. FC Kaiserslautern,False,False,False
+78163,25,50.0,16304,M. Ritter,76,1. FC Kaiserslautern,False,False,False
+78163,25,66.0,19066,Benjamin Marshall,129,VfL Bochum,False,False,False
+78163,25,69.0,24916,Mats Pannewig,129,VfL Bochum,False,False,False
+78166,25,3.0,20140,Niklas Hauptmann,177,Dynamo Dresden,False,False,False
+78166,25,23.0,18401,M. Wanitzek,105,Karlsruher SC,True,False,False
+78166,25,28.0,21266,Ben Bobzien,177,Dynamo Dresden,False,False,False
+78166,25,44.0,20140,Niklas Hauptmann,177,Dynamo Dresden,False,False,False
+78166,25,68.0,20533,R. Simic,105,Karlsruher SC,False,False,False
+78166,25,94.0,18401,M. Wanitzek,105,Karlsruher SC,True,False,True
+78167,25,33.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+78167,25,50.0,20774,M. Neubauer,55,Hannover 96,False,False,False
+78167,25,57.0,18334,J. Dehm,115,SpVgg Greuther Fürth,False,False,False
+78171,25,45.0,18525,F. Reese,54,Hertha BSC,True,False,True
+78171,25,46.0,19095,J. Heuer,188,Preußen Münster,False,False,False
+78171,25,90.0,20279,M. Winkler,54,Hertha BSC,False,False,True
+78174,26,3.0,85,Sahin,76,1. FC Kaiserslautern,False,False,False
+78174,26,14.0,19762,M. Berisha,76,1. FC Kaiserslautern,False,False,False
+78174,26,94.0,23140,M. Emreli,76,1. FC Kaiserslautern,False,False,True
+78177,26,29.0,1008,Edin Dzeko,9,FC Schalke 04,False,False,False
+78177,26,38.0,18435,K. Karaman,9,FC Schalke 04,False,False,False
+78177,26,81.0,24937,Maik Nawrocki,55,Hannover 96,False,False,False
+78180,26,14.0,21266,Ben Bobzien,177,Dynamo Dresden,False,False,False
+78180,26,18.0,21266,Ben Bobzien,177,Dynamo Dresden,False,False,False
+78180,26,31.0,20140,Niklas Hauptmann,177,Dynamo Dresden,False,False,False
+78180,26,57.0,20140,Niklas Hauptmann,177,Dynamo Dresden,False,False,False
+78180,26,59.0,20892,V. Vermeij,177,Dynamo Dresden,False,False,False
+78180,26,74.0,19451,J. Ceka,177,Dynamo Dresden,False,False,False
+78185,27,5.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+78185,27,47.0,24948,Pinto Pedrosa,105,Karlsruher SC,False,False,False
+78185,27,93.0,24379,Shio Fukuda,105,Karlsruher SC,False,False,True
+78185,27,97.0,18585,F. Schleusener,105,Karlsruher SC,False,False,True
+78186,27,30.0,24937,Maik Nawrocki,55,Hannover 96,False,False,False
+78182,27,38.0,18969,L. Petkov,198,SV 07 Elversberg,False,False,False
+78182,27,69.0,18969,L. Petkov,198,SV 07 Elversberg,False,False,False
+78182,27,76.0,19590,A. Condé,198,SV 07 Elversberg,False,False,False
+78182,27,84.0,23161,C. Lannert,83,DSC Arminia Bielefeld,False,False,False
+78183,27,32.0,20892,V. Vermeij,177,Dynamo Dresden,False,False,False
+78183,27,66.0,19135,S. Tigges,31,SC Paderborn 07,False,False,False
+78183,27,85.0,19135,S. Tigges,31,SC Paderborn 07,False,False,False
+78187,27,2.0,24950,L. Lochoshvili,79,1. FC Nürnberg,False,False,False
+78187,27,58.0,24949,A. Markhiev,79,1. FC Nürnberg,False,False,False
+78187,27,83.0,24950,L. Lochoshvili,79,1. FC Nürnberg,False,False,False
+78188,27,44.0,22880,Sylla,9,FC Schalke 04,False,False,False
+78188,27,45.0,22966,Isaac Lidberg,118,SV Darmstadt 98,False,False,True
+78181,27,8.0,24244,Kasper Davidsen,104,Holstein Kiel,False,False,False
+78181,27,14.0,17664,P. Hofmann,129,VfL Bochum,False,False,False
+78181,27,46.0,19870,Phil Harres,104,Holstein Kiel,False,False,True
+78181,27,66.0,17664,P. Hofmann,129,VfL Bochum,False,False,False
+78181,27,70.0,23655,J. Therkelsen,104,Holstein Kiel,False,False,False
+78184,27,5.0,19239,L. Gechter,185,Fortuna Düsseldorf,False,True,False
+78184,27,18.0,18525,F. Reese,54,Hertha BSC,False,False,False
+78184,27,26.0,18525,F. Reese,54,Hertha BSC,False,False,False
+78184,27,44.0,18467,D. Kownacki,54,Hertha BSC,False,False,False
+78184,27,51.0,20279,M. Winkler,54,Hertha BSC,False,False,True
+78184,27,54.0,16850,Cedric Itten,185,Fortuna Düsseldorf,False,False,False
+78184,27,94.0,19581,L. Schuler,54,Hertha BSC,False,False,True
+78189,27,47.0,24297,M. Zukowski,78,1. FC Magdeburg,False,False,True
+78189,27,72.0,24297,M. Zukowski,78,1. FC Magdeburg,False,False,False
+78189,27,80.0,19210,E. Amenyido,188,Preußen Münster,False,False,False
+78189,27,95.0,23628,R. Tachie,78,1. FC Magdeburg,False,False,True
+78191,28,7.0,24964,Musonda,78,1. FC Magdeburg,False,False,False
+78191,28,44.0,16984,Baris Atik,78,1. FC Magdeburg,False,False,False
+78191,28,56.0,880,Hofmann,129,VfL Bochum,False,False,False
+78191,28,71.0,24297,M. Zukowski,78,1. FC Magdeburg,False,False,False
+78191,28,73.0,24297,M. Zukowski,78,1. FC Magdeburg,False,False,False
+78192,28,62.0,1401,Rasmussen,76,1. FC Kaiserslautern,False,False,False
+78192,28,76.0,85,Sahin,76,1. FC Kaiserslautern,False,False,False
+78192,28,90.0,16626,Hanslik,76,1. FC Kaiserslautern,False,False,True
+78197,28,6.0,20345,M. Maglica,118,SV Darmstadt 98,False,False,False
+78197,28,47.0,22937,Semir Telalovic,83,DSC Arminia Bielefeld,False,False,False
+78197,28,81.0,20325,J. Rochelt,83,DSC Arminia Bielefeld,False,False,False
+78198,28,80.0,20279,M. Winkler,54,Hertha BSC,False,False,False
+78193,28,20.0,19850,M. Rohr,55,Hannover 96,False,False,False
+78193,28,56.0,18969,L. Petkov,198,SV 07 Elversberg,False,False,False
+78194,28,51.0,24968,S. Marino,31,SC Paderborn 07,False,False,False
+78194,28,86.0,18963,F. Bilbija,31,SC Paderborn 07,False,False,False
+78195,28,72.0,18435,K. Karaman,9,FC Schalke 04,False,False,False
+78196,28,17.0,24967,R. Nzingoula,79,1. FC Nürnberg,False,False,False
+78196,28,61.0,24969,J. Mijatovic,74,Eintracht Braunschweig,False,False,False
+78204,29,56.0,24974,Henri Koudossou,177,Dynamo Dresden,False,False,False
+78204,29,83.0,21266,Ben Bobzien,177,Dynamo Dresden,False,False,False
+78205,29,47.0,2000,Berisha,76,1. FC Kaiserslautern,False,False,False
+78206,29,14.0,20774,M. Neubauer,55,Hannover 96,False,False,False
+78199,29,13.0,18387,G. Holtmann,129,VfL Bochum,False,False,False
+78199,29,45.0,17485,Koji Miyoshi,129,VfL Bochum,False,False,True
+78199,29,68.0,14974,Ruperecht,129,VfL Bochum,False,False,False
+78199,29,84.0,19031,L. Tempelmann,74,Eintracht Braunschweig,False,False,False
+78199,29,90.0,880,Hofmann,129,VfL Bochum,False,False,True
+78200,29,4.0,14088,Schnellbacher,198,SV 07 Elversberg,False,False,False
+78200,29,29.0,24387,Soufiane El-Faouzi,9,FC Schalke 04,False,False,False
+78200,29,56.0,24076,M. Sylla,9,FC Schalke 04,False,False,False
+78201,29,19.0,18963,F. Bilbija,31,SC Paderborn 07,False,False,False
+78201,29,25.0,24964,Musonda,78,1. FC Magdeburg,False,False,False
+78201,29,29.0,18963,F. Bilbija,31,SC Paderborn 07,False,False,False
+78201,29,29.0,18206,Bilbija,78,1. FC Magdeburg,False,False,False
+78201,29,45.0,18963,F. Bilbija,31,SC Paderborn 07,False,False,True
+78201,29,59.0,24975,Laurentius Ulrich,78,1. FC Magdeburg,False,False,False
+78201,29,78.0,18963,F. Bilbija,31,SC Paderborn 07,False,False,False
+78208,30,16.0,24158,U. Tohumcu,104,Holstein Kiel,False,False,False
+78208,30,36.0,19870,Phil Harres,104,Holstein Kiel,False,False,False
+78208,30,40.0,23226,D. Zec,104,Holstein Kiel,False,False,False
+78209,30,26.0,19482,I. Pherai,198,SV 07 Elversberg,False,False,False
+78209,30,53.0,19482,I. Pherai,198,SV 07 Elversberg,False,False,False
+78209,30,62.0,19554,Tom Zimmerschied,198,SV 07 Elversberg,False,False,False
+78219,31,11.0,16850,Cedric Itten,185,Fortuna Düsseldorf,False,False,False
+78219,31,17.0,19325,E. Iyoha,185,Fortuna Düsseldorf,False,False,False
+78219,31,58.0,24978,L. Raimund,185,Fortuna Düsseldorf,False,False,False
+78219,31,90.0,19434,J. Lemmer,177,Dynamo Dresden,False,False,False
+78220,31,14.0,19153,F. Alidou,74,Eintracht Braunschweig,False,False,False
+78220,31,72.0,24979,E. Yardimci,74,Eintracht Braunschweig,False,False,False
+78221,31,18.0,24285,Mustapha Bundu,55,Hannover 96,False,False,False
+78221,31,44.0,18585,F. Schleusener,105,Karlsruher SC,False,False,False
+78221,31,82.0,19982,Kolja Oudenne,55,Hannover 96,False,False,False
+78221,31,90.0,23223,Daisuke Yokota,55,Hannover 96,False,False,True
+78223,31,63.0,23655,J. Therkelsen,104,Holstein Kiel,False,False,False
+78225,31,3.0,24189,Yassine Bouchama,188,Preußen Münster,False,False,False
+78225,31,11.0,22939,Monju Momuluh,83,DSC Arminia Bielefeld,False,False,False
+78225,31,16.0,24980,R. Uldrikis,83,DSC Arminia Bielefeld,False,False,False
+78225,31,34.0,18652,Corboz,83,DSC Arminia Bielefeld,False,False,False
+78225,31,86.0,20787,M. Großer,188,Preußen Münster,False,True,False
+78224,31,14.0,19192,P. Pfeiffer,118,SV Darmstadt 98,False,False,False
+78224,31,15.0,23616,F. Hornby,118,SV Darmstadt 98,False,False,False
+78224,31,26.0,19554,Tom Zimmerschied,198,SV 07 Elversberg,False,False,False
+78224,31,34.0,19850,M. Rohr,198,SV 07 Elversberg,False,False,False
+78224,31,45.0,18969,L. Petkov,198,SV 07 Elversberg,False,False,True
+78224,31,51.0,23616,F. Hornby,118,SV Darmstadt 98,False,False,False
+78217,31,1.0,17664,P. Hofmann,129,VfL Bochum,False,False,False
+78217,31,56.0,17664,P. Hofmann,129,VfL Bochum,False,False,False
+78217,31,88.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+78218,31,13.0,23930,L. Curda,31,SC Paderborn 07,False,False,False
+78218,31,26.0,24968,S. Marino,31,SC Paderborn 07,False,False,False
+78218,31,35.0,19033,D. Ljubicic,9,FC Schalke 04,False,False,False
+78218,31,40.0,24981,A. Aouchiche,9,FC Schalke 04,False,False,False
+78218,31,83.0,19033,D. Ljubicic,9,FC Schalke 04,False,False,False
+78222,31,45.0,22912,R. Lubach,79,1. FC Nürnberg,False,False,True
+78226,32,31.0,19870,Phil Harres,104,Holstein Kiel,False,False,False
+78226,32,87.0,19870,Phil Harres,104,Holstein Kiel,False,False,False
+78234,32,68.0,20892,V. Vermeij,177,Dynamo Dresden,False,False,False
+78244,34,10.0,22903,B. Conté,198,SV 07 Elversberg,False,False,False
+78244,34,14.0,24256,D. Mokwa,198,SV 07 Elversberg,False,False,False
+78244,34,66.0,24256,D. Mokwa,198,SV 07 Elversberg,False,False,False
+78245,34,63.0,16304,M. Ritter,76,1. FC Kaiserslautern,True,False,False
+78246,34,4.0,23992,Kjell Wätjen,129,VfL Bochum,False,False,False
+78246,34,19.0,24379,Shio Fukuda,105,Karlsruher SC,False,False,False
+78246,34,70.0,19416,M. Kwarteng,129,VfL Bochum,False,False,False
+78247,34,25.0,24097,Mohamed Alì Zoma,79,1. FC Nürnberg,False,False,False
+78247,34,30.0,19982,Kolja Oudenne,55,Hannover 96,False,False,False
+78247,34,45.0,25012,W. Taibi,55,Hannover 96,False,False,False
+78247,34,47.0,24097,Mohamed Alì Zoma,79,1. FC Nürnberg,False,False,False
+78247,34,51.0,24950,L. Lochoshvili,55,Hannover 96,False,True,False
+78247,34,83.0,24950,L. Lochoshvili,79,1. FC Nürnberg,False,False,False
+78248,34,6.0,24968,S. Marino,31,SC Paderborn 07,False,False,False
+78248,34,89.0,14997,S. Michel,31,SC Paderborn 07,False,False,False
+78249,34,2.0,18621,F. Klaus,115,SpVgg Greuther Fürth,False,False,False
+78249,34,16.0,24800,Elias Egouli,115,SpVgg Greuther Fürth,False,True,False
+78249,34,36.0,23411,Noel Futkeu,115,SpVgg Greuther Fürth,False,False,False
+78250,34,36.0,24981,A. Aouchiche,9,FC Schalke 04,False,False,False
+78251,34,37.0,19239,L. Gechter,54,Hertha BSC,False,False,False
+78251,34,49.0,23660,Joel Grodowski,83,DSC Arminia Bielefeld,False,False,False
+78251,34,59.0,23660,Joel Grodowski,83,DSC Arminia Bielefeld,False,False,False
+78251,34,65.0,22939,Monju Momuluh,83,DSC Arminia Bielefeld,False,False,False
+78251,34,74.0,18789,Stefano Russo,83,DSC Arminia Bielefeld,False,False,False
+78251,34,92.0,22937,Semir Telalovic,83,DSC Arminia Bielefeld,False,False,True
+78251,34,96.0,24980,R. Uldrikis,83,DSC Arminia Bielefeld,False,False,True
+78252,34,14.0,20892,V. Vermeij,177,Dynamo Dresden,False,False,False
+78252,34,36.0,20892,V. Vermeij,177,Dynamo Dresden,False,False,False
+78252,34,81.0,19870,Phil Harres,104,Holstein Kiel,False,False,False

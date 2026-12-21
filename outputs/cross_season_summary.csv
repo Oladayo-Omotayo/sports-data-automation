@@ -1,0 +1,4 @@
+league,season,matches_finished,teams,total_goals,goals_per_match,home_wins,draws,away_wins,champion_or_leader,leader_points,top_scorer,top_scorer_goals,goal_event_coverage_pct,reconciliation_all_match
+bl1,2023,306,18,985,3.22,134,81,91,Bayer 04 Leverkusen,90,H. Kane,34,98.4,True
+bl1,2024,306,18,959,3.13,118,77,111,FC Bayern München,82,H. Kane,27,97.1,True
+bl1,2025,306,18,990,3.24,134,75,97,FC Bayern München,89,H. Kane,36,99.8,True

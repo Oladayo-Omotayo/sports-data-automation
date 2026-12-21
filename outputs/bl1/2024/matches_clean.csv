@@ -1,0 +1,307 @@
+match_id,matchday,kickoff_utc,home_team_id,home_team,away_team_id,away_team,finished,home_goals,away_goals
+72214,1,2024-08-23 18:30:00+00:00,87,Borussia Mönchengladbach,6,Bayer 04 Leverkusen,True,2,3
+72215,1,2024-08-24 13:30:00+00:00,1635,RB Leipzig,129,VfL Bochum,True,1,0
+72217,1,2024-08-24 13:30:00+00:00,175,TSG Hoffenheim,104,Holstein Kiel,True,3,2
+72218,1,2024-08-24 13:30:00+00:00,112,SC Freiburg,16,VfB Stuttgart,True,3,1
+72219,1,2024-08-24 13:30:00+00:00,95,FC Augsburg,134,SV Werder Bremen,True,2,2
+72221,1,2024-08-24 13:30:00+00:00,81,1. FSV Mainz 05,80,1. FC Union Berlin,True,1,1
+72216,1,2024-08-24 16:30:00+00:00,7,Borussia Dortmund,91,Eintracht Frankfurt,True,2,0
+72220,1,2024-08-25 13:30:00+00:00,131,VfL Wolfsburg,40,FC Bayern München,True,2,3
+72222,1,2024-08-25 15:30:00+00:00,98,FC St. Pauli,199,1. FC Heidenheim 1846,True,0,2
+72229,2,2024-08-30 18:30:00+00:00,80,1. FC Union Berlin,98,FC St. Pauli,True,1,0
+72224,2,2024-08-31 13:30:00+00:00,16,VfB Stuttgart,81,1. FSV Mainz 05,True,3,3
+72226,2,2024-08-31 13:30:00+00:00,91,Eintracht Frankfurt,175,TSG Hoffenheim,True,3,1
+72228,2,2024-08-31 13:30:00+00:00,134,SV Werder Bremen,7,Borussia Dortmund,True,0,0
+72230,2,2024-08-31 13:30:00+00:00,129,VfL Bochum,87,Borussia Mönchengladbach,True,0,2
+72231,2,2024-08-31 13:30:00+00:00,104,Holstein Kiel,131,VfL Wolfsburg,True,0,2
+72223,2,2024-08-31 16:30:00+00:00,6,Bayer 04 Leverkusen,1635,RB Leipzig,True,2,3
+72227,2,2024-09-01 13:30:00+00:00,199,1. FC Heidenheim 1846,95,FC Augsburg,True,4,0
+72225,2,2024-09-01 15:30:00+00:00,40,FC Bayern München,112,SC Freiburg,True,2,0
+72233,3,2024-09-13 18:30:00+00:00,7,Borussia Dortmund,199,1. FC Heidenheim 1846,True,4,2
+72232,3,2024-09-14 13:30:00+00:00,1635,RB Leipzig,80,1. FC Union Berlin,True,0,0
+72234,3,2024-09-14 13:30:00+00:00,175,TSG Hoffenheim,6,Bayer 04 Leverkusen,True,1,4
+72235,3,2024-09-14 13:30:00+00:00,112,SC Freiburg,129,VfL Bochum,True,2,1
+72237,3,2024-09-14 13:30:00+00:00,131,VfL Wolfsburg,91,Eintracht Frankfurt,True,1,2
+72239,3,2024-09-14 13:30:00+00:00,87,Borussia Mönchengladbach,16,VfB Stuttgart,True,1,3
+72240,3,2024-09-14 16:30:00+00:00,104,Holstein Kiel,40,FC Bayern München,True,1,6
+72236,3,2024-09-15 13:30:00+00:00,95,FC Augsburg,98,FC St. Pauli,True,3,1
+72238,3,2024-09-15 15:30:00+00:00,81,1. FSV Mainz 05,134,SV Werder Bremen,True,1,2
+72246,4,2024-09-20 18:30:00+00:00,95,FC Augsburg,81,1. FSV Mainz 05,True,2,3
+72244,4,2024-09-21 13:30:00+00:00,199,1. FC Heidenheim 1846,112,SC Freiburg,True,0,3
+72245,4,2024-09-21 13:30:00+00:00,134,SV Werder Bremen,40,FC Bayern München,True,0,5
+72247,4,2024-09-21 13:30:00+00:00,80,1. FC Union Berlin,175,TSG Hoffenheim,True,2,1
+72248,4,2024-09-21 13:30:00+00:00,129,VfL Bochum,104,Holstein Kiel,True,2,2
+72243,4,2024-09-21 16:30:00+00:00,91,Eintracht Frankfurt,87,Borussia Mönchengladbach,True,2,0
+72241,4,2024-09-22 13:30:00+00:00,6,Bayer 04 Leverkusen,131,VfL Wolfsburg,True,4,3
+72242,4,2024-09-22 15:30:00+00:00,16,VfB Stuttgart,7,Borussia Dortmund,True,5,1
+72249,4,2024-09-22 17:30:00+00:00,98,FC St. Pauli,1635,RB Leipzig,True,0,0
+72252,5,2024-09-27 18:30:00+00:00,7,Borussia Dortmund,129,VfL Bochum,True,4,2
+72251,5,2024-09-28 13:30:00+00:00,1635,RB Leipzig,95,FC Augsburg,True,4,0
+72254,5,2024-09-28 13:30:00+00:00,112,SC Freiburg,98,FC St. Pauli,True,0,3
+72255,5,2024-09-28 13:30:00+00:00,131,VfL Wolfsburg,16,VfB Stuttgart,True,2,2
+72256,5,2024-09-28 13:30:00+00:00,81,1. FSV Mainz 05,199,1. FC Heidenheim 1846,True,0,2
+72257,5,2024-09-28 13:30:00+00:00,87,Borussia Mönchengladbach,80,1. FC Union Berlin,True,1,0
+72250,5,2024-09-28 16:30:00+00:00,40,FC Bayern München,6,Bayer 04 Leverkusen,True,1,1
+72258,5,2024-09-29 13:30:00+00:00,104,Holstein Kiel,91,Eintracht Frankfurt,True,2,4
+72253,5,2024-09-29 15:30:00+00:00,175,TSG Hoffenheim,134,SV Werder Bremen,True,3,4
+72264,6,2024-10-04 18:30:00+00:00,95,FC Augsburg,87,Borussia Mönchengladbach,True,2,1
+72259,6,2024-10-05 13:30:00+00:00,6,Bayer 04 Leverkusen,104,Holstein Kiel,True,2,2
+72263,6,2024-10-05 13:30:00+00:00,134,SV Werder Bremen,112,SC Freiburg,True,0,1
+72265,6,2024-10-05 13:30:00+00:00,80,1. FC Union Berlin,7,Borussia Dortmund,True,2,1
+72266,6,2024-10-05 13:30:00+00:00,129,VfL Bochum,131,VfL Wolfsburg,True,1,3
+72267,6,2024-10-05 16:30:00+00:00,98,FC St. Pauli,81,1. FSV Mainz 05,True,0,3
+72262,6,2024-10-06 13:30:00+00:00,199,1. FC Heidenheim 1846,1635,RB Leipzig,True,0,1
+72261,6,2024-10-06 15:30:00+00:00,91,Eintracht Frankfurt,40,FC Bayern München,True,3,3
+72260,6,2024-10-06 17:30:00+00:00,16,VfB Stuttgart,175,TSG Hoffenheim,True,1,1
+72270,7,2024-10-18 18:30:00+00:00,7,Borussia Dortmund,98,FC St. Pauli,True,2,1
+72268,7,2024-10-19 13:30:00+00:00,6,Bayer 04 Leverkusen,91,Eintracht Frankfurt,True,2,1
+72271,7,2024-10-19 13:30:00+00:00,175,TSG Hoffenheim,129,VfL Bochum,True,3,1
+72272,7,2024-10-19 13:30:00+00:00,112,SC Freiburg,95,FC Augsburg,True,3,1
+72274,7,2024-10-19 13:30:00+00:00,81,1. FSV Mainz 05,1635,RB Leipzig,True,0,2
+72275,7,2024-10-19 13:30:00+00:00,87,Borussia Mönchengladbach,199,1. FC Heidenheim 1846,True,3,2
+72269,7,2024-10-19 16:30:00+00:00,40,FC Bayern München,16,VfB Stuttgart,True,4,0
+72276,7,2024-10-20 13:30:00+00:00,104,Holstein Kiel,80,1. FC Union Berlin,True,0,2
+72273,7,2024-10-20 15:30:00+00:00,131,VfL Wolfsburg,134,SV Werder Bremen,True,2,4
+72282,8,2024-10-25 18:30:00+00:00,81,1. FSV Mainz 05,87,Borussia Mönchengladbach,True,1,1
+72277,8,2024-10-26 13:30:00+00:00,16,VfB Stuttgart,104,Holstein Kiel,True,2,1
+72278,8,2024-10-26 13:30:00+00:00,1635,RB Leipzig,112,SC Freiburg,True,3,1
+72281,8,2024-10-26 13:30:00+00:00,95,FC Augsburg,7,Borussia Dortmund,True,2,1
+72285,8,2024-10-26 13:30:00+00:00,98,FC St. Pauli,131,VfL Wolfsburg,True,0,0
+72280,8,2024-10-26 16:30:00+00:00,134,SV Werder Bremen,6,Bayer 04 Leverkusen,True,2,2
+72284,8,2024-10-27 14:30:00+00:00,129,VfL Bochum,40,FC Bayern München,True,0,5
+72283,8,2024-10-27 16:30:00+00:00,80,1. FC Union Berlin,91,Eintracht Frankfurt,True,1,1
+72279,8,2024-10-27 18:30:00+00:00,199,1. FC Heidenheim 1846,175,TSG Hoffenheim,True,0,0
+72286,9,2024-11-01 19:30:00+00:00,6,Bayer 04 Leverkusen,16,VfB Stuttgart,True,0,0
+72287,9,2024-11-02 14:30:00+00:00,40,FC Bayern München,80,1. FC Union Berlin,True,3,0
+72289,9,2024-11-02 14:30:00+00:00,91,Eintracht Frankfurt,129,VfL Bochum,True,7,2
+72290,9,2024-11-02 14:30:00+00:00,175,TSG Hoffenheim,98,FC St. Pauli,True,0,2
+72292,9,2024-11-02 14:30:00+00:00,131,VfL Wolfsburg,95,FC Augsburg,True,1,1
+72294,9,2024-11-02 14:30:00+00:00,104,Holstein Kiel,199,1. FC Heidenheim 1846,True,1,0
+72288,9,2024-11-02 17:30:00+00:00,7,Borussia Dortmund,1635,RB Leipzig,True,2,1
+72291,9,2024-11-03 14:30:00+00:00,112,SC Freiburg,81,1. FSV Mainz 05,True,0,0
+72293,9,2024-11-03 16:30:00+00:00,87,Borussia Mönchengladbach,134,SV Werder Bremen,True,4,1
+72301,10,2024-11-08 19:30:00+00:00,80,1. FC Union Berlin,112,SC Freiburg,True,0,0
+72298,10,2024-11-09 14:30:00+00:00,134,SV Werder Bremen,104,Holstein Kiel,True,2,1
+72300,10,2024-11-09 14:30:00+00:00,81,1. FSV Mainz 05,7,Borussia Dortmund,True,3,1
+72302,10,2024-11-09 14:30:00+00:00,129,VfL Bochum,6,Bayer 04 Leverkusen,True,1,1
+72303,10,2024-11-09 14:30:00+00:00,98,FC St. Pauli,40,FC Bayern München,True,0,1
+72296,10,2024-11-09 17:30:00+00:00,1635,RB Leipzig,87,Borussia Mönchengladbach,True,0,0
+72299,10,2024-11-10 14:30:00+00:00,95,FC Augsburg,175,TSG Hoffenheim,True,0,0
+72295,10,2024-11-10 16:30:00+00:00,16,VfB Stuttgart,91,Eintracht Frankfurt,True,2,3
+72297,10,2024-11-10 18:30:00+00:00,199,1. FC Heidenheim 1846,131,VfL Wolfsburg,True,1,3
+72306,11,2024-11-22 19:30:00+00:00,40,FC Bayern München,95,FC Augsburg,True,3,0
+72304,11,2024-11-23 14:30:00+00:00,6,Bayer 04 Leverkusen,199,1. FC Heidenheim 1846,True,5,2
+72305,11,2024-11-23 14:30:00+00:00,16,VfB Stuttgart,129,VfL Bochum,True,2,0
+72307,11,2024-11-23 14:30:00+00:00,7,Borussia Dortmund,112,SC Freiburg,True,4,0
+72309,11,2024-11-23 14:30:00+00:00,175,TSG Hoffenheim,1635,RB Leipzig,True,4,3
+72310,11,2024-11-23 14:30:00+00:00,131,VfL Wolfsburg,80,1. FC Union Berlin,True,1,0
+72308,11,2024-11-23 17:30:00+00:00,91,Eintracht Frankfurt,134,SV Werder Bremen,True,1,0
+72312,11,2024-11-24 14:30:00+00:00,104,Holstein Kiel,81,1. FSV Mainz 05,True,0,3
+72311,11,2024-11-24 16:30:00+00:00,87,Borussia Mönchengladbach,98,FC St. Pauli,True,2,0
+72321,12,2024-11-29 19:30:00+00:00,98,FC St. Pauli,104,Holstein Kiel,True,3,1
+72313,12,2024-11-30 14:30:00+00:00,1635,RB Leipzig,131,VfL Wolfsburg,True,1,5
+72316,12,2024-11-30 14:30:00+00:00,134,SV Werder Bremen,16,VfB Stuttgart,True,2,2
+72317,12,2024-11-30 14:30:00+00:00,112,SC Freiburg,87,Borussia Mönchengladbach,True,3,1
+72318,12,2024-11-30 14:30:00+00:00,95,FC Augsburg,129,VfL Bochum,True,1,0
+72320,12,2024-11-30 14:30:00+00:00,80,1. FC Union Berlin,6,Bayer 04 Leverkusen,True,1,2
+72314,12,2024-11-30 17:30:00+00:00,7,Borussia Dortmund,40,FC Bayern München,True,1,1
+72319,12,2024-12-01 14:30:00+00:00,81,1. FSV Mainz 05,175,TSG Hoffenheim,True,2,0
+72315,12,2024-12-01 16:30:00+00:00,199,1. FC Heidenheim 1846,91,Eintracht Frankfurt,True,0,4
+72323,13,2024-12-06 19:30:00+00:00,16,VfB Stuttgart,80,1. FC Union Berlin,True,3,2
+72322,13,2024-12-07 14:30:00+00:00,6,Bayer 04 Leverkusen,98,FC St. Pauli,True,2,1
+72324,13,2024-12-07 14:30:00+00:00,40,FC Bayern München,199,1. FC Heidenheim 1846,True,4,2
+72325,13,2024-12-07 14:30:00+00:00,91,Eintracht Frankfurt,95,FC Augsburg,True,2,2
+72329,13,2024-12-07 14:30:00+00:00,129,VfL Bochum,134,SV Werder Bremen,True,0,1
+72330,13,2024-12-07 14:30:00+00:00,104,Holstein Kiel,1635,RB Leipzig,True,0,2
+72328,13,2024-12-07 17:30:00+00:00,87,Borussia Mönchengladbach,7,Borussia Dortmund,True,1,1
+72327,13,2024-12-08 14:30:00+00:00,131,VfL Wolfsburg,81,1. FSV Mainz 05,True,4,3
+72326,13,2024-12-08 16:30:00+00:00,175,TSG Hoffenheim,112,SC Freiburg,True,1,1
+72334,14,2024-12-13 19:30:00+00:00,112,SC Freiburg,131,VfL Wolfsburg,True,3,2
+72335,14,2024-12-14 14:30:00+00:00,95,FC Augsburg,6,Bayer 04 Leverkusen,True,0,2
+72336,14,2024-12-14 14:30:00+00:00,81,1. FSV Mainz 05,40,FC Bayern München,True,2,1
+72337,14,2024-12-14 14:30:00+00:00,87,Borussia Mönchengladbach,104,Holstein Kiel,True,4,1
+72338,14,2024-12-14 14:30:00+00:00,80,1. FC Union Berlin,129,VfL Bochum,True,0,2
+72339,14,2024-12-14 17:30:00+00:00,98,FC St. Pauli,134,SV Werder Bremen,True,0,2
+72333,14,2024-12-15 14:30:00+00:00,199,1. FC Heidenheim 1846,16,VfB Stuttgart,True,1,3
+72332,14,2024-12-15 16:30:00+00:00,7,Borussia Dortmund,175,TSG Hoffenheim,True,1,1
+72331,14,2024-12-15 18:30:00+00:00,1635,RB Leipzig,91,Eintracht Frankfurt,True,2,1
+72342,15,2024-12-20 19:30:00+00:00,40,FC Bayern München,1635,RB Leipzig,True,5,1
+72341,15,2024-12-21 14:30:00+00:00,16,VfB Stuttgart,98,FC St. Pauli,True,0,1
+72343,15,2024-12-21 14:30:00+00:00,91,Eintracht Frankfurt,81,1. FSV Mainz 05,True,1,3
+72344,15,2024-12-21 14:30:00+00:00,175,TSG Hoffenheim,87,Borussia Mönchengladbach,True,1,2
+72345,15,2024-12-21 14:30:00+00:00,134,SV Werder Bremen,80,1. FC Union Berlin,True,4,1
+72348,15,2024-12-21 14:30:00+00:00,104,Holstein Kiel,95,FC Augsburg,True,5,1
+72340,15,2024-12-21 17:30:00+00:00,6,Bayer 04 Leverkusen,112,SC Freiburg,True,5,1
+72347,15,2024-12-22 14:30:00+00:00,129,VfL Bochum,199,1. FC Heidenheim 1846,True,2,0
+72346,15,2024-12-22 16:30:00+00:00,131,VfL Wolfsburg,7,Borussia Dortmund,True,1,3
+72350,16,2025-01-10 19:30:00+00:00,7,Borussia Dortmund,6,Bayer 04 Leverkusen,True,2,3
+72351,16,2025-01-11 14:30:00+00:00,175,TSG Hoffenheim,131,VfL Wolfsburg,True,0,1
+72352,16,2025-01-11 14:30:00+00:00,199,1. FC Heidenheim 1846,80,1. FC Union Berlin,True,2,0
+72353,16,2025-01-11 14:30:00+00:00,112,SC Freiburg,104,Holstein Kiel,True,3,2
+72355,16,2025-01-11 14:30:00+00:00,81,1. FSV Mainz 05,129,VfL Bochum,True,2,0
+72357,16,2025-01-11 14:30:00+00:00,98,FC St. Pauli,91,Eintracht Frankfurt,True,0,1
+72356,16,2025-01-11 17:30:00+00:00,87,Borussia Mönchengladbach,40,FC Bayern München,True,0,1
+72349,16,2025-01-12 14:30:00+00:00,1635,RB Leipzig,134,SV Werder Bremen,True,4,2
+72354,16,2025-01-12 16:30:00+00:00,95,FC Augsburg,16,VfB Stuttgart,True,0,1
+72366,17,2025-01-14 17:30:00+00:00,104,Holstein Kiel,7,Borussia Dortmund,True,4,2
+72358,17,2025-01-14 19:30:00+00:00,6,Bayer 04 Leverkusen,81,1. FSV Mainz 05,True,1,0
+72361,17,2025-01-14 19:30:00+00:00,91,Eintracht Frankfurt,112,SC Freiburg,True,4,1
+72363,17,2025-01-14 19:30:00+00:00,131,VfL Wolfsburg,87,Borussia Mönchengladbach,True,5,1
+72365,17,2025-01-15 17:30:00+00:00,129,VfL Bochum,98,FC St. Pauli,True,1,0
+72359,17,2025-01-15 19:30:00+00:00,16,VfB Stuttgart,1635,RB Leipzig,True,2,1
+72360,17,2025-01-15 19:30:00+00:00,40,FC Bayern München,175,TSG Hoffenheim,True,5,0
+72362,17,2025-01-15 19:30:00+00:00,134,SV Werder Bremen,199,1. FC Heidenheim 1846,True,3,3
+72364,17,2025-01-15 19:30:00+00:00,80,1. FC Union Berlin,95,FC Augsburg,True,0,2
+72370,18,2025-01-17 19:30:00+00:00,91,Eintracht Frankfurt,7,Borussia Dortmund,True,2,0
+72368,18,2025-01-18 14:30:00+00:00,16,VfB Stuttgart,112,SC Freiburg,True,4,0
+72369,18,2025-01-18 14:30:00+00:00,40,FC Bayern München,131,VfL Wolfsburg,True,3,2
+72371,18,2025-01-18 14:30:00+00:00,199,1. FC Heidenheim 1846,98,FC St. Pauli,True,0,2
+72374,18,2025-01-18 14:30:00+00:00,129,VfL Bochum,1635,RB Leipzig,True,3,3
+72375,18,2025-01-18 14:30:00+00:00,104,Holstein Kiel,175,TSG Hoffenheim,True,1,3
+72367,18,2025-01-18 17:30:00+00:00,6,Bayer 04 Leverkusen,87,Borussia Mönchengladbach,True,3,1
+72373,18,2025-01-19 14:30:00+00:00,80,1. FC Union Berlin,81,1. FSV Mainz 05,True,2,1
+72372,18,2025-01-19 16:30:00+00:00,134,SV Werder Bremen,95,FC Augsburg,True,0,2
+72381,19,2025-01-24 19:30:00+00:00,131,VfL Wolfsburg,104,Holstein Kiel,True,2,2
+72376,19,2025-01-25 14:30:00+00:00,1635,RB Leipzig,6,Bayer 04 Leverkusen,True,2,2
+72377,19,2025-01-25 14:30:00+00:00,7,Borussia Dortmund,134,SV Werder Bremen,True,2,2
+72379,19,2025-01-25 14:30:00+00:00,112,SC Freiburg,40,FC Bayern München,True,1,2
+72380,19,2025-01-25 14:30:00+00:00,95,FC Augsburg,199,1. FC Heidenheim 1846,True,2,1
+72382,19,2025-01-25 14:30:00+00:00,81,1. FSV Mainz 05,16,VfB Stuttgart,True,2,0
+72383,19,2025-01-25 17:30:00+00:00,87,Borussia Mönchengladbach,129,VfL Bochum,True,3,0
+72378,19,2025-01-26 14:30:00+00:00,175,TSG Hoffenheim,91,Eintracht Frankfurt,True,2,2
+72384,19,2025-01-26 16:30:00+00:00,98,FC St. Pauli,80,1. FC Union Berlin,True,3,0
+72390,20,2025-01-31 19:30:00+00:00,134,SV Werder Bremen,81,1. FSV Mainz 05,True,1,0
+72386,20,2025-02-01 14:30:00+00:00,16,VfB Stuttgart,87,Borussia Mönchengladbach,True,1,2
+72387,20,2025-02-01 14:30:00+00:00,40,FC Bayern München,104,Holstein Kiel,True,4,3
+72389,20,2025-02-01 14:30:00+00:00,199,1. FC Heidenheim 1846,7,Borussia Dortmund,True,1,2
+72392,20,2025-02-01 14:30:00+00:00,129,VfL Bochum,112,SC Freiburg,True,0,1
+72393,20,2025-02-01 14:30:00+00:00,98,FC St. Pauli,95,FC Augsburg,True,1,1
+72391,20,2025-02-01 17:30:00+00:00,80,1. FC Union Berlin,1635,RB Leipzig,True,0,0
+72388,20,2025-02-02 14:30:00+00:00,91,Eintracht Frankfurt,131,VfL Wolfsburg,True,1,1
+72385,20,2025-02-02 16:30:00+00:00,6,Bayer 04 Leverkusen,175,TSG Hoffenheim,True,3,1
+72394,21,2025-02-07 19:30:00+00:00,40,FC Bayern München,134,SV Werder Bremen,True,3,0
+72396,21,2025-02-08 14:30:00+00:00,7,Borussia Dortmund,16,VfB Stuttgart,True,1,2
+72397,21,2025-02-08 14:30:00+00:00,175,TSG Hoffenheim,80,1. FC Union Berlin,True,0,4
+72398,21,2025-02-08 14:30:00+00:00,112,SC Freiburg,199,1. FC Heidenheim 1846,True,1,0
+72399,21,2025-02-08 14:30:00+00:00,131,VfL Wolfsburg,6,Bayer 04 Leverkusen,True,0,0
+72400,21,2025-02-08 14:30:00+00:00,81,1. FSV Mainz 05,95,FC Augsburg,True,0,0
+72401,21,2025-02-08 17:30:00+00:00,87,Borussia Mönchengladbach,91,Eintracht Frankfurt,True,1,1
+72402,21,2025-02-09 14:30:00+00:00,104,Holstein Kiel,129,VfL Bochum,True,2,2
+72395,21,2025-02-09 16:30:00+00:00,1635,RB Leipzig,98,FC St. Pauli,True,2,0
+72408,22,2025-02-14 19:30:00+00:00,95,FC Augsburg,1635,RB Leipzig,True,0,0
+72404,22,2025-02-15 14:30:00+00:00,16,VfB Stuttgart,131,VfL Wolfsburg,True,1,2
+72409,22,2025-02-15 14:30:00+00:00,80,1. FC Union Berlin,87,Borussia Mönchengladbach,True,1,2
+72410,22,2025-02-15 14:30:00+00:00,129,VfL Bochum,7,Borussia Dortmund,True,2,0
+72411,22,2025-02-15 14:30:00+00:00,98,FC St. Pauli,112,SC Freiburg,True,0,1
+72403,22,2025-02-15 17:30:00+00:00,6,Bayer 04 Leverkusen,40,FC Bayern München,True,0,0
+72407,22,2025-02-16 14:30:00+00:00,134,SV Werder Bremen,175,TSG Hoffenheim,True,1,3
+72405,22,2025-02-16 16:30:00+00:00,91,Eintracht Frankfurt,104,Holstein Kiel,True,3,1
+72406,22,2025-02-16 18:30:00+00:00,199,1. FC Heidenheim 1846,81,1. FSV Mainz 05,True,0,2
+72416,23,2025-02-21 19:30:00+00:00,112,SC Freiburg,134,SV Werder Bremen,True,5,0
+72417,23,2025-02-22 14:30:00+00:00,131,VfL Wolfsburg,129,VfL Bochum,True,1,1
+72418,23,2025-02-22 14:30:00+00:00,81,1. FSV Mainz 05,98,FC St. Pauli,True,2,0
+72419,23,2025-02-22 14:30:00+00:00,87,Borussia Mönchengladbach,95,FC Augsburg,True,0,3
+72420,23,2025-02-22 14:30:00+00:00,104,Holstein Kiel,6,Bayer 04 Leverkusen,True,0,2
+72414,23,2025-02-22 17:30:00+00:00,7,Borussia Dortmund,80,1. FC Union Berlin,True,6,0
+72413,23,2025-02-23 14:30:00+00:00,1635,RB Leipzig,199,1. FC Heidenheim 1846,True,2,2
+72412,23,2025-02-23 16:30:00+00:00,40,FC Bayern München,91,Eintracht Frankfurt,True,4,0
+72415,23,2025-02-23 18:30:00+00:00,175,TSG Hoffenheim,16,VfB Stuttgart,True,1,1
+72421,24,2025-02-28 19:30:00+00:00,16,VfB Stuttgart,40,FC Bayern München,True,1,3
+72422,24,2025-03-01 14:30:00+00:00,1635,RB Leipzig,81,1. FSV Mainz 05,True,1,2
+72424,24,2025-03-01 14:30:00+00:00,199,1. FC Heidenheim 1846,87,Borussia Mönchengladbach,True,0,3
+72425,24,2025-03-01 14:30:00+00:00,134,SV Werder Bremen,131,VfL Wolfsburg,True,1,2
+72428,24,2025-03-01 14:30:00+00:00,129,VfL Bochum,175,TSG Hoffenheim,True,0,1
+72429,24,2025-03-01 14:30:00+00:00,98,FC St. Pauli,7,Borussia Dortmund,True,0,2
+72423,24,2025-03-01 17:30:00+00:00,91,Eintracht Frankfurt,6,Bayer 04 Leverkusen,True,1,4
+72427,24,2025-03-02 14:30:00+00:00,80,1. FC Union Berlin,104,Holstein Kiel,True,0,1
+72426,24,2025-03-02 16:30:00+00:00,95,FC Augsburg,112,SC Freiburg,True,0,0
+72437,25,2025-03-07 19:30:00+00:00,87,Borussia Mönchengladbach,81,1. FSV Mainz 05,True,1,3
+72430,25,2025-03-08 14:30:00+00:00,6,Bayer 04 Leverkusen,134,SV Werder Bremen,True,0,2
+72431,25,2025-03-08 14:30:00+00:00,40,FC Bayern München,129,VfL Bochum,True,2,3
+72432,25,2025-03-08 14:30:00+00:00,7,Borussia Dortmund,95,FC Augsburg,True,0,1
+72436,25,2025-03-08 14:30:00+00:00,131,VfL Wolfsburg,98,FC St. Pauli,True,1,1
+72438,25,2025-03-08 14:30:00+00:00,104,Holstein Kiel,16,VfB Stuttgart,True,2,2
+72435,25,2025-03-08 17:30:00+00:00,112,SC Freiburg,1635,RB Leipzig,True,0,0
+72433,25,2025-03-09 14:30:00+00:00,91,Eintracht Frankfurt,80,1. FC Union Berlin,True,1,2
+72434,25,2025-03-09 16:30:00+00:00,175,TSG Hoffenheim,199,1. FC Heidenheim 1846,True,1,1
+72447,26,2025-03-14 19:30:00+00:00,98,FC St. Pauli,175,TSG Hoffenheim,True,1,0
+72442,26,2025-03-15 14:30:00+00:00,134,SV Werder Bremen,87,Borussia Mönchengladbach,True,2,4
+72443,26,2025-03-15 14:30:00+00:00,95,FC Augsburg,131,VfL Wolfsburg,True,1,0
+72444,26,2025-03-15 14:30:00+00:00,81,1. FSV Mainz 05,112,SC Freiburg,True,2,2
+72445,26,2025-03-15 14:30:00+00:00,80,1. FC Union Berlin,40,FC Bayern München,True,1,1
+72440,26,2025-03-15 17:30:00+00:00,1635,RB Leipzig,7,Borussia Dortmund,True,2,0
+72446,26,2025-03-16 14:30:00+00:00,129,VfL Bochum,91,Eintracht Frankfurt,True,1,3
+72441,26,2025-03-16 16:30:00+00:00,199,1. FC Heidenheim 1846,104,Holstein Kiel,True,3,1
+72439,26,2025-03-16 18:30:00+00:00,16,VfB Stuttgart,6,Bayer 04 Leverkusen,True,3,4
+72448,27,2025-03-28 19:30:00+00:00,6,Bayer 04 Leverkusen,129,VfL Bochum,True,3,1
+72449,27,2025-03-29 14:30:00+00:00,40,FC Bayern München,98,FC St. Pauli,True,3,2
+72452,27,2025-03-29 14:30:00+00:00,175,TSG Hoffenheim,95,FC Augsburg,True,1,1
+72454,27,2025-03-29 14:30:00+00:00,131,VfL Wolfsburg,199,1. FC Heidenheim 1846,True,0,1
+72455,27,2025-03-29 14:30:00+00:00,87,Borussia Mönchengladbach,1635,RB Leipzig,True,1,0
+72456,27,2025-03-29 14:30:00+00:00,104,Holstein Kiel,134,SV Werder Bremen,True,0,3
+72451,27,2025-03-29 17:30:00+00:00,91,Eintracht Frankfurt,16,VfB Stuttgart,True,1,0
+72453,27,2025-03-30 13:30:00+00:00,112,SC Freiburg,80,1. FC Union Berlin,True,1,2
+72450,27,2025-03-30 15:30:00+00:00,7,Borussia Dortmund,81,1. FSV Mainz 05,True,3,1
+72461,28,2025-04-04 18:30:00+00:00,95,FC Augsburg,40,FC Bayern München,True,1,3
+72457,28,2025-04-05 13:30:00+00:00,1635,RB Leipzig,175,TSG Hoffenheim,True,3,1
+72458,28,2025-04-05 13:30:00+00:00,199,1. FC Heidenheim 1846,6,Bayer 04 Leverkusen,True,0,1
+72460,28,2025-04-05 13:30:00+00:00,112,SC Freiburg,7,Borussia Dortmund,True,1,4
+72462,28,2025-04-05 13:30:00+00:00,81,1. FSV Mainz 05,104,Holstein Kiel,True,1,1
+72464,28,2025-04-05 13:30:00+00:00,129,VfL Bochum,16,VfB Stuttgart,True,0,4
+72459,28,2025-04-05 16:30:00+00:00,134,SV Werder Bremen,91,Eintracht Frankfurt,True,2,0
+72465,28,2025-04-06 13:30:00+00:00,98,FC St. Pauli,87,Borussia Mönchengladbach,True,1,1
+72463,28,2025-04-06 15:30:00+00:00,80,1. FC Union Berlin,131,VfL Wolfsburg,True,1,0
+72471,29,2025-04-11 18:30:00+00:00,131,VfL Wolfsburg,1635,RB Leipzig,True,2,3
+72466,29,2025-04-12 13:30:00+00:00,6,Bayer 04 Leverkusen,80,1. FC Union Berlin,True,0,0
+72470,29,2025-04-12 13:30:00+00:00,175,TSG Hoffenheim,81,1. FSV Mainz 05,True,2,0
+72472,29,2025-04-12 13:30:00+00:00,87,Borussia Mönchengladbach,112,SC Freiburg,True,1,2
+72473,29,2025-04-12 13:30:00+00:00,129,VfL Bochum,95,FC Augsburg,True,1,2
+72474,29,2025-04-12 13:30:00+00:00,104,Holstein Kiel,98,FC St. Pauli,True,1,2
+72468,29,2025-04-12 16:30:00+00:00,40,FC Bayern München,7,Borussia Dortmund,True,2,2
+72467,29,2025-04-13 13:30:00+00:00,16,VfB Stuttgart,134,SV Werder Bremen,True,1,2
+72469,29,2025-04-13 15:30:00+00:00,91,Eintracht Frankfurt,199,1. FC Heidenheim 1846,True,3,0
+72475,30,2025-04-19 13:30:00+00:00,1635,RB Leipzig,104,Holstein Kiel,True,1,1
+72477,30,2025-04-19 13:30:00+00:00,199,1. FC Heidenheim 1846,40,FC Bayern München,True,0,4
+72478,30,2025-04-19 13:30:00+00:00,134,SV Werder Bremen,129,VfL Bochum,True,1,0
+72479,30,2025-04-19 13:30:00+00:00,112,SC Freiburg,175,TSG Hoffenheim,True,3,2
+72481,30,2025-04-19 13:30:00+00:00,81,1. FSV Mainz 05,131,VfL Wolfsburg,True,2,2
+72482,30,2025-04-19 16:30:00+00:00,80,1. FC Union Berlin,16,VfB Stuttgart,True,4,4
+72480,30,2025-04-20 13:30:00+00:00,95,FC Augsburg,91,Eintracht Frankfurt,True,0,0
+72476,30,2025-04-20 15:30:00+00:00,7,Borussia Dortmund,87,Borussia Mönchengladbach,True,3,2
+72483,30,2025-04-20 17:30:00+00:00,98,FC St. Pauli,6,Bayer 04 Leverkusen,True,1,1
+72485,31,2025-04-25 18:30:00+00:00,16,VfB Stuttgart,199,1. FC Heidenheim 1846,True,0,1
+72484,31,2025-04-26 13:30:00+00:00,6,Bayer 04 Leverkusen,95,FC Augsburg,True,2,0
+72486,31,2025-04-26 13:30:00+00:00,40,FC Bayern München,81,1. FSV Mainz 05,True,3,0
+72488,31,2025-04-26 13:30:00+00:00,175,TSG Hoffenheim,7,Borussia Dortmund,True,2,3
+72490,31,2025-04-26 13:30:00+00:00,131,VfL Wolfsburg,112,SC Freiburg,True,0,1
+72492,31,2025-04-26 13:30:00+00:00,104,Holstein Kiel,87,Borussia Mönchengladbach,True,4,3
+72487,31,2025-04-26 16:30:00+00:00,91,Eintracht Frankfurt,1635,RB Leipzig,True,4,0
+72491,31,2025-04-27 13:30:00+00:00,129,VfL Bochum,80,1. FC Union Berlin,True,1,1
+72489,31,2025-04-27 15:30:00+00:00,134,SV Werder Bremen,98,FC St. Pauli,True,0,0
+72495,32,2025-05-02 18:30:00+00:00,199,1. FC Heidenheim 1846,129,VfL Bochum,True,0,0
+72493,32,2025-05-03 13:30:00+00:00,1635,RB Leipzig,40,FC Bayern München,True,3,3
+72499,32,2025-05-03 13:30:00+00:00,87,Borussia Mönchengladbach,175,TSG Hoffenheim,True,4,4
+72500,32,2025-05-03 13:30:00+00:00,80,1. FC Union Berlin,134,SV Werder Bremen,True,2,2
+72501,32,2025-05-03 13:30:00+00:00,98,FC St. Pauli,16,VfB Stuttgart,True,0,1
+72494,32,2025-05-03 16:30:00+00:00,7,Borussia Dortmund,131,VfL Wolfsburg,True,4,0
+72497,32,2025-05-04 13:30:00+00:00,95,FC Augsburg,104,Holstein Kiel,True,1,3
+72496,32,2025-05-04 15:30:00+00:00,112,SC Freiburg,6,Bayer 04 Leverkusen,True,2,2
+72498,32,2025-05-04 17:30:00+00:00,81,1. FSV Mainz 05,91,Eintracht Frankfurt,True,1,1
+72507,33,2025-05-09 18:30:00+00:00,131,VfL Wolfsburg,175,TSG Hoffenheim,True,2,2
+72506,33,2025-05-10 13:30:00+00:00,134,SV Werder Bremen,1635,RB Leipzig,True,0,0
+72508,33,2025-05-10 13:30:00+00:00,80,1. FC Union Berlin,199,1. FC Heidenheim 1846,True,0,3
+72509,33,2025-05-10 13:30:00+00:00,129,VfL Bochum,81,1. FSV Mainz 05,True,1,4
+72510,33,2025-05-10 13:30:00+00:00,104,Holstein Kiel,112,SC Freiburg,True,1,2
+72504,33,2025-05-10 16:30:00+00:00,40,FC Bayern München,87,Borussia Mönchengladbach,True,2,0
+72502,33,2025-05-11 13:30:00+00:00,6,Bayer 04 Leverkusen,7,Borussia Dortmund,True,2,4
+72505,33,2025-05-11 15:30:00+00:00,91,Eintracht Frankfurt,98,FC St. Pauli,True,2,2
+72503,33,2025-05-11 17:30:00+00:00,16,VfB Stuttgart,95,FC Augsburg,True,4,0
+72511,34,2025-05-17 13:30:00+00:00,1635,RB Leipzig,16,VfB Stuttgart,True,2,3
+72512,34,2025-05-17 13:30:00+00:00,7,Borussia Dortmund,104,Holstein Kiel,True,3,0
+72513,34,2025-05-17 13:30:00+00:00,175,TSG Hoffenheim,40,FC Bayern München,True,0,4
+72514,34,2025-05-17 13:30:00+00:00,199,1. FC Heidenheim 1846,134,SV Werder Bremen,True,1,4
+72515,34,2025-05-17 13:30:00+00:00,112,SC Freiburg,91,Eintracht Frankfurt,True,1,3
+72516,34,2025-05-17 13:30:00+00:00,95,FC Augsburg,80,1. FC Union Berlin,True,1,2
+72517,34,2025-05-17 13:30:00+00:00,81,1. FSV Mainz 05,6,Bayer 04 Leverkusen,True,2,2
+72518,34,2025-05-17 13:30:00+00:00,87,Borussia Mönchengladbach,131,VfL Wolfsburg,True,0,1
+72519,34,2025-05-17 13:30:00+00:00,98,FC St. Pauli,129,VfL Bochum,True,0,2

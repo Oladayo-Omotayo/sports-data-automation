@@ -23,7 +23,7 @@ from urllib3.util.retry import Retry
 
 log = logging.getLogger(__name__)
 BASE_URL = "https://api.openligadb.de"
-USER_AGENT = "sports-data-automation/1.0 (portfolio project; contact via GitHub)"
+USER_AGENT = "sports-data-automation/2.0 (portfolio project; contact via GitHub)"
 
 
 class OpenLigaDBClient:

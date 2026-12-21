@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sports-data-automation"
-version = "1.0.0"
+version = "2.0.0"
 description = "Polite sports API collection, standings recomputation, reconciliation and analytics"
 requires-python = ">=3.10"
 dependencies = ["requests>=2.31", "pandas>=2.0", "matplotlib>=3.7"]

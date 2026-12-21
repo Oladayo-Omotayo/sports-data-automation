@@ -1,0 +1,307 @@
+match_id,matchday,kickoff_utc,home_team_id,home_team,away_team_id,away_team,finished,home_goals,away_goals
+77576,1,2025-08-01 18:30:00+00:00,9,FC Schalke 04,54,Hertha BSC,True,2,1
+77577,1,2025-08-02 11:00:00+00:00,198,SV 07 Elversberg,79,1. FC Nürnberg,True,1,0
+77578,1,2025-08-02 11:00:00+00:00,31,SC Paderborn 07,104,Holstein Kiel,True,2,1
+77580,1,2025-08-02 11:00:00+00:00,105,Karlsruher SC,188,Preußen Münster,True,3,2
+77582,1,2025-08-02 11:00:00+00:00,118,SV Darmstadt 98,129,VfL Bochum,True,4,1
+77584,1,2025-08-02 18:30:00+00:00,83,DSC Arminia Bielefeld,185,Fortuna Düsseldorf,True,5,1
+77579,1,2025-08-03 11:30:00+00:00,78,1. FC Magdeburg,74,Eintracht Braunschweig,True,0,1
+77581,1,2025-08-03 11:30:00+00:00,55,Hannover 96,76,1. FC Kaiserslautern,True,1,0
+77583,1,2025-08-03 11:30:00+00:00,115,SpVgg Greuther Fürth,177,Dynamo Dresden,True,3,2
+77589,2,2025-08-08 16:30:00+00:00,79,1. FC Nürnberg,118,SV Darmstadt 98,True,0,1
+77591,2,2025-08-08 16:30:00+00:00,188,Preußen Münster,31,SC Paderborn 07,True,1,1
+77587,2,2025-08-09 11:00:00+00:00,185,Fortuna Düsseldorf,55,Hannover 96,True,0,2
+77592,2,2025-08-09 11:00:00+00:00,74,Eintracht Braunschweig,115,SpVgg Greuther Fürth,True,3,2
+77593,2,2025-08-09 11:00:00+00:00,177,Dynamo Dresden,78,1. FC Magdeburg,True,1,2
+77588,2,2025-08-09 18:30:00+00:00,76,1. FC Kaiserslautern,9,FC Schalke 04,True,1,0
+77585,2,2025-08-10 11:30:00+00:00,104,Holstein Kiel,83,DSC Arminia Bielefeld,True,0,2
+77586,2,2025-08-10 11:30:00+00:00,129,VfL Bochum,198,SV 07 Elversberg,True,2,0
+77590,2,2025-08-10 11:30:00+00:00,54,Hertha BSC,105,Karlsruher SC,True,0,0
+77594,3,2025-08-22 16:30:00+00:00,198,SV 07 Elversberg,76,1. FC Kaiserslautern,True,2,1
+77601,3,2025-08-22 16:30:00+00:00,188,Preußen Münster,79,1. FC Nürnberg,True,2,1
+77595,3,2025-08-23 11:00:00+00:00,31,SC Paderborn 07,185,Fortuna Düsseldorf,True,1,2
+77596,3,2025-08-23 11:00:00+00:00,105,Karlsruher SC,74,Eintracht Braunschweig,True,2,0
+77597,3,2025-08-23 11:00:00+00:00,55,Hannover 96,78,1. FC Magdeburg,True,3,1
+77600,3,2025-08-23 18:30:00+00:00,9,FC Schalke 04,129,VfL Bochum,True,2,1
+77598,3,2025-08-24 11:30:00+00:00,118,SV Darmstadt 98,54,Hertha BSC,True,0,0
+77599,3,2025-08-24 11:30:00+00:00,115,SpVgg Greuther Fürth,104,Holstein Kiel,True,0,2
+77602,3,2025-08-24 11:30:00+00:00,83,DSC Arminia Bielefeld,177,Dynamo Dresden,True,1,2
+77608,4,2025-08-29 16:30:00+00:00,79,1. FC Nürnberg,31,SC Paderborn 07,True,0,0
+77609,4,2025-08-29 16:30:00+00:00,54,Hertha BSC,198,SV 07 Elversberg,True,0,2
+77603,4,2025-08-30 11:00:00+00:00,104,Holstein Kiel,55,Hannover 96,True,1,2
+77604,4,2025-08-30 11:00:00+00:00,129,VfL Bochum,188,Preußen Münster,True,1,2
+77610,4,2025-08-30 11:00:00+00:00,74,Eintracht Braunschweig,83,DSC Arminia Bielefeld,True,1,1
+77606,4,2025-08-30 18:30:00+00:00,185,Fortuna Düsseldorf,105,Karlsruher SC,True,0,0
+77605,4,2025-08-31 11:30:00+00:00,78,1. FC Magdeburg,115,SpVgg Greuther Fürth,True,4,5
+77607,4,2025-08-31 11:30:00+00:00,76,1. FC Kaiserslautern,118,SV Darmstadt 98,True,3,1
+77611,4,2025-08-31 11:30:00+00:00,177,Dynamo Dresden,9,FC Schalke 04,True,0,1
+77613,5,2025-09-12 16:30:00+00:00,31,SC Paderborn 07,129,VfL Bochum,True,1,0
+77620,5,2025-09-12 16:30:00+00:00,83,DSC Arminia Bielefeld,78,1. FC Magdeburg,True,2,0
+77614,5,2025-09-13 11:00:00+00:00,105,Karlsruher SC,79,1. FC Nürnberg,True,2,1
+77616,5,2025-09-13 11:00:00+00:00,118,SV Darmstadt 98,74,Eintracht Braunschweig,True,2,1
+77618,5,2025-09-13 11:00:00+00:00,9,FC Schalke 04,104,Holstein Kiel,True,0,1
+77615,5,2025-09-13 18:30:00+00:00,55,Hannover 96,54,Hertha BSC,True,0,3
+77612,5,2025-09-14 11:30:00+00:00,198,SV 07 Elversberg,177,Dynamo Dresden,True,2,2
+77617,5,2025-09-14 11:30:00+00:00,115,SpVgg Greuther Fürth,76,1. FC Kaiserslautern,True,0,3
+77619,5,2025-09-14 11:30:00+00:00,188,Preußen Münster,185,Fortuna Düsseldorf,True,1,2
+77624,6,2025-09-19 16:30:00+00:00,76,1. FC Kaiserslautern,188,Preußen Münster,True,4,1
+77628,6,2025-09-19 16:30:00+00:00,83,DSC Arminia Bielefeld,115,SpVgg Greuther Fürth,True,1,3
+77622,6,2025-09-20 11:00:00+00:00,78,1. FC Magdeburg,9,FC Schalke 04,True,0,2
+77626,6,2025-09-20 11:00:00+00:00,54,Hertha BSC,31,SC Paderborn 07,True,0,2
+77627,6,2025-09-20 11:00:00+00:00,74,Eintracht Braunschweig,198,SV 07 Elversberg,True,1,4
+77625,6,2025-09-20 18:30:00+00:00,79,1. FC Nürnberg,129,VfL Bochum,True,2,1
+77621,6,2025-09-21 11:30:00+00:00,104,Holstein Kiel,105,Karlsruher SC,True,3,0
+77623,6,2025-09-21 11:30:00+00:00,185,Fortuna Düsseldorf,118,SV Darmstadt 98,True,0,3
+77629,6,2025-09-21 11:30:00+00:00,177,Dynamo Dresden,55,Hannover 96,True,2,2
+77636,7,2025-09-26 16:30:00+00:00,118,SV Darmstadt 98,177,Dynamo Dresden,True,2,0
+77637,7,2025-09-26 16:30:00+00:00,9,FC Schalke 04,115,SpVgg Greuther Fürth,True,1,0
+77631,7,2025-09-27 11:00:00+00:00,198,SV 07 Elversberg,104,Holstein Kiel,True,1,0
+77632,7,2025-09-27 11:00:00+00:00,31,SC Paderborn 07,76,1. FC Kaiserslautern,True,2,0
+77633,7,2025-09-27 11:00:00+00:00,105,Karlsruher SC,78,1. FC Magdeburg,True,1,0
+77630,7,2025-09-27 18:30:00+00:00,129,VfL Bochum,185,Fortuna Düsseldorf,True,0,1
+77634,7,2025-09-28 11:30:00+00:00,55,Hannover 96,83,DSC Arminia Bielefeld,True,3,1
+77635,7,2025-09-28 11:30:00+00:00,79,1. FC Nürnberg,54,Hertha BSC,True,0,3
+77638,7,2025-09-28 11:30:00+00:00,188,Preußen Münster,74,Eintracht Braunschweig,True,3,1
+77641,8,2025-10-03 16:30:00+00:00,185,Fortuna Düsseldorf,79,1. FC Nürnberg,True,2,3
+77645,8,2025-10-03 16:30:00+00:00,74,Eintracht Braunschweig,31,SC Paderborn 07,True,1,2
+77639,8,2025-10-04 11:00:00+00:00,104,Holstein Kiel,118,SV Darmstadt 98,True,1,1
+77642,8,2025-10-04 11:00:00+00:00,76,1. FC Kaiserslautern,129,VfL Bochum,True,3,2
+77643,8,2025-10-04 11:00:00+00:00,54,Hertha BSC,188,Preußen Münster,True,2,1
+77647,8,2025-10-04 18:30:00+00:00,177,Dynamo Dresden,105,Karlsruher SC,True,3,3
+77640,8,2025-10-05 11:30:00+00:00,78,1. FC Magdeburg,198,SV 07 Elversberg,True,0,4
+77644,8,2025-10-05 11:30:00+00:00,115,SpVgg Greuther Fürth,55,Hannover 96,True,2,2
+77646,8,2025-10-05 11:30:00+00:00,83,DSC Arminia Bielefeld,9,FC Schalke 04,True,1,2
+77651,9,2025-10-17 16:30:00+00:00,185,Fortuna Düsseldorf,74,Eintracht Braunschweig,True,1,2
+77653,9,2025-10-17 16:30:00+00:00,55,Hannover 96,9,FC Schalke 04,True,0,3
+77650,9,2025-10-18 11:00:00+00:00,31,SC Paderborn 07,83,DSC Arminia Bielefeld,True,4,3
+77652,9,2025-10-18 11:00:00+00:00,105,Karlsruher SC,76,1. FC Kaiserslautern,True,2,3
+77656,9,2025-10-18 11:00:00+00:00,188,Preußen Münster,177,Dynamo Dresden,True,2,2
+77648,9,2025-10-18 18:30:00+00:00,129,VfL Bochum,54,Hertha BSC,True,3,2
+77649,9,2025-10-19 11:30:00+00:00,198,SV 07 Elversberg,115,SpVgg Greuther Fürth,True,6,0
+77654,9,2025-10-19 11:30:00+00:00,79,1. FC Nürnberg,104,Holstein Kiel,True,1,1
+77655,9,2025-10-19 11:30:00+00:00,118,SV Darmstadt 98,78,1. FC Magdeburg,True,0,0
+77661,10,2025-10-24 16:30:00+00:00,115,SpVgg Greuther Fürth,105,Karlsruher SC,True,1,4
+77662,10,2025-10-24 16:30:00+00:00,9,FC Schalke 04,118,SV Darmstadt 98,True,1,0
+77657,10,2025-10-25 11:00:00+00:00,104,Holstein Kiel,129,VfL Bochum,True,1,1
+77664,10,2025-10-25 11:00:00+00:00,83,DSC Arminia Bielefeld,198,SV 07 Elversberg,True,2,0
+77665,10,2025-10-25 11:00:00+00:00,177,Dynamo Dresden,31,SC Paderborn 07,True,1,2
+77660,10,2025-10-25 18:30:00+00:00,54,Hertha BSC,185,Fortuna Düsseldorf,True,1,0
+77658,10,2025-10-26 12:30:00+00:00,78,1. FC Magdeburg,188,Preußen Münster,True,2,0
+77659,10,2025-10-26 12:30:00+00:00,76,1. FC Kaiserslautern,79,1. FC Nürnberg,True,1,1
+77663,10,2025-10-26 12:30:00+00:00,74,Eintracht Braunschweig,55,Hannover 96,True,0,3
+77667,11,2025-10-31 17:30:00+00:00,198,SV 07 Elversberg,55,Hannover 96,True,2,2
+77674,11,2025-10-31 17:30:00+00:00,188,Preußen Münster,104,Holstein Kiel,True,2,1
+77670,11,2025-11-01 12:00:00+00:00,105,Karlsruher SC,9,FC Schalke 04,True,2,1
+77671,11,2025-11-01 12:00:00+00:00,79,1. FC Nürnberg,74,Eintracht Braunschweig,True,2,1
+77672,11,2025-11-01 12:00:00+00:00,54,Hertha BSC,177,Dynamo Dresden,True,2,0
+77673,11,2025-11-01 19:30:00+00:00,118,SV Darmstadt 98,83,DSC Arminia Bielefeld,True,2,2
+77666,11,2025-11-02 12:30:00+00:00,129,VfL Bochum,78,1. FC Magdeburg,True,2,0
+77668,11,2025-11-02 12:30:00+00:00,31,SC Paderborn 07,115,SpVgg Greuther Fürth,True,2,1
+77669,11,2025-11-02 12:30:00+00:00,185,Fortuna Düsseldorf,76,1. FC Kaiserslautern,True,1,1
+77679,12,2025-11-07 17:30:00+00:00,115,SpVgg Greuther Fürth,188,Preußen Münster,True,1,0
+77683,12,2025-11-07 17:30:00+00:00,177,Dynamo Dresden,79,1. FC Nürnberg,True,1,2
+77678,12,2025-11-08 12:00:00+00:00,55,Hannover 96,118,SV Darmstadt 98,True,2,3
+77680,12,2025-11-08 12:00:00+00:00,9,FC Schalke 04,198,SV 07 Elversberg,True,1,0
+77682,12,2025-11-08 12:00:00+00:00,83,DSC Arminia Bielefeld,105,Karlsruher SC,True,4,0
+77677,12,2025-11-08 19:30:00+00:00,76,1. FC Kaiserslautern,54,Hertha BSC,True,0,1
+77675,12,2025-11-09 12:30:00+00:00,104,Holstein Kiel,185,Fortuna Düsseldorf,True,1,0
+77676,12,2025-11-09 12:30:00+00:00,78,1. FC Magdeburg,31,SC Paderborn 07,True,0,1
+77681,12,2025-11-09 12:30:00+00:00,74,Eintracht Braunschweig,129,VfL Bochum,True,0,2
+78051,13,2025-11-21 17:30:00+00:00,129,VfL Bochum,177,Dynamo Dresden,True,1,2
+78057,13,2025-11-21 17:30:00+00:00,54,Hertha BSC,74,Eintracht Braunschweig,True,1,0
+78052,13,2025-11-22 12:00:00+00:00,31,SC Paderborn 07,55,Hannover 96,True,0,2
+78053,13,2025-11-22 12:00:00+00:00,185,Fortuna Düsseldorf,78,1. FC Magdeburg,True,2,1
+78059,13,2025-11-22 12:00:00+00:00,188,Preußen Münster,9,FC Schalke 04,True,0,0
+78058,13,2025-11-22 19:30:00+00:00,118,SV Darmstadt 98,115,SpVgg Greuther Fürth,True,4,2
+78054,13,2025-11-23 12:30:00+00:00,76,1. FC Kaiserslautern,104,Holstein Kiel,True,4,1
+78055,13,2025-11-23 12:30:00+00:00,105,Karlsruher SC,198,SV 07 Elversberg,True,2,3
+78056,13,2025-11-23 12:30:00+00:00,79,1. FC Nürnberg,83,DSC Arminia Bielefeld,True,2,0
+78063,14,2025-11-28 17:30:00+00:00,55,Hannover 96,105,Karlsruher SC,True,3,0
+78065,14,2025-11-28 17:30:00+00:00,9,FC Schalke 04,31,SC Paderborn 07,True,2,1
+78060,14,2025-11-29 12:00:00+00:00,104,Holstein Kiel,54,Hertha BSC,True,0,1
+78064,14,2025-11-29 12:00:00+00:00,115,SpVgg Greuther Fürth,129,VfL Bochum,True,0,3
+78066,14,2025-11-29 12:00:00+00:00,74,Eintracht Braunschweig,76,1. FC Kaiserslautern,True,2,0
+78062,14,2025-11-29 19:30:00+00:00,78,1. FC Magdeburg,79,1. FC Nürnberg,True,3,0
+78061,14,2025-11-30 12:30:00+00:00,198,SV 07 Elversberg,118,SV Darmstadt 98,True,0,0
+78067,14,2025-11-30 12:30:00+00:00,83,DSC Arminia Bielefeld,188,Preußen Münster,True,1,2
+78068,14,2025-11-30 12:30:00+00:00,177,Dynamo Dresden,185,Fortuna Düsseldorf,True,2,1
+78071,15,2025-12-05 17:30:00+00:00,185,Fortuna Düsseldorf,9,FC Schalke 04,True,0,2
+78076,15,2025-12-05 17:30:00+00:00,188,Preußen Münster,55,Hannover 96,True,2,2
+78069,15,2025-12-06 12:00:00+00:00,129,VfL Bochum,83,DSC Arminia Bielefeld,True,1,0
+78070,15,2025-12-06 12:00:00+00:00,31,SC Paderborn 07,198,SV 07 Elversberg,True,1,2
+78072,15,2025-12-06 12:00:00+00:00,76,1. FC Kaiserslautern,177,Dynamo Dresden,True,3,1
+78075,15,2025-12-06 19:30:00+00:00,118,SV Darmstadt 98,105,Karlsruher SC,True,3,2
+78073,15,2025-12-07 12:30:00+00:00,79,1. FC Nürnberg,115,SpVgg Greuther Fürth,True,2,2
+78074,15,2025-12-07 12:30:00+00:00,54,Hertha BSC,78,1. FC Magdeburg,True,0,2
+78077,15,2025-12-07 12:30:00+00:00,74,Eintracht Braunschweig,104,Holstein Kiel,True,1,1
+78083,16,2025-12-12 17:30:00+00:00,115,SpVgg Greuther Fürth,54,Hertha BSC,True,3,3
+78086,16,2025-12-12 17:30:00+00:00,177,Dynamo Dresden,74,Eintracht Braunschweig,True,2,3
+78079,16,2025-12-13 12:00:00+00:00,78,1. FC Magdeburg,104,Holstein Kiel,True,3,3
+78080,16,2025-12-13 12:00:00+00:00,105,Karlsruher SC,31,SC Paderborn 07,True,0,4
+78085,16,2025-12-13 12:00:00+00:00,83,DSC Arminia Bielefeld,76,1. FC Kaiserslautern,True,0,0
+78081,16,2025-12-13 19:30:00+00:00,55,Hannover 96,129,VfL Bochum,True,0,0
+78078,16,2025-12-14 12:30:00+00:00,198,SV 07 Elversberg,185,Fortuna Düsseldorf,True,1,0
+78082,16,2025-12-14 12:30:00+00:00,118,SV Darmstadt 98,188,Preußen Münster,True,1,0
+78084,16,2025-12-14 12:30:00+00:00,9,FC Schalke 04,79,1. FC Nürnberg,True,1,0
+78089,17,2025-12-19 17:30:00+00:00,31,SC Paderborn 07,118,SV Darmstadt 98,True,2,2
+78093,17,2025-12-19 17:30:00+00:00,54,Hertha BSC,83,DSC Arminia Bielefeld,True,1,1
+78088,17,2025-12-20 12:00:00+00:00,129,VfL Bochum,105,Karlsruher SC,True,2,2
+78090,17,2025-12-20 12:00:00+00:00,185,Fortuna Düsseldorf,115,SpVgg Greuther Fürth,True,2,1
+78091,17,2025-12-20 12:00:00+00:00,76,1. FC Kaiserslautern,78,1. FC Magdeburg,True,2,3
+78087,17,2025-12-20 19:30:00+00:00,104,Holstein Kiel,177,Dynamo Dresden,True,2,1
+78092,17,2025-12-21 12:30:00+00:00,79,1. FC Nürnberg,55,Hannover 96,True,2,1
+78094,17,2025-12-21 12:30:00+00:00,188,Preußen Münster,198,SV 07 Elversberg,True,1,1
+78095,17,2025-12-21 12:30:00+00:00,74,Eintracht Braunschweig,9,FC Schalke 04,True,2,1
+78102,18,2026-01-16 17:30:00+00:00,185,Fortuna Düsseldorf,83,DSC Arminia Bielefeld,True,1,0
+78107,18,2026-01-16 17:30:00+00:00,74,Eintracht Braunschweig,78,1. FC Magdeburg,True,0,3
+78104,18,2026-01-17 12:00:00+00:00,79,1. FC Nürnberg,198,SV 07 Elversberg,True,3,2
+78106,18,2026-01-17 12:00:00+00:00,188,Preußen Münster,105,Karlsruher SC,True,0,2
+78108,18,2026-01-17 12:00:00+00:00,177,Dynamo Dresden,115,SpVgg Greuther Fürth,True,2,0
+78105,18,2026-01-17 19:30:00+00:00,54,Hertha BSC,9,FC Schalke 04,True,0,0
+78100,18,2026-01-18 12:30:00+00:00,104,Holstein Kiel,31,SC Paderborn 07,True,2,0
+78101,18,2026-01-18 12:30:00+00:00,129,VfL Bochum,118,SV Darmstadt 98,True,3,3
+78103,18,2026-01-18 12:30:00+00:00,76,1. FC Kaiserslautern,55,Hannover 96,True,3,1
+78114,19,2026-01-23 17:30:00+00:00,118,SV Darmstadt 98,79,1. FC Nürnberg,True,2,0
+78117,19,2026-01-23 17:30:00+00:00,83,DSC Arminia Bielefeld,104,Holstein Kiel,True,2,2
+78112,19,2026-01-24 12:00:00+00:00,105,Karlsruher SC,54,Hertha BSC,True,2,2
+78113,19,2026-01-24 12:00:00+00:00,55,Hannover 96,185,Fortuna Düsseldorf,True,2,1
+78115,19,2026-01-24 12:00:00+00:00,115,SpVgg Greuther Fürth,74,Eintracht Braunschweig,True,0,0
+78111,19,2026-01-24 19:30:00+00:00,78,1. FC Magdeburg,177,Dynamo Dresden,True,1,2
+78109,19,2026-01-25 12:30:00+00:00,198,SV 07 Elversberg,129,VfL Bochum,True,1,1
+78110,19,2026-01-25 12:30:00+00:00,31,SC Paderborn 07,188,Preußen Münster,True,2,1
+78116,19,2026-01-25 12:30:00+00:00,9,FC Schalke 04,76,1. FC Kaiserslautern,True,2,2
+78120,20,2026-01-30 17:30:00+00:00,78,1. FC Magdeburg,55,Hannover 96,True,1,2
+78122,20,2026-01-30 17:30:00+00:00,79,1. FC Nürnberg,188,Preußen Münster,True,1,1
+78118,20,2026-01-31 12:00:00+00:00,104,Holstein Kiel,115,SpVgg Greuther Fürth,True,1,2
+78119,20,2026-01-31 12:00:00+00:00,129,VfL Bochum,9,FC Schalke 04,True,2,0
+78124,20,2026-01-31 12:00:00+00:00,74,Eintracht Braunschweig,105,Karlsruher SC,True,1,0
+78126,20,2026-01-31 19:30:00+00:00,76,1. FC Kaiserslautern,198,SV 07 Elversberg,True,1,3
+78121,20,2026-02-01 12:30:00+00:00,185,Fortuna Düsseldorf,31,SC Paderborn 07,True,2,1
+78123,20,2026-02-01 12:30:00+00:00,54,Hertha BSC,118,SV Darmstadt 98,True,2,2
+78125,20,2026-02-01 12:30:00+00:00,177,Dynamo Dresden,83,DSC Arminia Bielefeld,True,1,1
+78132,21,2026-02-06 17:30:00+00:00,115,SpVgg Greuther Fürth,78,1. FC Magdeburg,True,4,5
+78134,21,2026-02-06 17:30:00+00:00,188,Preußen Münster,129,VfL Bochum,True,1,1
+78127,21,2026-02-07 12:00:00+00:00,198,SV 07 Elversberg,54,Hertha BSC,True,0,3
+78128,21,2026-02-07 12:00:00+00:00,31,SC Paderborn 07,79,1. FC Nürnberg,True,2,1
+78133,21,2026-02-07 12:00:00+00:00,9,FC Schalke 04,177,Dynamo Dresden,True,2,2
+78131,21,2026-02-07 19:30:00+00:00,118,SV Darmstadt 98,76,1. FC Kaiserslautern,True,4,0
+78129,21,2026-02-08 12:30:00+00:00,105,Karlsruher SC,185,Fortuna Düsseldorf,True,1,1
+78130,21,2026-02-08 12:30:00+00:00,55,Hannover 96,104,Holstein Kiel,True,3,1
+78135,21,2026-02-08 12:30:00+00:00,83,DSC Arminia Bielefeld,74,Eintracht Braunschweig,True,3,2
+78139,22,2026-02-13 17:30:00+00:00,185,Fortuna Düsseldorf,188,Preußen Münster,True,0,0
+78141,22,2026-02-13 17:30:00+00:00,79,1. FC Nürnberg,105,Karlsruher SC,True,5,1
+78140,22,2026-02-14 12:00:00+00:00,76,1. FC Kaiserslautern,115,SpVgg Greuther Fürth,True,1,0
+78142,22,2026-02-14 12:00:00+00:00,54,Hertha BSC,55,Hannover 96,True,2,3
+78143,22,2026-02-14 12:00:00+00:00,74,Eintracht Braunschweig,118,SV Darmstadt 98,True,2,2
+78144,22,2026-02-14 19:30:00+00:00,177,Dynamo Dresden,198,SV 07 Elversberg,True,1,2
+78136,22,2026-02-15 12:30:00+00:00,104,Holstein Kiel,9,FC Schalke 04,True,1,2
+78137,22,2026-02-15 12:30:00+00:00,129,VfL Bochum,31,SC Paderborn 07,True,0,0
+78138,22,2026-02-15 12:30:00+00:00,78,1. FC Magdeburg,83,DSC Arminia Bielefeld,True,0,2
+78145,23,2026-02-20 17:30:00+00:00,129,VfL Bochum,79,1. FC Nürnberg,True,1,1
+78151,23,2026-02-20 17:30:00+00:00,115,SpVgg Greuther Fürth,83,DSC Arminia Bielefeld,True,2,1
+78146,23,2026-02-21 12:00:00+00:00,198,SV 07 Elversberg,74,Eintracht Braunschweig,True,3,1
+78148,23,2026-02-21 12:00:00+00:00,105,Karlsruher SC,104,Holstein Kiel,True,3,1
+78150,23,2026-02-21 12:00:00+00:00,118,SV Darmstadt 98,185,Fortuna Düsseldorf,True,2,1
+78152,23,2026-02-21 19:30:00+00:00,9,FC Schalke 04,78,1. FC Magdeburg,True,5,3
+78147,23,2026-02-22 12:30:00+00:00,31,SC Paderborn 07,54,Hertha BSC,True,5,2
+78149,23,2026-02-22 12:30:00+00:00,55,Hannover 96,177,Dynamo Dresden,True,0,0
+78153,23,2026-02-22 12:30:00+00:00,188,Preußen Münster,76,1. FC Kaiserslautern,True,2,3
+78156,24,2026-02-27 17:30:00+00:00,185,Fortuna Düsseldorf,129,VfL Bochum,True,2,1
+78162,24,2026-02-27 17:30:00+00:00,177,Dynamo Dresden,118,SV Darmstadt 98,True,3,1
+78154,24,2026-02-28 12:00:00+00:00,104,Holstein Kiel,198,SV 07 Elversberg,True,1,1
+78157,24,2026-02-28 12:00:00+00:00,76,1. FC Kaiserslautern,31,SC Paderborn 07,True,1,2
+78161,24,2026-02-28 12:00:00+00:00,83,DSC Arminia Bielefeld,55,Hannover 96,True,0,1
+78159,24,2026-02-28 19:30:00+00:00,115,SpVgg Greuther Fürth,9,FC Schalke 04,True,1,1
+78155,24,2026-03-01 12:30:00+00:00,78,1. FC Magdeburg,105,Karlsruher SC,True,1,3
+78158,24,2026-03-01 12:30:00+00:00,54,Hertha BSC,79,1. FC Nürnberg,True,2,1
+78160,24,2026-03-01 12:30:00+00:00,74,Eintracht Braunschweig,188,Preußen Münster,True,1,2
+78164,25,2026-03-06 17:30:00+00:00,198,SV 07 Elversberg,78,1. FC Magdeburg,True,1,0
+78170,25,2026-03-06 17:30:00+00:00,9,FC Schalke 04,83,DSC Arminia Bielefeld,True,1,0
+78165,25,2026-03-07 12:00:00+00:00,31,SC Paderborn 07,74,Eintracht Braunschweig,True,1,1
+78168,25,2026-03-07 12:00:00+00:00,79,1. FC Nürnberg,185,Fortuna Düsseldorf,True,0,1
+78169,25,2026-03-07 12:00:00+00:00,118,SV Darmstadt 98,104,Holstein Kiel,True,2,0
+78163,25,2026-03-07 19:30:00+00:00,129,VfL Bochum,76,1. FC Kaiserslautern,True,3,2
+78166,25,2026-03-08 12:30:00+00:00,105,Karlsruher SC,177,Dynamo Dresden,True,3,3
+78167,25,2026-03-08 12:30:00+00:00,55,Hannover 96,115,SpVgg Greuther Fürth,True,1,2
+78171,25,2026-03-08 12:30:00+00:00,188,Preußen Münster,54,Hertha BSC,True,1,2
+78173,26,2026-03-13 17:30:00+00:00,78,1. FC Magdeburg,118,SV Darmstadt 98,True,1,1
+78176,26,2026-03-13 17:30:00+00:00,115,SpVgg Greuther Fürth,198,SV 07 Elversberg,True,2,0
+78172,26,2026-03-14 12:00:00+00:00,104,Holstein Kiel,79,1. FC Nürnberg,True,2,3
+78178,26,2026-03-14 12:00:00+00:00,74,Eintracht Braunschweig,185,Fortuna Düsseldorf,True,1,0
+78179,26,2026-03-14 12:00:00+00:00,83,DSC Arminia Bielefeld,31,SC Paderborn 07,True,2,2
+78175,26,2026-03-14 19:30:00+00:00,54,Hertha BSC,129,VfL Bochum,True,1,1
+78174,26,2026-03-15 12:30:00+00:00,76,1. FC Kaiserslautern,105,Karlsruher SC,True,3,0
+78177,26,2026-03-15 12:30:00+00:00,9,FC Schalke 04,55,Hannover 96,True,2,2
+78180,26,2026-03-15 12:30:00+00:00,177,Dynamo Dresden,188,Preußen Münster,True,6,0
+78185,27,2026-03-20 17:30:00+00:00,105,Karlsruher SC,115,SpVgg Greuther Fürth,True,3,1
+78186,27,2026-03-20 17:30:00+00:00,55,Hannover 96,74,Eintracht Braunschweig,True,1,0
+78182,27,2026-03-21 12:00:00+00:00,198,SV 07 Elversberg,83,DSC Arminia Bielefeld,True,3,1
+78183,27,2026-03-21 12:00:00+00:00,31,SC Paderborn 07,177,Dynamo Dresden,True,2,1
+78187,27,2026-03-21 12:00:00+00:00,79,1. FC Nürnberg,76,1. FC Kaiserslautern,True,3,0
+78188,27,2026-03-21 19:30:00+00:00,118,SV Darmstadt 98,9,FC Schalke 04,True,1,1
+78181,27,2026-03-22 12:30:00+00:00,129,VfL Bochum,104,Holstein Kiel,True,2,3
+78184,27,2026-03-22 12:30:00+00:00,185,Fortuna Düsseldorf,54,Hertha BSC,True,2,5
+78189,27,2026-03-22 12:30:00+00:00,188,Preußen Münster,78,1. FC Magdeburg,True,1,3
+78191,28,2026-04-04 11:00:00+00:00,78,1. FC Magdeburg,129,VfL Bochum,True,4,1
+78192,28,2026-04-04 11:00:00+00:00,76,1. FC Kaiserslautern,185,Fortuna Düsseldorf,True,3,0
+78197,28,2026-04-04 11:00:00+00:00,83,DSC Arminia Bielefeld,118,SV Darmstadt 98,True,2,1
+78198,28,2026-04-04 18:30:00+00:00,177,Dynamo Dresden,54,Hertha BSC,True,0,1
+78190,28,2026-04-05 11:30:00+00:00,104,Holstein Kiel,188,Preußen Münster,True,0,0
+78193,28,2026-04-05 11:30:00+00:00,55,Hannover 96,198,SV 07 Elversberg,True,1,1
+78194,28,2026-04-05 11:30:00+00:00,115,SpVgg Greuther Fürth,31,SC Paderborn 07,True,0,2
+78195,28,2026-04-05 11:30:00+00:00,9,FC Schalke 04,105,Karlsruher SC,True,1,0
+78196,28,2026-04-05 11:30:00+00:00,74,Eintracht Braunschweig,79,1. FC Nürnberg,True,1,1
+78202,29,2026-04-10 16:30:00+00:00,185,Fortuna Düsseldorf,104,Holstein Kiel,True,1,2
+78203,29,2026-04-10 16:30:00+00:00,105,Karlsruher SC,83,DSC Arminia Bielefeld,True,4,1
+78204,29,2026-04-11 11:00:00+00:00,79,1. FC Nürnberg,177,Dynamo Dresden,True,0,2
+78205,29,2026-04-11 11:00:00+00:00,54,Hertha BSC,76,1. FC Kaiserslautern,True,0,1
+78207,29,2026-04-11 11:00:00+00:00,188,Preußen Münster,115,SpVgg Greuther Fürth,True,0,0
+78206,29,2026-04-11 18:30:00+00:00,118,SV Darmstadt 98,55,Hannover 96,True,0,2
+78199,29,2026-04-12 11:30:00+00:00,129,VfL Bochum,74,Eintracht Braunschweig,True,4,1
+78200,29,2026-04-12 11:30:00+00:00,198,SV 07 Elversberg,9,FC Schalke 04,True,1,2
+78201,29,2026-04-12 11:30:00+00:00,31,SC Paderborn 07,78,1. FC Magdeburg,True,4,3
+78208,30,2026-04-17 16:30:00+00:00,104,Holstein Kiel,76,1. FC Kaiserslautern,True,3,0
+78209,30,2026-04-17 16:30:00+00:00,198,SV 07 Elversberg,105,Karlsruher SC,True,3,0
+78210,30,2026-04-18 11:00:00+00:00,78,1. FC Magdeburg,185,Fortuna Düsseldorf,True,2,0
+78215,30,2026-04-18 11:00:00+00:00,83,DSC Arminia Bielefeld,79,1. FC Nürnberg,True,1,1
+78216,30,2026-04-18 11:00:00+00:00,177,Dynamo Dresden,129,VfL Bochum,True,2,0
+78211,30,2026-04-18 18:30:00+00:00,55,Hannover 96,31,SC Paderborn 07,True,1,1
+78212,30,2026-04-19 11:30:00+00:00,115,SpVgg Greuther Fürth,118,SV Darmstadt 98,True,3,2
+78213,30,2026-04-19 11:30:00+00:00,9,FC Schalke 04,188,Preußen Münster,True,4,1
+78214,30,2026-04-19 11:30:00+00:00,74,Eintracht Braunschweig,54,Hertha BSC,True,1,1
+78219,31,2026-04-24 16:30:00+00:00,185,Fortuna Düsseldorf,177,Dynamo Dresden,True,3,1
+78220,31,2026-04-24 16:30:00+00:00,76,1. FC Kaiserslautern,74,Eintracht Braunschweig,True,0,2
+78221,31,2026-04-25 11:00:00+00:00,105,Karlsruher SC,55,Hannover 96,True,1,3
+78223,31,2026-04-25 11:00:00+00:00,54,Hertha BSC,104,Holstein Kiel,True,0,1
+78225,31,2026-04-25 11:00:00+00:00,188,Preußen Münster,83,DSC Arminia Bielefeld,True,2,3
+78224,31,2026-04-25 18:30:00+00:00,118,SV Darmstadt 98,198,SV 07 Elversberg,True,3,3
+78217,31,2026-04-26 11:30:00+00:00,129,VfL Bochum,115,SpVgg Greuther Fürth,True,2,1
+78218,31,2026-04-26 11:30:00+00:00,31,SC Paderborn 07,9,FC Schalke 04,True,2,3
+78222,31,2026-04-26 11:30:00+00:00,79,1. FC Nürnberg,78,1. FC Magdeburg,True,1,0
+78226,32,2026-05-02 11:00:00+00:00,104,Holstein Kiel,74,Eintracht Braunschweig,True,2,0
+78233,32,2026-05-02 11:00:00+00:00,83,DSC Arminia Bielefeld,129,VfL Bochum,True,1,1
+78234,32,2026-05-02 11:00:00+00:00,177,Dynamo Dresden,76,1. FC Kaiserslautern,True,1,0
+78232,32,2026-05-02 18:30:00+00:00,9,FC Schalke 04,185,Fortuna Düsseldorf,True,1,0
+78227,32,2026-05-03 11:30:00+00:00,198,SV 07 Elversberg,31,SC Paderborn 07,True,5,1
+78228,32,2026-05-03 11:30:00+00:00,78,1. FC Magdeburg,54,Hertha BSC,True,1,0
+78229,32,2026-05-03 11:30:00+00:00,105,Karlsruher SC,118,SV Darmstadt 98,True,2,1
+78230,32,2026-05-03 11:30:00+00:00,55,Hannover 96,188,Preußen Münster,True,3,3
+78231,32,2026-05-03 11:30:00+00:00,115,SpVgg Greuther Fürth,79,1. FC Nürnberg,True,1,1
+78237,33,2026-05-08 16:30:00+00:00,31,SC Paderborn 07,105,Karlsruher SC,True,2,2
+78239,33,2026-05-08 16:30:00+00:00,76,1. FC Kaiserslautern,83,DSC Arminia Bielefeld,True,2,0
+78235,33,2026-05-09 11:00:00+00:00,104,Holstein Kiel,78,1. FC Magdeburg,True,1,3
+78236,33,2026-05-09 11:00:00+00:00,129,VfL Bochum,55,Hannover 96,True,1,1
+78243,33,2026-05-09 11:00:00+00:00,74,Eintracht Braunschweig,177,Dynamo Dresden,True,2,1
+78240,33,2026-05-09 18:30:00+00:00,79,1. FC Nürnberg,9,FC Schalke 04,True,3,0
+78238,33,2026-05-10 11:30:00+00:00,185,Fortuna Düsseldorf,198,SV 07 Elversberg,True,3,1
+78241,33,2026-05-10 11:30:00+00:00,54,Hertha BSC,115,SpVgg Greuther Fürth,True,2,1
+78242,33,2026-05-10 11:30:00+00:00,188,Preußen Münster,118,SV Darmstadt 98,True,1,1
+78244,34,2026-05-17 13:30:00+00:00,198,SV 07 Elversberg,188,Preußen Münster,True,3,0
+78245,34,2026-05-17 13:30:00+00:00,78,1. FC Magdeburg,76,1. FC Kaiserslautern,True,0,1
+78246,34,2026-05-17 13:30:00+00:00,105,Karlsruher SC,129,VfL Bochum,True,1,2
+78247,34,2026-05-17 13:30:00+00:00,55,Hannover 96,79,1. FC Nürnberg,True,3,3
+78248,34,2026-05-17 13:30:00+00:00,118,SV Darmstadt 98,31,SC Paderborn 07,True,0,2
+78249,34,2026-05-17 13:30:00+00:00,115,SpVgg Greuther Fürth,185,Fortuna Düsseldorf,True,3,0
+78250,34,2026-05-17 13:30:00+00:00,9,FC Schalke 04,74,Eintracht Braunschweig,True,1,0
+78251,34,2026-05-17 13:30:00+00:00,83,DSC Arminia Bielefeld,54,Hertha BSC,True,6,1
+78252,34,2026-05-17 13:30:00+00:00,177,Dynamo Dresden,104,Holstein Kiel,True,2,1
