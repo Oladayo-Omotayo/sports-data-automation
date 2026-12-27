@@ -39,8 +39,8 @@ source, with caching so repeat runs do not re-hit the API.
 5. **Analysed form, home/away strength and the players** — top scorers
    and when in matches goals are scored — and wrote everything out as tidy
    CSV files, a SQLite database and charts, all from one command. The same
-   pipeline now runs across **multiple seasons and leagues**, and on a
-   **schedule during match windows**, raising an alert and failing loudly
+   pipeline now runs across **multiple seasons and leagues**, and is ready
+   **to schedule during match windows**, raising an alert and failing loudly
    if its table ever disagrees with the official one.
 
 ![Workflow](figures/workflow.svg)
