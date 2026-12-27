@@ -71,8 +71,8 @@ source, with caching so repeat runs do not re-hit the API.
   season's 990 goals (99.8%), so the player analysis is near-complete;
   coverage is always reported because it is much patchier in lower
   leagues (see below).
-- **Goals come late:** the busiest 15-minute band is 76-90 (205 goals,
-  20.7% of timed goals), with another 42 in stoppage time, against 110 in
+- **Goals come late:** the busiest 15-minute band is 76-90 (204 goals,
+  20.6% of timed goals), with another 42 in stoppage time, against 110 in
   the opening quarter-hour. 75 goals were penalties and 16 were own goals.
 - **Across three Bundesliga seasons** (2023/24-2025/26, 918 matches,
   2,934 goals) scoring stayed high at 3.13-3.24 goals per match, Kane was
@@ -154,8 +154,8 @@ goals, so it is not used for player analysis here.
 
 ### Scheduled / live mode and mismatch alerts
 
-The ready-to-enable workflow in `docs/scheduled-pipeline.yml.example`
-(copy it to `.github/workflows/scheduled-pipeline.yml` to activate) runs the pipeline on a cron
+The enabled workflow in `.github/workflows/scheduled-pipeline.yml`
+(also kept as `docs/scheduled-pipeline.yml.example`) runs the pipeline on a cron
 schedule around typical Bundesliga match windows (Friday evening,
 Saturday and Sunday afternoons, UTC) and on manual dispatch, using
 `--matchday` so the cache TTL drops from one hour to two minutes. If the
@@ -164,8 +164,7 @@ recomputed table ever disagrees with the official table, the run writes
 non-zero (failing the CI job), and — if the
 `SPORTS_DATA_ALERT_WEBHOOK_URL` environment variable/secret is set —
 POSTs the alert JSON to that webhook. No secret is stored in this
-repository. The workflow file is included for the owner to enable;
-nothing runs externally from this codebase alone.
+repository. The workflow is enabled in this repository and runs on that schedule.
 
 ### Code structure
 
